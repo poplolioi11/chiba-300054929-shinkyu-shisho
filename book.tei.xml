@@ -1,0 +1,2028 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《鍼灸指掌》（今邨了菴著，元治元年，敬業館藏版，千葉大學附屬圖書館亥鼻分館，國書 300054929） / Shinkyū shishō — Illustrated Acupuncture and Moxibustion in Edo Japan (Imamura Ryōan, 1864, Chiba 73193)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300054929-shinkyu-shisho/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「鍼灸指掌」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300054929">73193</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〔 〕標小字或返點，雙行作〔右｜左〕。〖 〗暫讀。空方框是原圖符號。 Each ab represents a column or separate heading. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><div><head>鍼灸指掌</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/2"/>
+<ab xml:id="c003R01" type="label" n="R01">元治紀元新鐫</ab>
+<ab xml:id="c003R02" type="column" n="R02">今邨了菴著</ab>
+<ab xml:id="c003R03" type="column" n="R03">鍼灸指掌</ab>
+<ab xml:id="c003R04" type="column" n="R04">敬業館藏</ab>
+<ab xml:id="c003L01" type="label" n="L01">鍼灸指掌敘</ab>
+<ab xml:id="c003L02" type="column" n="L02">主經絡而論治療則固。論治療而廢</ab>
+<ab xml:id="c003L03" type="column" n="L03">經絡則陋。陋與固均不足言醫。人耳</ab>
+<ab xml:id="c003L04" type="column" n="L04">有經絡。猶天之有行。地之有理。氣血</ab>
+<ab xml:id="c003L05" type="column" n="L05">由以宣通。若其鬱閉也。疾病生諸證</ab>
+<ab xml:id="c003L06" type="column" n="L06">起。亦猶天行錯而灾異至。地理塞而</ab>
+<ab xml:id="c003L07" type="column" n="L07">山川壞。於是乎鍼灸達其欝蕩其閉。</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">所以立功於方藥之外也。故曰藥而</ab>
+<ab xml:id="c004R02" type="column" n="R02">鍼灸非良醫。今邨君祗卿。精究經方</ab>
+<ab xml:id="c004R03" type="column" n="R03">三十年。既有成著。又論經絡骨度圖</ab>
+<ab xml:id="c004R04" type="column" n="R04">繪明之。其圖分為面背二部。自頭首</ab>
+<ab xml:id="c004R05" type="column" n="R05">至四末。經絡所貫。俞穴所通。纖悉詳</ab>
+<ab xml:id="c004R06" type="column" n="R06">備。分寸不差。加之以各俞主治鍼灸</ab>
+<ab xml:id="c004R07" type="column" n="R07">禁宜。實事求是。辨訂有徴。人身條理</ab>
+<ab xml:id="c004L01" type="column" n="L01">瞭然如指諸掌。嗚呼若祗卿可不謂</ab>
+<ab xml:id="c004L02" type="column" n="L02">之通方之良醫哉。或言俞穴周布於</ab>
+<ab xml:id="c004L03" type="column" n="L03">身體。何必一々詳之。昔天有狗馬厨</ab>
+<ab xml:id="c004L04" type="column" n="L04">厠之象。拘馬厨厠。何關於彼蒼。而因</ab>
+<ab xml:id="c004L05" type="column" n="L05">以為候望之準。則未嘗廢其名。俞穴</ab>
+<ab xml:id="c004L06" type="column" n="L06">之於人耳亦然。豈可不講明乎。昔者</ab>
+<ab xml:id="c004L07" type="column" n="L07">朴由昌慶入明。獲銅人而歸。後不戒</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">於火。學者惜焉此著圖誌纖悉。摸而</ab>
+<ab xml:id="c005R02" type="column" n="R02">範之。鑄造匪難。<unclear>並</unclear>儻有嗣興者。余將</ab>
+<ab xml:id="c005R03" type="column" n="R03">贊而助之矣。</ab>
+<ab xml:id="c005R04" type="column" n="R04">文久三年昭陽大淵獻孟冬</ab>
+<ab xml:id="c005R05" type="column" n="R05">奉朝請淺田惟常識<unclear>并</unclear>甫撰</ab>
+<ab xml:id="c005L01" type="label" n="L01">鍼灸指掌例言</ab>
+<ab xml:id="c005L02" type="column" n="L02">一　上古神聖。設<hi rend="bracketed">二</hi>湯液鍼灸三法<hi rend="bracketed">一</hi>。以救<hi rend="bracketed">二</hi>萬民之疾病<hi rend="bracketed">一</hi>。運用圓活。應<hi rend="bracketed">レ</hi>變無<hi rend="bracketed">レ</hi>窮。</ab>
+<ab xml:id="c005L03" type="column" n="L03">猶<hi rend="bracketed">一</hi>鼎足之不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>闕<hi rend="bracketed">レ</hi>一也。素問云。毒藥。攻<hi rend="bracketed">二</hi>其中<hi rend="bracketed">一</hi>。鑱石鍼灸。治<hi rend="bracketed">二</hi>其外<hi rend="bracketed">一</hi>。金匱</ab>
+<ab xml:id="c005L04" type="column" n="L04">要略云。四肢纔覺<hi rend="bracketed">二</hi>重滯<hi rend="bracketed">一</hi>。即導引吐納。鍼灸膏摩。勿<hi rend="bracketed">レ</hi>令<hi rend="bracketed">下</hi>九竅閉塞<hi rend="bracketed">上</hi>。史記</ab>
+<ab xml:id="c005L05" type="column" n="L05">扁鵲傳云。疾在<hi rend="bracketed">二</hi>腠理<hi rend="bracketed">一</hi>。熨炳之所<hi rend="bracketed">レ</hi>及。在<hi rend="bracketed">二</hi>血脈<hi rend="bracketed">一</hi>。鍼灸之所<hi rend="bracketed">レ</hi>及。其在<hi rend="bracketed">二</hi>腸胃<hi rend="bracketed">一</hi>。酒</ab>
+<ab xml:id="c005L06" type="column" n="L06">醪之所<hi rend="bracketed">レ</hi>及。蓋三者兼全。醫之能事盡焉。此聖賢所<hi rend="bracketed">三</hi>以精<hi rend="bracketed">レ</hi>思竭<hi rend="bracketed">レ</hi>慮。立<hi rend="bracketed">二</hi>吾</ab>
+<ab xml:id="c005L07" type="column" n="L07">道之大本<hi rend="bracketed">一</hi>也。</ab>
+<ab xml:id="c005L08" type="column" n="L08">一　鍼灸之書。翔<hi rend="bracketed">二</hi>于素靈甲乙<hi rend="bracketed">一</hi>。而備<hi rend="bracketed">二</hi>于千金外臺<hi rend="bracketed">一</hi>。自<hi rend="bracketed">レ</hi>此而降。撰者頗多。銅</ab>
+<ab xml:id="c005L09" type="column" n="L09">人鍼灸圖。明堂鍼灸經。徐氏鍼灸經。資生經。神灸聚英。神應經。十四</ab>
+<ab xml:id="c005L10" type="column" n="L10">經發揮等書。得失互存。使<hi rend="bracketed">二</hi>人茫乎難<hi rend="bracketed">一</hi><hi rend="bracketed">レ</hi>置<hi rend="bracketed">レ</hi>手焉。惟宋仁宗天聖間。命<hi rend="bracketed">二</hi>翰</ab>
+<ab xml:id="c005L11" type="column" n="L11">林醫官王惟一<hi rend="bracketed">一</hi>。新鑄<hi rend="bracketed">二</hi>銅人<hi rend="bracketed">一</hi>。以審<hi rend="bracketed">二</hi>經略之會<hi rend="bracketed">一</hi>。俞穴分寸之度<hi rend="bracketed">一</hi>。定<hi rend="bracketed">二</hi>十二經</ab>
+<ab xml:id="c005L12" type="column" n="L12">脈。三百六十五穴<hi rend="bracketed">一</hi>。以為<hi rend="bracketed">二</hi>明堂法式<hi rend="bracketed">一</hi>。惟一又撰為<hi rend="bracketed">二</hi>銅人鍼灸圖經<hi rend="bracketed">一</hi>。然後</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">經脉條貫。纖悉明備。至<hi rend="bracketed">二</hi>明正統中<hi rend="bracketed">一</hi>。以<hi rend="bracketed">三</hi>石刻剝泐。銅像日以漸就<hi rend="bracketed">二</hi>漫漶<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c006R02" type="column" n="R02">更命<hi rend="bracketed">二</hi>醫官<hi rend="bracketed">一</hi>。重加<hi rend="bracketed">二</hi>修正<hi rend="bracketed">一</hi>。略復<hi rend="bracketed">二</hi>舊觀<hi rend="bracketed">一</hi>。帝自序<hi rend="bracketed">二</hi>其由<hi rend="bracketed">一</hi>。所<hi rend="bracketed">レ</hi>謂徐氏鍼灸經是也。</ab>
+<ab xml:id="c006R03" type="column" n="R03">元滑壽著<hi rend="bracketed">二</hi>十四經發揮<hi rend="bracketed">一</hi>。於<hi rend="bracketed">二</hi>十二經外<hi rend="bracketed">一</hi>。增<hi rend="bracketed">二</hi>益任督二脉<hi rend="bracketed">一</hi>。為<hi rend="bracketed">二</hi>十四經<hi rend="bracketed">一</hi>。雖<hi rend="bracketed">二</hi>頗</ab>
+<ab xml:id="c006R04" type="column" n="R04">戾<hi rend="bracketed">一</hi><hi rend="bracketed">レ</hi>古。然其精<hi rend="bracketed">二</hi>覈俞穴<hi rend="bracketed">一</hi>。訂<hi rend="bracketed">二</hi>正分寸<hi rend="bracketed">一</hi>。源委精詳。經緯貫徹。固亦與<hi rend="bracketed">二</hi>銅人圖</ab>
+<ab xml:id="c006R05" type="column" n="R05">經<hi rend="bracketed">一</hi>同<hi rend="bracketed">レ</hi>轍。則講<hi rend="bracketed">二</hi>求俞穴<hi rend="bracketed">一</hi>者。洵所<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>得<hi rend="bracketed">レ</hi>廢。今所<hi rend="bracketed">二</hi>考定<hi rend="bracketed">一</hi>。率據<hi rend="bracketed">二</hi>此書<hi rend="bracketed">一</hi>為<hi rend="bracketed">レ</hi>此也。</ab>
+<ab xml:id="c006R06" type="column" n="R06">一　古昔　皇國有<hi rend="bracketed">二</hi>二名醫<hi rend="bracketed">一</hi>。曰<hi rend="bracketed">二</hi>和氣氏<hi rend="bracketed">一</hi>。曰<hi rend="bracketed">二</hi>丹波氏<hi rend="bracketed">一</hi>。和氣氏出<hi rend="bracketed">二</hi>于　垂仁帝</ab>
+<ab xml:id="c006R07" type="column" n="R07">皇子鐸石別命<hi rend="bracketed">一</hi>。至<hi rend="bracketed">三</hi>　村上帝時。有<hi rend="bracketed">二</hi>和氣時雨<hi rend="bracketed">一</hi>者。最有<hi rend="bracketed">二</hi>名譽<hi rend="bracketed">一</hi>。任<hi rend="bracketed">二</hi>典藥頭<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c006R08" type="column" n="R08">自<hi rend="bracketed">レ</hi>此子孫多以<hi rend="bracketed">レ</hi>良聞。如<hi rend="bracketed">二</hi>僧奝然所<hi rend="bracketed">レ</hi>傳。癰疽灸法<hi rend="bracketed">一</hi>。即出<hi rend="bracketed">二</hi>其家<hi rend="bracketed">一</hi>云。丹波氏</ab>
+<ab xml:id="c006R09" type="column" n="R09">係<hi rend="bracketed">二</hi>後漢靈帝苗裔<hi rend="bracketed">一</hi>。投化住<hi rend="bracketed">二</hi>丹波國<hi rend="bracketed">一</hi>。及<hi rend="bracketed">二</hi>　圓融帝永觀中<hi rend="bracketed">一</hi>。賜<hi rend="bracketed">二</hi>其末孫康</ab>
+<ab xml:id="c006R10" type="column" n="R10">賴丹波氏<hi rend="bracketed">一</hi>。以<hi rend="bracketed">二</hi>鍼博士<hi rend="bracketed">一</hi>。鳴<hi rend="bracketed">二</hi>于世<hi rend="bracketed">一</hi>。著<hi rend="bracketed">二</hi>醫心方卅卷<hi rend="bracketed">一</hi>。其書蒐羅極富。凡所<hi rend="bracketed">レ</hi>謂</ab>
+<ab xml:id="c006R11" type="column" n="R11">逸書遺典。多賴以睹<hi rend="bracketed">二</hi>其崖略<hi rend="bracketed">一</hi>。尤詳<hi rend="bracketed">二</hi>經絡俞穴<hi rend="bracketed">一</hi>。如<hi rend="bracketed">二</hi>孔穴主治。鍼灸要法。</ab>
+<ab xml:id="c006R12" type="column" n="R12">禁鍼禁灸<hi rend="bracketed">一</hi>。莫<hi rend="bracketed">レ</hi>不<hi rend="bracketed">二</hi>精確<hi rend="bracketed">一</hi>。其第二卷叙云。頭面手足胸脇腹背。各隨<hi rend="bracketed">二</hi>其處<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c006L01" type="column" n="L01">盡抄<hi rend="bracketed">二</hi>其穴<hi rend="bracketed">一</hi>。主治之法。略注<hi rend="bracketed">二</hi>穴下<hi rend="bracketed">一</hi>。鍼灸之例。詳付<hi rend="bracketed">二</hi>條末<hi rend="bracketed">一</hi>。專依<hi rend="bracketed">二</hi>軒官正經<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c006L02" type="column" n="L02">兼拾<hi rend="bracketed">二</hi>諸家之別說<hi rend="bracketed">一</hi>云云。經緯相資。各有<hi rend="bracketed">二</hi>條理<hi rend="bracketed">一</hi>。蓋其書之成。距<hi rend="bracketed">レ</hi>今殆千</ab>
+<ab xml:id="c006L03" type="column" n="L03">祀。而巋然獨存。豈非<hi rend="bracketed">二</hi>希世之鴻寶<hi rend="bracketed">一</hi>耶。萬延紀元。　官鋟<hi rend="bracketed">レ</hi>梓廣布。以永<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c006L04" type="column" n="L04">其傳<hi rend="bracketed">一</hi>焉。今一依<hi rend="bracketed">二</hi>其例<hi rend="bracketed">一</hi>。分<hi rend="bracketed">二</hi>別諸部<hi rend="bracketed">一</hi>。注<hi rend="bracketed">二</hi>主治於穴下<hi rend="bracketed">一</hi>。務從<hi rend="bracketed">二</hi>核實<hi rend="bracketed">一</hi>。亦欲<hi rend="bracketed">レ</hi>使<hi rend="bracketed">五</hi>學</ab>
+<ab xml:id="c006L05" type="column" n="L05">者知<hi rend="bracketed">四</hi>唯古書足<hi rend="bracketed">三</hi>可<hi rend="bracketed">二</hi>依據<hi rend="bracketed">一</hi>已。</ab>
+<ab xml:id="c006L06" type="column" n="L06">一　千金方曰。呉蜀多行<hi rend="bracketed">二</hi>灸法<hi rend="bracketed">一</hi>。有<hi rend="bracketed">二</hi>阿是法<hi rend="bracketed">一</hi>。固是隋中。而血脉所<hi rend="bracketed">レ</hi>歷。不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>謂<hi rend="bracketed">三</hi></ab>
+<ab xml:id="c006L07" type="column" n="L07"><hi rend="bracketed">レ</hi>無<hi rend="bracketed">レ</hi>效。然堅執<hi rend="bracketed">二</hi>此一法<hi rend="bracketed">一</hi>。遂棄<hi rend="bracketed">二</hi>正穴<hi rend="bracketed">一</hi>。所<hi rend="bracketed">レ</hi>謂去<hi rend="bracketed">二</hi>大道<hi rend="bracketed">一</hi>而就<hi rend="bracketed">二</hi>捷徑<hi rend="bracketed">一</hi>也。故此編一</ab>
+<ab xml:id="c006L08" type="column" n="L08">主<hi rend="bracketed">二</hi>正穴<hi rend="bracketed">一</hi>。而奇俞載<hi rend="bracketed">二</hi>之編末<hi rend="bracketed">一</hi>。亦皆取<hi rend="bracketed">下</hi>諸實驗得<hi rend="bracketed">二</hi>功効<hi rend="bracketed">一</hi>者<hi rend="bracketed">上</hi>。若夫　本邦灸</ab>
+<ab xml:id="c006L09" type="column" n="L09">法。遠傳<hi rend="bracketed">二</hi>異域<hi rend="bracketed">一</hi>者。在<hi rend="bracketed">二</hi>紀載<hi rend="bracketed">一</hi>者。如<hi rend="bracketed">二</hi>癰疽八處灸法。及三藏法師灸法<hi rend="bracketed">一</hi>。共見<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c006L10" type="column" n="L10">聖濟總錄。神應經。醫學綱目。證治準繩等書<hi rend="bracketed">一</hi>。今不<hi rend="bracketed">二</hi>復繁引<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c006L11" type="column" n="L11">一　取<hi rend="bracketed">二</hi>俞穴<hi rend="bracketed">一</hi>之法。有<hi rend="bracketed">下</hi>用<hi rend="bracketed">二</hi>銅人寸<hi rend="bracketed">一</hi>者<hi rend="bracketed">上</hi>。有<hi rend="bracketed">下</hi>用<hi rend="bracketed">二</hi>同指寸<hi rend="bracketed">一</hi>者<hi rend="bracketed">上</hi>。又有<hi rend="bracketed">下</hi>從<hi rend="bracketed">二</hi>阿是法<hi rend="bracketed">一</hi>者<hi rend="bracketed">上</hi>。蓋人</ab>
+<ab xml:id="c006L12" type="column" n="L12">身有<hi rend="bracketed">二</hi>修短肥瘠<hi rend="bracketed">一</hi>。骨肉高抵。節解縫會。不<hi rend="bracketed">二</hi>必均一<hi rend="bracketed">一</hi>。猶<hi rend="bracketed">二</hi>其面<hi rend="bracketed">一</hi>也。而後之學</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">者。欲<hi rend="bracketed">レ</hi>無<hi rend="bracketed">二</hi>絲毫之差<hi rend="bracketed">一</hi>。未<hi rend="bracketed">レ</hi>免<hi rend="bracketed">二</hi>牽湊附會<hi rend="bracketed">一</hi>。所<hi rend="bracketed">レ</hi>謂寸寸量<hi rend="bracketed">レ</hi>之。至<hi rend="bracketed">レ</hi>尺而差。吾知<hi rend="bracketed">二</hi>其</ab>
+<ab xml:id="c007R02" type="column" n="R02">不可<hi rend="bracketed">一</hi>也。要<hi rend="bracketed">レ</hi>之俞穴井榮。皆出<hi rend="bracketed">二</hi>于天<hi rend="bracketed">一</hi>。則宜<hi rend="bracketed">三</hi>各隨<hi rend="bracketed">二</hi>其固有之度<hi rend="bracketed">一</hi>。是為<hi rend="bracketed">レ</hi>得<hi rend="bracketed">レ</hi>之。</ab>
+<ab xml:id="c007R03" type="column" n="R03">是以古人之言。每舉<hi rend="bracketed">二</hi>其概略<hi rend="bracketed">一</hi>。以示<hi rend="bracketed">二</hi>其標準<hi rend="bracketed">一</hi>。所<hi rend="bracketed">レ</hi>謂骨郤肉間宛宛中者。</ab>
+<ab xml:id="c007R04" type="column" n="R04">以見<hi rend="bracketed">四</hi>其不<hi rend="bracketed">三</hi>必拘<hi rend="bracketed">二</hi>拘於分寸<hi rend="bracketed">一</hi>也。</ab>
+<ab xml:id="c007R05" type="column" n="R05">一　此編一主<hi rend="bracketed">二</hi>内經甲乙<hi rend="bracketed">一</hi>。旁及<hi rend="bracketed">二</hi>千金外臺醫心方<hi rend="bracketed">一</hi>。匡<hi rend="bracketed">レ</hi>之以<hi rend="bracketed">二</hi>經脉流注<hi rend="bracketed">一</hi>。量<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c007R06" type="column" n="R06">以<hi rend="bracketed">二</hi>尺度分寸<hi rend="bracketed">一</hi>。揣<hi rend="bracketed">レ</hi>之以<hi rend="bracketed">二</hi>骨穴分肉<hi rend="bracketed">一</hi>。而其複者芟<hi rend="bracketed">レ</hi>之。缺者補<hi rend="bracketed">レ</hi>之。訛者糾<hi rend="bracketed">レ</hi>之。</ab>
+<ab xml:id="c007R07" type="column" n="R07">直就<hi rend="bracketed">二</hi>圖上<hi rend="bracketed">一</hi>。題<hi rend="bracketed">二</hi>穴名<hi rend="bracketed">一</hi>。使<hi rend="bracketed">三</hi>初學便<hi rend="bracketed">二</hi>於檢閱<hi rend="bracketed">一</hi>。其法先就<hi rend="bracketed">二</hi>頭面腹背。項頸各部<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c007R08" type="column" n="R08">審<hi rend="bracketed">二</hi>定其穴道<hi rend="bracketed">一</hi>。然後推<hi rend="bracketed">二</hi>求經絡<hi rend="bracketed">一</hi>。上下左右。流注交會處。庶乎使<hi rend="bracketed">二</hi>覽者一</ab>
+<ab xml:id="c007R09" type="column" n="R09">目瞭然<hi rend="bracketed">一</hi>。如<hi rend="bracketed">レ</hi>指<hi rend="bracketed">二</hi>諸掌<hi rend="bracketed">一</hi>云。</ab>
+<ab xml:id="c007R10" type="column" n="R10">文久三年歳次癸亥孟冬朔旦　今邨亮祇卿識</ab>
+<ab xml:id="c007L01" type="column" n="L01">取<hi rend="bracketed">二</hi>手<hi rend="bracketed">ノ</hi>大拇指第一節<hi rend="bracketed">一</hi>横<hi rend="bracketed">ニ</hi>度<hi rend="bracketed">リ</hi>為<hi rend="bracketed">二</hi>一寸<hi rend="bracketed">一</hi>之圖</ab>
+<ab xml:id="c007L02" type="column" n="L02">孫眞人云ク男ハ左女</ab>
+<ab xml:id="c007L03" type="column" n="L03">ハ右手ノ中指ノ上第</ab>
+<ab xml:id="c007L04" type="column" n="L04">一節ヲ一寸ト為ス亦</ab>
+<ab xml:id="c007L05" type="column" n="L05">長短定ラサル者ハ即</ab>
+<ab xml:id="c007L06" type="column" n="L06">チ手ノ大拇指第一節</ab>
+<ab xml:id="c007L07" type="column" n="L07">横ニ度リテ一寸ト為</ab>
+<ab xml:id="c007L08" type="column" n="L08">ス意ヲ以テ消息スヘ</ab>
+<ab xml:id="c007L09" type="column" n="L09">シ</ab>
+<ab xml:id="c007L10" type="column" n="L10">又云ク肌肉文理節解</ab>
+<ab xml:id="c007L11" type="column" n="L11">縫會宛陷之中手ヲ以</ab>
+<ab xml:id="c007L12" type="column" n="L12">テ之ヲ案スルニ病者</ab>
+<ab xml:id="c007L13" type="column" n="L13">快然タリ如<hi rend="bracketed">レ</hi>此仔細ニ</ab>
+<ab xml:id="c007L14" type="column" n="L14">安詳シ心ヲ用ル者ハ</ab>
+<ab xml:id="c007L15" type="column" n="L15">乃チ能ク之ヲ得ンノ</ab>
+<ab xml:id="c007L16" type="column" n="L16">ミ</ab>
+<ab xml:id="c007L17" type="column" n="L17">横ニ度リ一寸ヲトル</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">量<hi rend="bracketed">リ</hi><hi rend="bracketed">二</hi>手中指<hi rend="bracketed">一</hi>為<hi rend="bracketed">二</hi>一寸<hi rend="bracketed">一</hi>之圖</ab>
+<ab xml:id="c008R02" type="column" n="R02">孫眞人云ク凡孔穴皆</ab>
+<ab xml:id="c008R03" type="column" n="R03">人形ノ大小ヲ逐ヒ手</ab>
+<ab xml:id="c008R04" type="column" n="R04">ノ中指ノ第一節ヲ取</ab>
+<ab xml:id="c008R05" type="column" n="R05">リ一寸ト為ス</ab>
+<ab xml:id="c008R06" type="column" n="R06">崔知悌云ク凡孔穴ノ</ab>
+<ab xml:id="c008R07" type="column" n="R07">尺寸皆人形ノ大小ニ</ab>
+<ab xml:id="c008R08" type="column" n="R08">隨ヒ男ハ左女ハ右ナ</ab>
+<ab xml:id="c008R09" type="column" n="R09">ルヘシ手ノ中指ノ一</ab>
+<ab xml:id="c008R10" type="column" n="R10">節両紋中心ヲ量リ一</ab>
+<ab xml:id="c008R11" type="column" n="R11">寸ト為ス</ab>
+<ab xml:id="c008R12" type="column" n="R12">徐鳳云ク大指ト中指</ab>
+<ab xml:id="c008R13" type="column" n="R13">ト相屈メ如<hi rend="bracketed">レ</hi>環中指中</ab>
+<ab xml:id="c008R14" type="column" n="R14">節横紋上下相去ル長</ab>
+<ab xml:id="c008R15" type="column" n="R15">短ヲ取リ一寸トナス</ab>
+<ab xml:id="c008R16" type="column" n="R16">之ヲ同身寸法ト謂フ</ab>
+<ab xml:id="c008R17" type="column" n="R17">同身寸一名同指寸始</ab>
+<ab xml:id="c008R18" type="column" n="R18">テ孫眞人ノ説ニ見エ</ab>
+<ab xml:id="c008R19" type="column" n="R19">タリ</ab>
+<ab xml:id="c008R20" type="column" n="R20">同身寸法</ab>
+<ab xml:id="c008L01" type="label" n="L01">任脉</ab>
+<ab xml:id="c008L02" type="column" n="L02">○靈樞骨度篇ニ云ク</ab>
+<ab xml:id="c008L03" type="column" n="L03">結喉ヨリ以下缺盆ニ</ab>
+<ab xml:id="c008L04" type="column" n="L04">至ルマテ長サ四寸ト</ab>
+<ab xml:id="c008L05" type="column" n="L05">此寸法頭ノ俯仰ニ依</ab>
+<ab xml:id="c008L06" type="column" n="L06">テ長短アリ故ニ此寸</ab>
+<ab xml:id="c008L07" type="column" n="L07">ヲ取ルニハ頭ヲ正ク</ab>
+<ab xml:id="c008L08" type="column" n="L08">シテ度ルヘシ天突ノ穴</ab>
+<ab xml:id="c008L09" type="column" n="L09">ヲ求ルニハ結喉ノ下</ab>
+<ab xml:id="c008L10" type="column" n="L10">巨骨ノ中間最モ陷ナ</ab>
+<ab xml:id="c008L11" type="column" n="L11">ル中ニ取ルヘシ</ab>
+<ab xml:id="c008L12" type="column" n="L12">○又曰缺盆以下闔骬</ab>
+<ab xml:id="c008L13" type="column" n="L13">ニ至ルマテ長サ九寸</ab>
+<ab xml:id="c008L14" type="column" n="L14">ト天突ノ下ノ前ノ横</ab>
+<ab xml:id="c008L15" type="column" n="L15">ル骨ヲ缺盆骨ト云又</ab>
+<ab xml:id="c008L16" type="column" n="L16">闔骬ハ鳩尾骨ト云鳩</ab>
+<ab xml:id="c008L17" type="column" n="L17">尾トハ心下ニタレタ</ab>
+<ab xml:id="c008L18" type="column" n="L18">ル骨鳩尾ノ形ニ似タ</ab>
+<ab xml:id="c008L19" type="column" n="L19">ルヲ以名ク扨骨度篇</ab>
+<ab xml:id="c008L20" type="column" n="L20">ノ説ナレハ天突ノ穴</ab>
+<ab xml:id="c008L21" type="column" n="L21">ノ下ヨリ闔骬ノ下端</ab>
+<ab xml:id="c008L22" type="column" n="L22">マテ九寸ト取ヘキナ</ab>
+<ab xml:id="c008L23" type="column" n="L23">レ𪜈天突ノ穴ヨリ岐</ab>
+<ab xml:id="c008L24" type="column" n="L24">骨マテ九寸ト取テ骨</ab>
+<ab xml:id="c008L25" type="column" n="L25">部縱ノ寸ニ諸經皆コ</ab>
+<ab xml:id="c008L26" type="column" n="L26">レヲ用ルナリ然𪜈經</ab>
+<ab xml:id="c008L27" type="column" n="L27">承漿　廉泉　結喉　天突　璇璣　華蓋　紫宮　玉堂　膻中　中庭　岐骨　鳩尾　鳩尾骨　臍</ab>
+<ab xml:id="c008L28" type="column" n="L28">承漿下唇ノ下陷ナル處ニアリ</ab>
+<ab xml:id="c008L29" type="column" n="L29">廉泉結喉ノ上ニアリ</ab>
+<ab xml:id="c008L30" type="column" n="L30">天突甲乙經ニ結喉ノ下二寸ニアリ</ab>
+<ab xml:id="c008L31" type="column" n="L31">ト云諸説アレ𪜈結喉ヨリ指ヲ</ab>
+<ab xml:id="c008L32" type="column" n="L32">以押下レハ指ノ止ル陷ナル中</ab>
+<ab xml:id="c008L33" type="column" n="L33">ヲ此穴トス</ab>
+<ab xml:id="c008L34" type="column" n="L34">璇璣天突ノ下一寸</ab>
+<ab xml:id="c008L35" type="column" n="L35">華蓋璇璣ノ下一寸</ab>
+<ab xml:id="c008L36" type="column" n="L36">紫宮花蓋ノ下一寸六分</ab>
+<ab xml:id="c008L37" type="column" n="L37">玉堂紫宮ノ下一寸六分</ab>
+<ab xml:id="c008L38" type="column" n="L38">膻中玉堂ノ下一寸六分横ハ両乳</ab>
+<ab xml:id="c008L39" type="column" n="L39">ノ間ニアタル</ab>
+<ab xml:id="c008L40" type="column" n="L40">中庭膻中ノ下一寸六分天突ヨリ</ab>
+<ab xml:id="c008L41" type="column" n="L41">此マテ仰首取<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c008L42" type="column" n="L42">鳩尾岐骨ノ下一寸ニアリ胸高キ</ab>
+<ab xml:id="c008L43" type="column" n="L43">者ハ鳩尾骨見エス若見エサル</ab>
+<ab xml:id="c008L44" type="column" n="L44">時ハ岐骨ノ下一寸ニ取ル又鳩</ab>
+<ab xml:id="c008L45" type="column" n="L45">尾骨見ユル者ハ其端ニ取ルナ</ab>
+<ab xml:id="c008L46" type="column" n="L46">リ</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">穴ハ强テ分寸ニ拘ル</ab>
+<ab xml:id="c009R02" type="column" n="R02">ヘカラス人ノ稟賦ニ</ab>
+<ab xml:id="c009R03" type="column" n="R03">由テ骨度或ハ肥瘦ニ</ab>
+<ab xml:id="c009R04" type="column" n="R04">因テ大ニ差ヒアル者</ab>
+<ab xml:id="c009R05" type="column" n="R05">ナリ故唯諸穴𪜈ニ筋</ab>
+<ab xml:id="c009R06" type="column" n="R06">骨間ヲ按テ能痠痛ス</ab>
+<ab xml:id="c009R07" type="column" n="R07">ル處ニ求ムヘシ其義</ab>
+<ab xml:id="c009R08" type="column" n="R08">背腧篇ニモアリ今亦</ab>
+<ab xml:id="c009R09" type="column" n="R09">阿是ノ穴ト云テアマ</ab>
+<ab xml:id="c009R10" type="column" n="R10">子ク是ナル處鍼灸ヲ</ab>
+<ab xml:id="c009R11" type="column" n="R11">用ルコトアリヨク効ア</ab>
+<ab xml:id="c009R12" type="column" n="R12">ルモノナリ然レハ强</ab>
+<ab xml:id="c009R13" type="column" n="R13">テ分寸ニ拘ラス其人</ab>
+<ab xml:id="c009R14" type="column" n="R14">ニ依テ俞穴ヲ定ルコト</ab>
+<ab xml:id="c009R15" type="column" n="R15">肝要トスヘシ況ヤ背</ab>
+<ab xml:id="c009R16" type="column" n="R16">部ハ骨多キ處ユヘ能</ab>
+<ab xml:id="c009R17" type="column" n="R17">ク按テ筋骨間ノ陷ナ</ab>
+<ab xml:id="c009R18" type="column" n="R18">ル者ノ中ニ求ルヲ要</ab>
+<ab xml:id="c009R19" type="column" n="R19">トス</ab>
+<ab xml:id="c009R20" type="column" n="R20">○又曰闔骬ヨリ天樞</ab>
+<ab xml:id="c009R21" type="column" n="R21">ニ至ルマテ長サ八寸</ab>
+<ab xml:id="c009R22" type="column" n="R22">ト闔骬ハ鳩尾骨ヲ云</ab>
+<ab xml:id="c009R23" type="column" n="R23">天樞ハ胃經ノ穴名ニ</ab>
+<ab xml:id="c009R24" type="column" n="R24">テ臍ヲ夾テ二寸ニア</ab>
+<ab xml:id="c009R25" type="column" n="R25">レ𪜈至眞要大論ニ臍</ab>
+<ab xml:id="c009R26" type="column" n="R26">岐骨　鳩尾　巨闕　上脘　中脘　建里　下脘　水分　神闕　陰交　氣海　石門　關元　中極　曲骨　前陰　會陰</ab>
+<ab xml:id="c009R27" type="column" n="R27">巨闕鳩尾ノ下一寸心募ナリ</ab>
+<ab xml:id="c009R28" type="column" n="R28">上脘巨闕ノ下一寸此ヨリ以下孕婦</ab>
+<ab xml:id="c009R29" type="column" n="R29">禁鍼灸</ab>
+<ab xml:id="c009R30" type="column" n="R30">中脘上脘ノ下一寸胃募ナリ</ab>
+<ab xml:id="c009R31" type="column" n="R31">建里中脘ノ下一寸</ab>
+<ab xml:id="c009R32" type="column" n="R32">下脘建里ノ下一寸難經大倉ノ下幽</ab>
+<ab xml:id="c009R33" type="column" n="R33">門トストハ是ナリ</ab>
+<ab xml:id="c009R34" type="column" n="R34">水分下脘ノ下一寸</ab>
+<ab xml:id="c009R35" type="column" n="R35">神闕臍中ナリ</ab>
+<ab xml:id="c009R36" type="column" n="R36">陰交臍ノ中心ヨリ度テ一寸</ab>
+<ab xml:id="c009R37" type="column" n="R37">氣海陰交ノ下五分本事方曰道家丹</ab>
+<ab xml:id="c009R38" type="column" n="R38">田ト名ク</ab>
+<ab xml:id="c009R39" type="column" n="R39">石門氣海ノ下五分三焦ノ募ナリ</ab>
+<ab xml:id="c009R40" type="column" n="R40">關元石門ノ下一寸小腸ノ募ナリ</ab>
+<ab xml:id="c009R41" type="column" n="R41">中極關元ノ下一寸膀胱ノ募ナリ</ab>
+<ab xml:id="c009R42" type="column" n="R42">曲骨中極ノ下毛際ノ間横骨ノ中ニ</ab>
+<ab xml:id="c009R43" type="column" n="R43">アリ</ab>
+<ab xml:id="c009R44" type="column" n="R44">會陰兩陰ノ間少シク前陰ノ方ヲ按テ見</ab>
+<ab xml:id="c009R45" type="column" n="R45">レハ小便道ヘ痠痛スル處ナリ</ab>
+<ab xml:id="c009L01" type="label" n="L01">督脉</ab>
+<ab xml:id="c009L02" type="column" n="L02">ヲ直ニ天樞ト云ヘシ</ab>
+<ab xml:id="c009L03" type="column" n="L03">トアレハ天樞ハスナ</ab>
+<ab xml:id="c009L04" type="column" n="L04">ハチ臍ト見ルナリ又</ab>
+<ab xml:id="c009L05" type="column" n="L05">滑氏ノ説ニテ此闔骬</ab>
+<ab xml:id="c009L06" type="column" n="L06">ハ岐骨ト見ルナリ鳩</ab>
+<ab xml:id="c009L07" type="column" n="L07">尾穴ハ甲乙經ニモ臆</ab>
+<ab xml:id="c009L08" type="column" n="L08">前蔽骨ノ下五分ニア</ab>
+<ab xml:id="c009L09" type="column" n="L09">リト云氣府論ノ注ニ</ab>
+<ab xml:id="c009L10" type="column" n="L10">ハ一寸ニ有ト云大抵</ab>
+<ab xml:id="c009L11" type="column" n="L11">鳩尾骨ハ五六分ヨリ</ab>
+<ab xml:id="c009L12" type="column" n="L12">一寸モ其餘モ有モノ</ab>
+<ab xml:id="c009L13" type="column" n="L13">アリ人ミノ骨格ニ依</ab>
+<ab xml:id="c009L14" type="column" n="L14">ルアリ</ab>
+<ab xml:id="c009L15" type="column" n="L15">○巨闕ト上脘ノ間ヲ</ab>
+<ab xml:id="c009L16" type="column" n="L16">一寸五分ニ取ノ説種</ab>
+<ab xml:id="c009L17" type="column" n="L17">種アレ𪜈今張氏ノ説</ab>
+<ab xml:id="c009L18" type="column" n="L18">ニ依テ一寸トス近來</ab>
+<ab xml:id="c009L19" type="column" n="L19">諸説ヲ觀レハ腹部ノ</ab>
+<ab xml:id="c009L20" type="column" n="L20">諸穴ハ何レノ處ニ取</ab>
+<ab xml:id="c009L21" type="column" n="L21">テモ可ナランカ然𪜈</ab>
+<ab xml:id="c009L22" type="column" n="L22">古ノ法則ニ依テ而後</ab>
+<ab xml:id="c009L23" type="column" n="L23">用捨ハ自得ノ上ニアリ</ab>
+<ab xml:id="c009L24" type="column" n="L24">○骨度篇ニ天樞ヨリ</ab>
+<ab xml:id="c009L25" type="column" n="L25">以下横骨ニ至マテ長</ab>
+<ab xml:id="c009L26" type="column" n="L26">六寸半トアリ横骨ハ</ab>
+<ab xml:id="c009L27" type="column" n="L27">項　一大椎　二陶道　三身柱　四　五神道　六靈臺　七至陽　八　九筋縮　十中樞　十一脊中　十二　十三懸樞　十四命門　十五　十六陽關　十七　十八　十九　二十　二十一腰俞　長强</ab>
+<ab xml:id="c009L28" type="column" n="L28">大椎第一椎ノ上陷ナル中肩ト等キ處ヲ</ab>
+<ab xml:id="c009L29" type="column" n="L29">指ヲ以按テ頭ヲ動シテ見レハ動カサ</ab>
+<ab xml:id="c009L30" type="column" n="L30">ル骨アリ是ヲ大椎トス一説ニ項ノ三</ab>
+<ab xml:id="c009L31" type="column" n="L31">節ヲ除テ大椎トス大椎ハ大骨ト云ニ</ab>
+<ab xml:id="c009L32" type="column" n="L32">非ス第一ト云義ナリ伝故ニ大椎骨及</ab>
+<ab xml:id="c009L33" type="column" n="L33">テ小ナル者アリト云</ab>
+<ab xml:id="c009L34" type="column" n="L34">陶道第二椎ノ下ニアリ</ab>
+<ab xml:id="c009L35" type="column" n="L35">身柱三椎ノ下俗ニチリケト云</ab>
+<ab xml:id="c009L36" type="column" n="L36">神道五椎ノ下入門禁刺</ab>
+<ab xml:id="c009L37" type="column" n="L37">靈臺六椎ノ下入門禁刺刺熱篇ニ主<hi rend="bracketed">二</hi>脾熱<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c009L38" type="column" n="L38">至陽七椎ノ下刺熱篇主<hi rend="bracketed">二</hi>腎熱<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c009L39" type="column" n="L39">筋縮九椎ノ下</ab>
+<ab xml:id="c009L40" type="column" n="L40">中樞十椎ノ下</ab>
+<ab xml:id="c009L41" type="column" n="L41">脊中十一椎ノ下甲乙經禁<hi rend="bracketed">レ</hi>灸入門禁刺ト</ab>
+<ab xml:id="c009L42" type="column" n="L42">アリ</ab>
+<ab xml:id="c009L43" type="column" n="L43">懸樞十三椎ノ下</ab>
+<ab xml:id="c009L44" type="column" n="L44">命門十四椎ノ下俗云竹杖穴千金方云治<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c009L45" type="column" n="L45">腰痛<hi rend="bracketed">一</hi>無<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>得<hi rend="bracketed">レ</hi>効此處骨虚怯ニ〆手ヲ以</ab>
+<ab xml:id="c009L46" type="column" n="L46">之ヲ拍ハ立トコロニ死スト云</ab>
+<ab xml:id="c009L47" type="column" n="L47">陽關十六椎ノ下甲乙千金外臺此穴ヲ載</ab>
+<ab xml:id="c009L48" type="column" n="L48">セス</ab>
+<ab xml:id="c009L49" type="column" n="L49">腰俞廿一椎ノ下</ab>
+<ab xml:id="c009L50" type="column" n="L50">長强脊骨ノヲシハツレ肛門ノ上癲狂篇</ab>
+<ab xml:id="c009L51" type="column" n="L51">ニ窮骨ニ灸スルコト二十壯ト窮骨ハ此</ab>
+<ab xml:id="c009L52" type="column" n="L52">所ナリ</ab>
+<ab xml:id="c009L53" type="column" n="L53">髎髎骨ト云</ab>
+<ab xml:id="c009L54" type="column" n="L54">從是至七九寸八分七釐　從是至十四一尺一寸二分七釐十五以下八寸八分一釐</ab>
+<ab xml:id="c009L55" type="column" n="L55">○骨度篇云膂骨ヨリ尾骶骨マテ二十一節長三尺ト</ab>
+<ab xml:id="c009L56" type="column" n="L56">云々</ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">陰毛中曲穴ヲ云徐春</ab>
+<ab xml:id="c010R02" type="column" n="R02">甫ハ天樞ヨリ横骨マ</ab>
+<ab xml:id="c010R03" type="column" n="R03">テ五寸トス此法臍下</ab>
+<ab xml:id="c010R04" type="column" n="R04">諸穴ヲ取ルニ甚便ナ</ab>
+<ab xml:id="c010R05" type="column" n="R05">リ故先賢モ皆之ニ從</ab>
+<ab xml:id="c010R06" type="column" n="R06">ナリ此書モ亦五寸ノ</ab>
+<ab xml:id="c010R07" type="column" n="R07">法ヲ用ユ</ab>
+<ab xml:id="c010R08" type="column" n="R08">○張介賓ノ説ニ督脉</ab>
+<ab xml:id="c010R09" type="column" n="R09">脊骨ノ中ノ諸穴脊骨</ab>
+<ab xml:id="c010R10" type="column" n="R10">ノ高處ニ求ムヘシト</ab>
+<ab xml:id="c010R11" type="column" n="R11">云然ルニ寺島良安ノ</ab>
+<ab xml:id="c010R12" type="column" n="R12">説ニ今枯骸ノ脊骨ヲ</ab>
+<ab xml:id="c010R13" type="column" n="R13">見ルニ其骨ノ高キ處</ab>
+<ab xml:id="c010R14" type="column" n="R14">ハ骨界ナリ上ノ椎ノ</ab>
+<ab xml:id="c010R15" type="column" n="R15">柄下ノ椎ノ椎骨ノ穴</ab>
+<ab xml:id="c010R16" type="column" n="R16">ニ入テ恰モ杉菜草ノ</ab>
+<ab xml:id="c010R17" type="column" n="R17">節ニ似タリト按スル</ab>
+<ab xml:id="c010R18" type="column" n="R18">ニ人屈伸スル者ハ其</ab>
+<ab xml:id="c010R19" type="column" n="R19">脊骨ノヌケタリ入タ</ab>
+<ab xml:id="c010R20" type="column" n="R20">リスル故ナリ是ニ因</ab>
+<ab xml:id="c010R21" type="column" n="R21">テ考ルニ骨ノ陷ナル</ab>
+<ab xml:id="c010R22" type="column" n="R22">處ニハ空虚モ有ヘシ</ab>
+<ab xml:id="c010R23" type="column" n="R23">故ニ甲乙經諸書ニハ</ab>
+<ab xml:id="c010R24" type="column" n="R24">陷ナル處ニ求ルナル</ab>
+<ab xml:id="c010R25" type="column" n="R25">足少陽膽經　足太陽膀胱經　督脉　後頂　强間　腦戸　風府　瘂門　項</ab>
+<ab xml:id="c010R26" type="column" n="R26">後頂百會ノ後一寸五分</ab>
+<ab xml:id="c010R27" type="column" n="R27">强間後頂ノ後一寸五分類經禁<hi rend="bracketed">レ</hi>灸</ab>
+<ab xml:id="c010R28" type="column" n="R28">トアリ</ab>
+<ab xml:id="c010R29" type="column" n="R29">腦戸强間ノ後一寸五分禁刺論云</ab>
+<ab xml:id="c010R30" type="column" n="R30">頭中腦戸ヲ刺シ腦ニ入レハ立</ab>
+<ab xml:id="c010R31" type="column" n="R31">所ニ死ス甲乙經等ニ灸スヘカ</ab>
+<ab xml:id="c010R32" type="column" n="R32">ラス之ニ灸スレハ人ヲ〆瘖ナ</ab>
+<ab xml:id="c010R33" type="column" n="R33">ラシム</ab>
+<ab xml:id="c010R34" type="column" n="R34">風府腦戸ノ後一寸五分甲乙經ニ</ab>
+<ab xml:id="c010R35" type="column" n="R35">禁灸トアリ又髮際ニ入コト一寸</ab>
+<ab xml:id="c010R36" type="column" n="R36">ト大筋ノ内ニアリト然レハ其</ab>
+<ab xml:id="c010R37" type="column" n="R37">人ニヨルヘシ</ab>
+<ab xml:id="c010R38" type="column" n="R38">瘂門髮際ニ入コト五分甲乙經ニ後</ab>
+<ab xml:id="c010R39" type="column" n="R39">髮際宛ミタル中ニアリ</ab>
+<ab xml:id="c010L01" type="column" n="L01">ヘシ由テ知ル古人ノ</ab>
+<ab xml:id="c010L02" type="column" n="L02">用心深切ナルコトヲ</ab>
+<ab xml:id="c010L03" type="column" n="L03">○骨度篇云髮ノ覆フ</ab>
+<ab xml:id="c010L04" type="column" n="L04">所ノモノ顱ヨリ項マ</ab>
+<ab xml:id="c010L05" type="column" n="L05">テ尺二寸トアリ前ノ</ab>
+<ab xml:id="c010L06" type="column" n="L06">髮際ヲ額顱ト云後ノ</ab>
+<ab xml:id="c010L07" type="column" n="L07">髮際ヲ項ト云今ハ前</ab>
+<ab xml:id="c010L08" type="column" n="L08">髮際ヨリ後ノ髮際マ</ab>
+<ab xml:id="c010L09" type="column" n="L09">テヲ一尺二寸トス若</ab>
+<ab xml:id="c010L10" type="column" n="L10">髮際不分明ノ者ハ兩</ab>
+<ab xml:id="c010L11" type="column" n="L11">眉毛ノ間ヨリ後ノ大</ab>
+<ab xml:id="c010L12" type="column" n="L12">椎マテヲ一尺八寸ト</ab>
+<ab xml:id="c010L13" type="column" n="L13">シテ其兩眉毛ノ間ヨ</ab>
+<ab xml:id="c010L14" type="column" n="L14">リ髮際マテヲ三寸ト</ab>
+<ab xml:id="c010L15" type="column" n="L15">シ又ハ二寸半トシ大</ab>
+<ab xml:id="c010L16" type="column" n="L16">椎骨ヨリ後ノ髮際マ</ab>
+<ab xml:id="c010L17" type="column" n="L17">テヲ二寸トシ又ハ三</ab>
+<ab xml:id="c010L18" type="column" n="L18">寸半トシテ取ルナリ</ab>
+<ab xml:id="c010L19" type="column" n="L19">其人髮際ノヤウスニ</ab>
+<ab xml:id="c010L20" type="column" n="L20">從テ其法ヲ定ムルナ</ab>
+<ab xml:id="c010L21" type="column" n="L21">リ</ab>
+<ab xml:id="c010L22" type="column" n="L22">足少陽膽經　足太陽膀胱經　督脉　百會　前頂　顖會　上星　頭維　本神　臨泣　曲差　神庭　瞳子髎　睛明　素髎　水溝　兌端　齗交</ab>
+<ab xml:id="c010L23" type="column" n="L23">百會前頂ノ後一寸五分耳ヲ前ヘ</ab>
+<ab xml:id="c010L24" type="column" n="L24">押カヘセハ耳ノ角見ハルヽナ</ab>
+<ab xml:id="c010L25" type="column" n="L25">リ縄ヲ左右ノ耳ノ角ニアテヽ</ab>
+<ab xml:id="c010L26" type="column" n="L26">又鼻ノ正中ヨリ縄ヲハリ頭</ab>
+<ab xml:id="c010L27" type="column" n="L27">ノ正中ニテ十文字ニ成所即</ab>
+<ab xml:id="c010L28" type="column" n="L28">コノ穴搜ハ豆ヲ入ルヽ斗ノ</ab>
+<ab xml:id="c010L29" type="column" n="L29">穴アリ</ab>
+<ab xml:id="c010L30" type="column" n="L30">前頂顖會ノ後一寸五分</ab>
+<ab xml:id="c010L31" type="column" n="L31">上星鼻ノ直上ノ方髮際ニ入ル</ab>
+<ab xml:id="c010L32" type="column" n="L32">コト一寸ニアリ</ab>
+<ab xml:id="c010L33" type="column" n="L33">神庭鼻スチノ直上髮際ニ入ル</ab>
+<ab xml:id="c010L34" type="column" n="L34">コト五分上星ノ前ニアリ</ab>
+<ab xml:id="c010L35" type="column" n="L35">素髎鼻ノ上端陷ナル中ニアリ</ab>
+<ab xml:id="c010L36" type="column" n="L36">水溝鼻ノ下ノミツノ正中</ab>
+<ab xml:id="c010L37" type="column" n="L37">兌端ハ上唇ノ端</ab>
+<ab xml:id="c010L38" type="column" n="L38">齗交ハ唇内上齒ノヌイメノ中</ab>
+<ab xml:id="c010L39" type="column" n="L39">○今以<hi rend="bracketed">二</hi>直睛明上<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c010L40" type="column" n="L40">為<hi rend="bracketed">二</hi>曲差<hi rend="bracketed">一</hi>以<hi rend="bracketed">二</hi>直瞳子</ab>
+<ab xml:id="c010L41" type="column" n="L41">髎上<hi rend="bracketed">一</hi>為<hi rend="bracketed">二</hi>本神<hi rend="bracketed">一</hi>其間</ab>
+<ab xml:id="c010L42" type="column" n="L42">以<hi rend="bracketed">二</hi>直瞳子<hi rend="bracketed">一</hi>入<hi rend="bracketed">二</hi>髮際<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c010L43" type="column" n="L43">伍分為<hi rend="bracketed">二</hi>臨泣<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>然</ab>
+<ab xml:id="c010L44" type="column" n="L44">先定<hi rend="bracketed">二</hi>頭維<hi rend="bracketed">一</hi>自<hi rend="bracketed">二</hi>神庭<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c010L45" type="column" n="L45">至<hi rend="bracketed">二</hi>頭維<hi rend="bracketed">一</hi>為<hi rend="bracketed">二</hi>四寸五</ab>
+<ab xml:id="c010L46" type="column" n="L46">分<hi rend="bracketed">一</hi>分<hi rend="bracketed">二</hi>置四穴<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c010L47" type="column" n="L47">○本神ハ曲差ノ</ab>
+<ab xml:id="c010L48" type="column" n="L48">傍一寸五分ナリ</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/10"/>
+<ab xml:id="c011R01" type="label" n="R01">手太陰肺經</ab>
+<ab xml:id="c011R02" type="column" n="R02">○璇璣ヨリ雲門マテ</ab>
+<ab xml:id="c011R03" type="column" n="R03">六寸ト云寸法ハ兩乳</ab>
+<ab xml:id="c011R04" type="column" n="R04">ノ間八寸ト〆此寸法</ab>
+<ab xml:id="c011R05" type="column" n="R05">ヲ以度ルナリ婦人ノ</ab>
+<ab xml:id="c011R06" type="column" n="R06">如キハ兩乳ノ寸度リ</ab>
+<ab xml:id="c011R07" type="column" n="R07">難シ是ハ手腕ノ横紋</ab>
+<ab xml:id="c011R08" type="column" n="R08">ヨリ中指ノ先マテヲ</ab>
+<ab xml:id="c011R09" type="column" n="R09">八寸ト〆此寸法ニテ</ab>
+<ab xml:id="c011R10" type="column" n="R10">取ヘシ骨度篇ニハ兩</ab>
+<ab xml:id="c011R11" type="column" n="R11">乳ノ間九寸半トアリ</ab>
+<ab xml:id="c011R12" type="column" n="R12">然レ𪜈胃部諸經ヲ度</ab>
+<ab xml:id="c011R13" type="column" n="R13">ルニ任脉ヨリ二寸開</ab>
+<ab xml:id="c011R14" type="column" n="R14">テ腎經又二寸開テ胃</ab>
+<ab xml:id="c011R15" type="column" n="R15">經ナリ此胃經乳ノ通</ab>
+<ab xml:id="c011R16" type="column" n="R16">リニ中ルナリ即乳中</ab>
+<ab xml:id="c011R17" type="column" n="R17">ノ穴ハ乳ノ正中ニ取</ab>
+<ab xml:id="c011R18" type="column" n="R18">ナリ又氣血形志篇ニ</ab>
+<ab xml:id="c011R19" type="column" n="R19">兩乳ノ間ノ寸ヲ以背</ab>
+<ab xml:id="c011R20" type="column" n="R20">俞ヲ取ルコトアレハ張</ab>
+<ab xml:id="c011R21" type="column" n="R21">氏ノ説ニ由テ八寸ト</ab>
+<ab xml:id="c011R22" type="column" n="R22">ス然レ𪜈寸法ニ拘ラ</ab>
+<ab xml:id="c011R23" type="column" n="R23">ス骨間ニ求ムヘシ</ab>
+<ab xml:id="c011R24" type="column" n="R24">○骨度篇曰肩ヨリ肘</ab>
+<ab xml:id="c011R25" type="column" n="R25">ニ至テ長一尺七寸肘</ab>
+<ab xml:id="c011R26" type="column" n="R26">ヨリ腕ニ至マテ一尺</ab>
+<ab xml:id="c011R27" type="column" n="R27">喉結　天突　巨骨　雲門　中府　璇璣　天府　極泉　侠白　天泉　青靈　太陰肺經　尺澤　厥陰心包絡　曲澤穴　少陰心經　少海穴　胃經　腎經　任脉</ab>
+<ab xml:id="c011R28" type="column" n="R28">雲門巨骨ノ下任脉璇璣ノ旁六寸</ab>
+<ab xml:id="c011R29" type="column" n="R29">ニアリ缺盆骨ノ下際ヲ肩ノ方</ab>
+<ab xml:id="c011R30" type="column" n="R30">ヘ指ヲ以押ユレハ指ノ止ル處</ab>
+<ab xml:id="c011R31" type="column" n="R31">ニ動脉アリ即是ナリ手ヲアケ</ab>
+<ab xml:id="c011R32" type="column" n="R32">テ取ヘシ</ab>
+<ab xml:id="c011R33" type="column" n="R33">中府雲門ノ下一寸乳ノ上三肋</ab>
+<ab xml:id="c011R34" type="column" n="R34">ノ間ニアリ仰ニ取ヘシ肺ノ</ab>
+<ab xml:id="c011R35" type="column" n="R35">募ナリ明堂經ニハ雲門ノ下</ab>
+<ab xml:id="c011R36" type="column" n="R36">一寸六分トアレ𪜈肋骨ノ間</ab>
+<ab xml:id="c011R37" type="column" n="R37">ニ求ルヲ要トス</ab>
+<ab xml:id="c011R38" type="column" n="R38">天府脇下横紋ノ頭ニ假点</ab>
+<ab xml:id="c011R39" type="column" n="R39">ヲ〆夫ヨリ尺澤ノ穴ヲ</ab>
+<ab xml:id="c011R40" type="column" n="R40">目當ニ〆三寸ニ取鼻ヲ</ab>
+<ab xml:id="c011R41" type="column" n="R41">押ヘテ臂ヲ張レハ臑ノ</ab>
+<ab xml:id="c011R42" type="column" n="R42">内廉ニ脉ノ動スル處是</ab>
+<ab xml:id="c011R43" type="column" n="R43">ナリ臂ヲ下レハ乳ト相</ab>
+<ab xml:id="c011R44" type="column" n="R44">對ス</ab>
+<ab xml:id="c011R45" type="column" n="R45">侠白天府ノ下二寸尺澤ノ</ab>
+<ab xml:id="c011R46" type="column" n="R46">上五寸ニアリ</ab>
+<ab xml:id="c011R47" type="column" n="R47">尺澤肘ノヲリカヽミノ中</ab>
+<ab xml:id="c011R48" type="column" n="R48">約紋ノ上脉ノ動スル處</ab>
+<ab xml:id="c011R49" type="column" n="R49">甄權曰灸ヲ禁スト</ab>
+<ab xml:id="c011L01" type="column" n="L01">二寸半トアレ𪜈近來</ab>
+<ab xml:id="c011L02" type="column" n="L02">ノ説ニ肩ヨリ肘マテ</ab>
+<ab xml:id="c011L03" type="column" n="L03">ヲ一尺トシ用ルナリ</ab>
+<ab xml:id="c011L04" type="column" n="L04">是又諸説アレ𪜈陰經</ab>
+<ab xml:id="c011L05" type="column" n="L05">ニモ陽經ニモ一尺ト</ab>
+<ab xml:id="c011L06" type="column" n="L06">シテ取レハヨシ</ab>
+<ab xml:id="c011L07" type="column" n="L07">○列缺ノ穴手ヲ以テ</ab>
+<ab xml:id="c011L08" type="column" n="L08">交叉〆食指頭ノアタ</ab>
+<ab xml:id="c011L09" type="column" n="L09">ルヲヲシテ見レハ筋</ab>
+<ab xml:id="c011L10" type="column" n="L10">骨ノ間罅アリ即是ナ</ab>
+<ab xml:id="c011L11" type="column" n="L11">リ靈樞ニ腕上分間腕</ab>
+<ab xml:id="c011L12" type="column" n="L12">ヲ去コト一寸半別ニ陽</ab>
+<ab xml:id="c011L13" type="column" n="L13">明ニ入ト云モノ是ナ</ab>
+<ab xml:id="c011L14" type="column" n="L14">リ本經ヨリ二分ハカ</ab>
+<ab xml:id="c011L15" type="column" n="L15">リ外側ヘヨリ骨間ニ</ab>
+<ab xml:id="c011L16" type="column" n="L16">取ヘシ</ab>
+<ab xml:id="c011L17" type="column" n="L17">交叉之圖</ab>
+<ab xml:id="c011L18" type="column" n="L18">尺澤　肺經　心包絡經　心經　孔最　列缺　經渠　大淵　魚際　少商　列缺</ab>
+<ab xml:id="c011L19" type="column" n="L19">孔最腕ノ横文上七寸ニアリ</ab>
+<ab xml:id="c011L20" type="column" n="L20">列缺靈樞ニ枕上分間腕ヲ去</ab>
+<ab xml:id="c011L21" type="column" n="L21">コト寸半別レテ陽明ニ走ト</ab>
+<ab xml:id="c011L22" type="column" n="L22">云資生經ノ説ニ手ヲ交叉</ab>
+<ab xml:id="c011L23" type="column" n="L23">〆取ル圖ノ如シ</ab>
+<ab xml:id="c011L24" type="column" n="L24">經渠是モ寸口ノ中ナリ靈樞</ab>
+<ab xml:id="c011L25" type="column" n="L25">經ニ動〆止マラス經トス</ab>
+<ab xml:id="c011L26" type="column" n="L26">ト云</ab>
+<ab xml:id="c011L27" type="column" n="L27">大淵魚際ノ上五分ホトニテ</ab>
+<ab xml:id="c011L28" type="column" n="L28">寸口ノ脉中ニアリ</ab>
+<ab xml:id="c011L29" type="column" n="L29">魚際大指ノ本節ノ後内廉陷</ab>
+<ab xml:id="c011L30" type="column" n="L30">中ニアリ或云本節ノ後散</ab>
+<ab xml:id="c011L31" type="column" n="L31">脉ノ中ニアリ因テ手腕</ab>
+<ab xml:id="c011L32" type="column" n="L32">ナリト云ヘ𪜈人ニヨリテ</ab>
+<ab xml:id="c011L33" type="column" n="L33">本節ノ後マテ脉ノ余勢見</ab>
+<ab xml:id="c011L34" type="column" n="L34">ユル者アレハ此處ニ取ヲ</ab>
+<ab xml:id="c011L35" type="column" n="L35">ヨシトス</ab>
+<ab xml:id="c011L36" type="column" n="L36">少商大指ノ内カタ爪ノ生際</ab>
+<ab xml:id="c011L37" type="column" n="L37">一分ハカリニアリ</ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/11"/>
+<ab xml:id="c012R01" type="label" n="R01">手陽明大腸經</ab>
+<ab xml:id="c012R02" type="column" n="R02">肘ヨリ腕マテノ諸穴</ab>
+<ab xml:id="c012R03" type="column" n="R03">ニハ陽谷ヨリ肘ノ尖</ab>
+<ab xml:id="c012R04" type="column" n="R04">マテ一尺二寸半ト云</ab>
+<ab xml:id="c012R05" type="column" n="R05">ヲ用ユ</ab>
+<ab xml:id="c012R06" type="column" n="R06">○肩ヨリ肘マテノ諸</ab>
+<ab xml:id="c012R07" type="column" n="R07">穴ハ大椎ヨリ肘尻マ</ab>
+<ab xml:id="c012R08" type="column" n="R08">テ一尺七寸ト云法ヲ</ab>
+<ab xml:id="c012R09" type="column" n="R09">用レ𪜈寸法ニハ拘ラ</ab>
+<ab xml:id="c012R10" type="column" n="R10">ス取コト圖中ニ詳ニス</ab>
+<ab xml:id="c012R11" type="column" n="R11">○温溜甲乙經明堂等</ab>
+<ab xml:id="c012R12" type="column" n="R12">諸説異ナレ𪜈服部氏</ab>
+<ab xml:id="c012R13" type="column" n="R13">ノ説ニ温溜一名ハ蛇</ab>
+<ab xml:id="c012R14" type="column" n="R14">頭ト云此穴ノ處肉高</ab>
+<ab xml:id="c012R15" type="column" n="R15">起ス蛇ノ卧タル如シ</ab>
+<ab xml:id="c012R16" type="column" n="R16">其頭ト思フ處ヘ付レ</ab>
+<ab xml:id="c012R17" type="column" n="R17">ハ五六寸ニアタルト</ab>
+<ab xml:id="c012R18" type="column" n="R18">此説得タリトス又曲</ab>
+<ab xml:id="c012R19" type="column" n="R19">池ト陽谿ノ間ニ取ル</ab>
+<ab xml:id="c012R20" type="column" n="R20">ト云モ亦ヨシ</ab>
+<ab xml:id="c012R21" type="column" n="R21">○曲池肘髎五里ヲ求</ab>
+<ab xml:id="c012R22" type="column" n="R22">ルニハ先曲池ヲ定メ</ab>
+<ab xml:id="c012R23" type="column" n="R23">ヲレヨリ指ヲ以臂臑</ab>
+<ab xml:id="c012R24" type="column" n="R24">ノ方ヘ三寸ハカリ押</ab>
+<ab xml:id="c012R25" type="column" n="R25">行ケハ指ノ腹ホトノ</ab>
+<ab xml:id="c012R26" type="column" n="R26">物コリ〱スル處ヲ按</ab>
+<ab xml:id="c012R27" type="column" n="R27">胛骨　巨骨　肩髃　臂臑　小腸經　三焦經　五里　曲池　肘髎　三焦經天井ノ穴　三里　上廉　下廉　温溜　偏歴　陽谿　合谷　三間　二間　商陽</ab>
+<ab xml:id="c012R28" type="column" n="R28">巨骨肩髃ノ後斜ニ少シ外廉前ノ巨骨ト背ノ</ab>
+<ab xml:id="c012R29" type="column" n="R29">胛骨ト又ル骨ノ間陷ナル處ナリ</ab>
+<ab xml:id="c012R30" type="column" n="R30">肩髃臂ヲ少シ舉レハ肩ノ端ニ穴アリ此</ab>
+<ab xml:id="c012R31" type="column" n="R31">處ナリ若臂ヲ舉スキレハ見エス程ヨ</ab>
+<ab xml:id="c012R32" type="column" n="R32">ク舉テ取ヘシ</ab>
+<ab xml:id="c012R33" type="column" n="R33">臂臑曲池ノ方ヨリ肩髃ヲ的ニ指ヲ以押上レ</ab>
+<ab xml:id="c012R34" type="column" n="R34">ハ臂ノ肉高起スル處ニ止ル即是ナリ又云曲</ab>
+<ab xml:id="c012R35" type="column" n="R35">池ノ上七寸ニアリト手ヲ舉テ取ヘシ</ab>
+<ab xml:id="c012R36" type="column" n="R36">五里曲池ノ上三寸之ヲ按ハ痠痛スル處玉版篇</ab>
+<ab xml:id="c012R37" type="column" n="R37">曰五里ニ迎ト此ナリ詳ニ標注ニ誌ス</ab>
+<ab xml:id="c012R38" type="column" n="R38">肘髎肘ノ大骨ノ外廉陷ナル中類經ニ天井トナ</ab>
+<ab xml:id="c012R39" type="column" n="R39">ラヒ相去コト一寸四分ト云</ab>
+<ab xml:id="c012R40" type="column" n="R40">◇曲池肘ヲ曲テ臂ニアテ掌ヲ内ヘムケテ取</ab>
+<ab xml:id="c012R41" type="column" n="R41">肘曲ル處横紋端輔骨ノ方ヘヨセテ<hi rend="bracketed">痠痛スル｜處ナリ</hi></ab>
+<ab xml:id="c012R42" type="column" n="R42">三里曲池ノ下二寸按之肉起兌肉ノ端</ab>
+<ab xml:id="c012R43" type="column" n="R43">上廉曲池ノ下三寸</ab>
+<ab xml:id="c012R44" type="column" n="R44">下廉曲池ノ下四寸</ab>
+<ab xml:id="c012R45" type="column" n="R45">温溜手ヲ握リ力ヲ入ル外ノ方反ヲ</ab>
+<ab xml:id="c012R46" type="column" n="R46">スレハ溝ノ如キ處アリ其溝ヲ指</ab>
+<ab xml:id="c012R47" type="column" n="R47">ヲ以押上指ノ止ル處ナリ</ab>
+<ab xml:id="c012R48" type="column" n="R48">●合谷拇指食指ノ間岐骨際聖</ab>
+<ab xml:id="c012R49" type="column" n="R49">濟ニ姙婦禁灸トアリ齲齒</ab>
+<ab xml:id="c012R50" type="column" n="R50">痛ヲ治メ奇驗アリ</ab>
+<ab xml:id="c012R51" type="column" n="R51">二間食指本節ノ前此處小骨ナ</ab>
+<ab xml:id="c012R52" type="column" n="R52">リ其前ニ取ル</ab>
+<ab xml:id="c012R53" type="column" n="R53">商陽食指爪際ニ有入門ニ禁灸ト有リ</ab>
+<ab xml:id="c012R54" type="column" n="R54">三間食指本節ノ後陷中</ab>
+<ab xml:id="c012R55" type="column" n="R55">陽谷合谷ノ後手ヲ握レハ</ab>
+<ab xml:id="c012R56" type="column" n="R56">クホム處ナリ</ab>
+<ab xml:id="c012R57" type="column" n="R57">偏歴腕ノ後ニ有陽谷ノ</ab>
+<ab xml:id="c012R58" type="column" n="R58">後三寸ニ有是ヨリ別</ab>
+<ab xml:id="c012R59" type="column" n="R59">レテ太陰ニ入ト云</ab>
+<ab xml:id="c012L01" type="column" n="L01">ハ甚痛ム是五里ノ穴</ab>
+<ab xml:id="c012L02" type="column" n="L02">ナリ曲池ト五里ノ間</ab>
+<ab xml:id="c012L03" type="column" n="L03">ニ假点ヲ付次ニ肘ヲ</ab>
+<ab xml:id="c012L04" type="column" n="L04">屈〆曲池ノ向方臂尻</ab>
+<ab xml:id="c012L05" type="column" n="L05">ノ骨ノ際ニ假点ヲ付</ab>
+<ab xml:id="c012L06" type="column" n="L06">此假点ト曲池トノ間</ab>
+<ab xml:id="c012L07" type="column" n="L07">ニ又假点ヲ付而後ニ</ab>
+<ab xml:id="c012L08" type="column" n="L08">手ヲ伸テ曲池ト五里</ab>
+<ab xml:id="c012L09" type="column" n="L09">ト正中ニ假点ヲシテ</ab>
+<ab xml:id="c012L10" type="column" n="L10">彼曲池ト肘尻トノ正</ab>
+<ab xml:id="c012L11" type="column" n="L11">中ノ假点ヲ見合テ曲</ab>
+<ab xml:id="c012L12" type="column" n="L12">池ト五里トノ正中ノ</ab>
+<ab xml:id="c012L13" type="column" n="L13">假点ト相對〆付ル是</ab>
+<ab xml:id="c012L14" type="column" n="L14">肘髎ノ穴ナリ心ヲ留</ab>
+<ab xml:id="c012L15" type="column" n="L15">テ味フヘシ</ab>
+<ab xml:id="c012L16" type="column" n="L16">○結喉ヨリ扶突マテ</ab>
+<ab xml:id="c012L17" type="column" n="L17">ノ寸ニハ同身寸ヲ用</ab>
+<ab xml:id="c012L18" type="column" n="L18">テ可ナリ</ab>
+<ab xml:id="c012L19" type="column" n="L19">○天鼎ト扶突ノ寸法</ab>
+<ab xml:id="c012L20" type="column" n="L20">ニハ結喉ヨリ缺盆マ</ab>
+<ab xml:id="c012L21" type="column" n="L21">テ四寸ト云ヲ用ユ</ab>
+<ab xml:id="c012L22" type="column" n="L22">○水溝ヨリ迎香マテ</ab>
+<ab xml:id="c012L23" type="column" n="L23">ノ寸法ニハ兩ノ顴骨</ab>
+<ab xml:id="c012L24" type="column" n="L24">ヲ去コト七寸ト云法ヲ</ab>
+<ab xml:id="c012L25" type="column" n="L25">用フヘシ顴骨トハ目</ab>
+<ab xml:id="c012L26" type="column" n="L26">缺盆　天鼎　扶突　胃經大迎穴　結喉　胃經地倉穴　禾髎　迎香　顴骨　任脉承漿穴　任脉水溝穴</ab>
+<ab xml:id="c012L27" type="column" n="L27">天鼎缺盆ノ上直ニ扶突氣舍ノ</ab>
+<ab xml:id="c012L28" type="column" n="L28">後一寸五分ニアリト甲乙經</ab>
+<ab xml:id="c012L29" type="column" n="L29">ニアリ氣舍ハ胃經ノ穴ナリ</ab>
+<ab xml:id="c012L30" type="column" n="L30">扶突結喉ノ正中ヨリ横ニ三寸</ab>
+<ab xml:id="c012L31" type="column" n="L31">ニアリ大迎ノ直下ニアタル</ab>
+<ab xml:id="c012L32" type="column" n="L32">甲乙經人迎ノ後一寸五分ト</ab>
+<ab xml:id="c012L33" type="column" n="L33">云彙解ヲ按スルニ人迎ト一</ab>
+<ab xml:id="c012L34" type="column" n="L34">大筋ヲ隔テ是穴ナリトアリ</ab>
+<ab xml:id="c012L35" type="column" n="L35">禾髎ハ人中ノ旁五分ニアリ入</ab>
+<ab xml:id="c012L36" type="column" n="L36">門ニ禁灸トアリ</ab>
+<ab xml:id="c012L37" type="column" n="L37">迎香禾髎ノ上一寸鼻穴ノ外廉</ab>
+<ab xml:id="c012L38" type="column" n="L38">ニアタル外臺ニ灸スヘカラ</ab>
+<ab xml:id="c012L39" type="column" n="L39">スト云</ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/12"/>
+<ab xml:id="c013R01" type="label" n="R01">足陽明胃經</ab>
+<ab xml:id="c013R02" type="column" n="R02">ノ下ノ高キ骨ノコト〻</ab>
+<ab xml:id="c013R03" type="column" n="R03">○胃部ノ横ノ寸法ニ</ab>
+<ab xml:id="c013R04" type="column" n="R04">ハ兩乳ノ間ヲ八寸ト</ab>
+<ab xml:id="c013R05" type="column" n="R05">〆用之縱ノ寸ニハ天</ab>
+<ab xml:id="c013R06" type="column" n="R06">突ヨリ岐骨マテ九寸</ab>
+<ab xml:id="c013R07" type="column" n="R07">ト〆用テ度ルナリ</ab>
+<ab xml:id="c013R08" type="column" n="R08">○氣戸庫房ホノ諸穴</ab>
+<ab xml:id="c013R09" type="column" n="R09">肋骨ノ間ニ求ル故ニ</ab>
+<ab xml:id="c013R10" type="column" n="R10">皆仰テ取ル仰ケハ肋</ab>
+<ab xml:id="c013R11" type="column" n="R11">骨ヨク見レルナリ</ab>
+<ab xml:id="c013R12" type="column" n="R12">○此經腹部ノ諸穴中</ab>
+<ab xml:id="c013R13" type="column" n="R13">行ノ開二寸トス醫學</ab>
+<ab xml:id="c013R14" type="column" n="R14">原理十四經等ニハ三</ab>
+<ab xml:id="c013R15" type="column" n="R15">寸トアリ甲乙類經等</ab>
+<ab xml:id="c013R16" type="column" n="R16">ニハ二寸トアリ今從</ab>
+<ab xml:id="c013R17" type="column" n="R17">之辨肺經ノ標ニアリ</ab>
+<ab xml:id="c013R18" type="column" n="R18">○不容或傳云肋骨ノ</ab>
+<ab xml:id="c013R19" type="column" n="R19">端隘陜ニ〆二寸開キ</ab>
+<ab xml:id="c013R20" type="column" n="R20">ハ肋骨上ニアタル故</ab>
+<ab xml:id="c013R21" type="column" n="R21">鍼灸ヲ施コトアタハス</ab>
+<ab xml:id="c013R22" type="column" n="R22">故ニ巨闕ヨリ開コト其</ab>
+<ab xml:id="c013R23" type="column" n="R23">骨ノ廣サニ隨テ肋骨</ab>
+<ab xml:id="c013R24" type="column" n="R24">ノ端ニスリ付テ付ヘ</ab>
+<ab xml:id="c013R25" type="column" n="R25">シ不容ノ名肋骨ノ間</ab>
+<ab xml:id="c013R26" type="column" n="R26">缺盆　氣舍　水突　人迎　大迎　頰車　結喉　地倉　巨髎　下關　四白　承泣　膽經客主人　頭維　神庭</ab>
+<ab xml:id="c013R27" type="column" n="R27">氣舍人迎ノ直下天突ヲ夾ミ陷ナル中</ab>
+<ab xml:id="c013R28" type="column" n="R28">ニアリ</ab>
+<ab xml:id="c013R29" type="column" n="R29">水突人迎ト氣舍トノ間正中ニアリ</ab>
+<ab xml:id="c013R30" type="column" n="R30">人迎甲乙經ニ頸ノ大脉手ニ應ス結喉</ab>
+<ab xml:id="c013R31" type="column" n="R31">ヲ侠ム以テ五臟ノ氣ヲ候フ灸ヲセ</ab>
+<ab xml:id="c013R32" type="column" n="R32">ス鍼ヲ深ク刺ヘカラスト諸書ニ結</ab>
+<ab xml:id="c013R33" type="column" n="R33">喉ノ旁一寸五分トアレ𪜈頸側ノ諸</ab>
+<ab xml:id="c013R34" type="column" n="R34">穴ハ寸法ヲ用ス但筋ノ前後ニ取ル</ab>
+<ab xml:id="c013R35" type="column" n="R35">此古法ナリ</ab>
+<ab xml:id="c013R36" type="column" n="R36">大迎曲頷ノ廉ヨリ頤ノ方ヘ去コト一寸</ab>
+<ab xml:id="c013R37" type="column" n="R37">三分頤ヲタヽキテ見レハ陷ナル處</ab>
+<ab xml:id="c013R38" type="column" n="R38">ナリ動脉アリ</ab>
+<ab xml:id="c013R39" type="column" n="R39">頰車耳ノ下曲頰ノ端陷ナル處口ヲ開</ab>
+<ab xml:id="c013R40" type="column" n="R40">ケハ孔アリ千金方曰卒中風口禁不</ab>
+<ab xml:id="c013R41" type="column" n="R41">開者ニ灸スヘシト</ab>
+<ab xml:id="c013R42" type="column" n="R42">下關客主人ノ下耳前動脉ノ下廉口ヲ</ab>
+<ab xml:id="c013R43" type="column" n="R43">合スレハ穴アリ口ヲ開ケハ骨ノ合</ab>
+<ab xml:id="c013R44" type="column" n="R44">處ニテ之ヲ按ハ齒ニ通〆痛ム</ab>
+<ab xml:id="c013R45" type="column" n="R45">地倉口ノワキ四分ニ有口ヲ開ケハ少動脉</ab>
+<ab xml:id="c013R46" type="column" n="R46">アリ久ク風ヲ患タル者ハ脉ウタスト云</ab>
+<ab xml:id="c013R47" type="column" n="R47">巨髎四白ノ下鼻孔旁八分水溝ト平カナリ伝</ab>
+<ab xml:id="c013R48" type="column" n="R48">𪜈水溝ヨリ上ニアタル甲乙經禁灸ト有</ab>
+<ab xml:id="c013R49" type="column" n="R49">四白目ノ正中ノ下一寸ニアリ</ab>
+<ab xml:id="c013R50" type="column" n="R50">承泣目ノ正中ノ下七分斗リニ半月形ノ骨</ab>
+<ab xml:id="c013R51" type="column" n="R51">アリ其上廉ニ付ル</ab>
+<ab xml:id="c013R52" type="column" n="R52">缺盆肩ノ上横</ab>
+<ab xml:id="c013R53" type="column" n="R53">タハル骨ノ</ab>
+<ab xml:id="c013R54" type="column" n="R54">上陷中任脉</ab>
+<ab xml:id="c013R55" type="column" n="R55">ヲ去コト四寸</ab>
+<ab xml:id="c013R56" type="column" n="R56">乳ノ上ニア</ab>
+<ab xml:id="c013R57" type="column" n="R57">タル甲乙經</ab>
+<ab xml:id="c013R58" type="column" n="R58">深刺ヲ禁ス</ab>
+<ab xml:id="c013R59" type="column" n="R59">頭維神庭ノ旁四寸</ab>
+<ab xml:id="c013R60" type="column" n="R60">五分額ノ角髮際</ab>
+<ab xml:id="c013R61" type="column" n="R61">ニアリ入門ニ六</ab>
+<ab xml:id="c013R62" type="column" n="R62">寸ト云ハ非ナリ</ab>
+<ab xml:id="c013L01" type="column" n="L01">ヘ容レサルノ義ナリ</ab>
+<ab xml:id="c013L02" type="column" n="L02">先不容ヲ定テ其廣ニ</ab>
+<ab xml:id="c013L03" type="column" n="L03">從テ承滿梁門等ノ諸</ab>
+<ab xml:id="c013L04" type="column" n="L04">穴ヲ定ム</ab>
+<ab xml:id="c013L05" type="column" n="L05">○水道衆英二分二寸</ab>
+<ab xml:id="c013L06" type="column" n="L06">トス今是ニ從フ</ab>
+<ab xml:id="c013L07" type="column" n="L07">○歸來十四經ニ水道</ab>
+<ab xml:id="c013L08" type="column" n="L08">下一寸トアリ今明堂</ab>
+<ab xml:id="c013L09" type="column" n="L09">ニ從テ一寸トス</ab>
+<ab xml:id="c013L10" type="column" n="L10">○岐骨ヨリ臍中ニテ</ab>
+<ab xml:id="c013L11" type="column" n="L11">八寸トシ臍中ヨリ横</ab>
+<ab xml:id="c013L12" type="column" n="L12">骨マテ五寸トス此法</ab>
+<ab xml:id="c013L13" type="column" n="L13">ニテ度ヘシ尚任脉ノ</ab>
+<ab xml:id="c013L14" type="column" n="L14">註ニ詳ニス</ab>
+<ab xml:id="c013L15" type="column" n="L15">○髀關ヨリ梁丘マテ</ab>
+<ab xml:id="c013L16" type="column" n="L16">ノ寸法ハ髀關ヨリ膝</ab>
+<ab xml:id="c013L17" type="column" n="L17">中マテ一尺九寸ト云</ab>
+<ab xml:id="c013L18" type="column" n="L18">ヲ用ユ此寸法ヲ取ニ</ab>
+<ab xml:id="c013L19" type="column" n="L19">ハ先側卧サセ股ヲ腹</ab>
+<ab xml:id="c013L20" type="column" n="L20">ニアテ腰ノ折目ノ横</ab>
+<ab xml:id="c013L21" type="column" n="L21">文ヨリ足ヲ屈メ外輔</ab>
+<ab xml:id="c013L22" type="column" n="L22">骨ノ折目マテヲ一尺</ab>
+<ab xml:id="c013L23" type="column" n="L23">九寸ト取ナリ</ab>
+<ab xml:id="c013L24" type="column" n="L24">○伏兔十四經類經衆</ab>
+<ab xml:id="c013L25" type="column" n="L25">英等云一云膝蓋ノ上</ab>
+<ab xml:id="c013L26" type="column" n="L26">結喉　缺盆　氣戸　庫房　屋翳　膺窓　乳中　乳根　乳根骨間　不容　巨闕　承滿　梁門　關門　太乙　滑肉門　天樞　外陵　大巨　水道　歸來　氣衝　甲乙禁灸　資生禁刺　任脉中行　臍　横骨</ab>
+<ab xml:id="c013L27" type="column" n="L27">氣戸肩ノ下横ハル骨ノ下中行ヲ去</ab>
+<ab xml:id="c013L28" type="column" n="L28">コト四寸ニアリ以下乳根ノ穴マテ</ab>
+<ab xml:id="c013L29" type="column" n="L29">皆中行任脉ヲ開去四寸</ab>
+<ab xml:id="c013L30" type="column" n="L30">庫房氣戸ノ下一寸六分</ab>
+<ab xml:id="c013L31" type="column" n="L31">屋翳庫房ノ下一寸六分</ab>
+<ab xml:id="c013L32" type="column" n="L32">膺窓屋翳ノ下一寸六分</ab>
+<ab xml:id="c013L33" type="column" n="L33">乳中乳ノ中ニアリ甲乙經刺灸ヲ禁</ab>
+<ab xml:id="c013L34" type="column" n="L34">ス</ab>
+<ab xml:id="c013L35" type="column" n="L35">乳根乳中ノ下一寸六分千金云乳下</ab>
+<ab xml:id="c013L36" type="column" n="L36">第一肋間宛ミ中</ab>
+<ab xml:id="c013L37" type="column" n="L37">不容巨闕ノ旁二寸ニ在<hi rend="bracketed">以下水道マテ中行ヲ去コト｜皆二寸口訣標注ニアリ</hi></ab>
+<ab xml:id="c013L38" type="column" n="L38">承滿不容ノ下一寸上脘ニ相對ス</ab>
+<ab xml:id="c013L39" type="column" n="L39">梁門承滿ノ下一寸中脘ニ相對ス</ab>
+<ab xml:id="c013L40" type="column" n="L40">關門梁門ノ下一寸建里ニ相對ス</ab>
+<ab xml:id="c013L41" type="column" n="L41">太乙關門ノ下一寸下脘ニ相對ス</ab>
+<ab xml:id="c013L42" type="column" n="L42">滑肉門太乙ノ下一寸水分ニ相對ス</ab>
+<ab xml:id="c013L43" type="column" n="L43">天樞臍旁二寸大腸ノ募ナリ千金曰魂魄</ab>
+<ab xml:id="c013L44" type="column" n="L44">ノ舍鍼スヘカラス孕婦禁灸</ab>
+<ab xml:id="c013L45" type="column" n="L45">外陵天樞ノ下一寸<hi rend="bracketed">景岳全書在臍左右各開一寸｜半灸疝立効</hi></ab>
+<ab xml:id="c013L46" type="column" n="L46">大巨外陵ノ下一寸<hi rend="bracketed">甲乙千金外臺ハ大巨ノ下三｜寸トス</hi></ab>
+<ab xml:id="c013L47" type="column" n="L47">水道大巨ノ下一寸</ab>
+<ab xml:id="c013L48" type="column" n="L48">歸來水道ノ下一寸横骨ノ上</ab>
+<ab xml:id="c013L49" type="column" n="L49">氣衝歸來ノ下少ク斜ニ付ル此處ヲ探レ</ab>
+<ab xml:id="c013L50" type="column" n="L50">ハ小兒ノ如塊有是ヲ鼷鼠ト云其上ノ</ab>
+<ab xml:id="c013L51" type="column" n="L51">動脉宛中骨空論ニ毛際動脉トアリ</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">七寸トアリ人ノ骨度</ab>
+<ab xml:id="c014R02" type="column" n="R02">ニ從テ七寸ニモ六寸</ab>
+<ab xml:id="c014R03" type="column" n="R03">ニモ取ヘシ膝上ヲ按</ab>
+<ab xml:id="c014R04" type="column" n="R04">擦スレハ肉高起シ兔</ab>
+<ab xml:id="c014R05" type="column" n="R05">ノ卧タルカ如キ處ア</ab>
+<ab xml:id="c014R06" type="column" n="R06">リ外ニ傳アリ左ニシ</ab>
+<ab xml:id="c014R07" type="column" n="R07">ルス</ab>
+<ab xml:id="c014R08" type="column" n="R08">○戴傳云ヒサヽツキ</ab>
+<ab xml:id="c014R09" type="column" n="R09">膝皿ス高ミニ假点シ</ab>
+<ab xml:id="c014R10" type="column" n="R10">次ニクホミニ假点シ</ab>
+<ab xml:id="c014R11" type="column" n="R11">其兩假ノ正中ニ又假</ab>
+<ab xml:id="c014R12" type="column" n="R12">点シ而後右ノ高ミノ</ab>
+<ab xml:id="c014R13" type="column" n="R13">假点ヨリ氣衝ノ穴ヲ</ab>
+<ab xml:id="c014R14" type="column" n="R14">的ニ一尺二寸ニ髀關</ab>
+<ab xml:id="c014R15" type="column" n="R15">ノ穴ヲ付又中ノ假点</ab>
+<ab xml:id="c014R16" type="column" n="R16">ヨリ髀關ヲ的ニ六寸</ab>
+<ab xml:id="c014R17" type="column" n="R17">ヲ伏兔ノ穴トスサテ</ab>
+<ab xml:id="c014R18" type="column" n="R18">又陷ミノ假点ヨリ伏</ab>
+<ab xml:id="c014R19" type="column" n="R19">兔ヲ的ニ三寸ヲ陰市</ab>
+<ab xml:id="c014R20" type="column" n="R20">トス</ab>
+<ab xml:id="c014R21" type="column" n="R21">○三里ヨリ以下ノ穴</ab>
+<ab xml:id="c014R22" type="column" n="R22">ハ膝ヨリ外踝ノ下マ</ab>
+<ab xml:id="c014R23" type="column" n="R23">テ一尺六寸ト云法ヲ</ab>
+<ab xml:id="c014R24" type="column" n="R24">用又脾經腎經肝經ニ</ab>
+<ab xml:id="c014R25" type="column" n="R25">ハ内輔骨ノ下廉ヨリ</ab>
+<ab xml:id="c014R26" type="column" n="R26">跟　厲兌　跗　陷谷　外踝　内庭　衝陽　解谿　下巨虚　條口　豐隆　上巨虚　三里　犢鼻　膕　外輔骨　梁丘　陰市　伏兔　髀關</ab>
+<ab xml:id="c014R27" type="column" n="R27">☽厲兌中指ノ外旁爪際ヲ去一分斗</ab>
+<ab xml:id="c014R28" type="column" n="R28">△内庭中指外ノ間陷ナル者ノ中</ab>
+<ab xml:id="c014R29" type="column" n="R29">□陷谷中指外ノ間本節ノ後</ab>
+<ab xml:id="c014R30" type="column" n="R30">●衝陽足跗上五寸斗ニ〆脉ノ動ス</ab>
+<ab xml:id="c014R31" type="column" n="R31">ル處アリ仲景所<hi rend="bracketed">レ</hi>謂跗陽ノ脉ト</ab>
+<ab xml:id="c014R32" type="column" n="R32">ハ即是ナリ刺禁論ニ跗上大脉</ab>
+<ab xml:id="c014R33" type="column" n="R33">ヲ刺出<hi rend="bracketed">レ</hi>血不<hi rend="bracketed">レ</hi>止死ス云者是ナリ</ab>
+<ab xml:id="c014R34" type="column" n="R34">○解谿衝陽ヲ上ルコト一寸五分斗ニ</ab>
+<ab xml:id="c014R35" type="column" n="R35">アリ大指ノ次指ノ通ヨリ指ヲ</ab>
+<ab xml:id="c014R36" type="column" n="R36">以押上レハ足クヒノ處<hi rend="bracketed">草鞋ノ紐｜ヲ結フ處</hi></ab>
+<ab xml:id="c014R37" type="column" n="R37">豐隆外踝上八寸本經ヨリ開コト五分斗經</ab>
+<ab xml:id="c014R38" type="column" n="R38">脉篇ニ足陽明之別名豐隆云踝ヲ去コト</ab>
+<ab xml:id="c014R39" type="column" n="R39">八寸ト云ハ即是ナリ</ab>
+<ab xml:id="c014R40" type="column" n="R40">下巨虚三里ノ下六寸ニアリ<hi rend="bracketed">入門</hi></ab>
+<ab xml:id="c014R41" type="column" n="R41">條口三里ノ下五寸ニアリ</ab>
+<ab xml:id="c014R42" type="column" n="R42">上巨虚三里ノ下三寸</ab>
+<ab xml:id="c014R43" type="column" n="R43">三里膝眼下三寸脛上ヲ指ニテ按上リテ</ab>
+<ab xml:id="c014R44" type="column" n="R44">指止ル處ノ外廉ニアリ膝ヲ立踵ヲ地</ab>
+<ab xml:id="c014R45" type="column" n="R45">ニ付テ取强ク押ハ衝陽ノ脉ト止ルナ</ab>
+<ab xml:id="c014R46" type="column" n="R46">リ類經曰小兒禁<hi rend="bracketed">レ</hi>灸</ab>
+<ab xml:id="c014R47" type="column" n="R47">犢鼻膝ヨリ押下脛外旁筋骨間指止處<hi rend="bracketed">屈足｜取<hi rend="bracketed">レ</hi>之</hi></ab>
+<ab xml:id="c014R48" type="column" n="R48">梁丘膝上二寸兩筋ノ間ニアリ</ab>
+<ab xml:id="c014R49" type="column" n="R49">陰市膝上三寸ニアリ拜スル形ニテ取刺腰</ab>
+<ab xml:id="c014R50" type="column" n="R50">痛論ノ注ニ伏兔ノ下陷中ニアリ灸三壯</ab>
+<ab xml:id="c014R51" type="column" n="R51">伏兔膝上六寸起肉間正坐〆取ル<hi rend="bracketed">甲乙禁灸</hi></ab>
+<ab xml:id="c014R52" type="column" n="R52">髀關伏兔ノ後膝皿ノ際ヨリ一尺二寸ニア</ab>
+<ab xml:id="c014R53" type="column" n="R53">リ類經禁灸</ab>
+<ab xml:id="c014L01" type="label" n="L01">足太陰脾經</ab>
+<ab xml:id="c014L02" type="column" n="L02">内踝ノ下マテ一尺三</ab>
+<ab xml:id="c014L03" type="column" n="L03">寸云ヲ用ユ尚左ニシ</ab>
+<ab xml:id="c014L04" type="column" n="L04">ルス</ab>
+<ab xml:id="c014L05" type="column" n="L05">○解谿刺瘧論註曰衝</ab>
+<ab xml:id="c014L06" type="column" n="L06">陽後三寸半トアリ甲</ab>
+<ab xml:id="c014L07" type="column" n="L07">乙經ニハ一寸半トア</ab>
+<ab xml:id="c014L08" type="column" n="L08">リ氣穴論ノ注ニハ二</ab>
+<ab xml:id="c014L09" type="column" n="L09">寸半トアリ然𪜈圖中</ab>
+<ab xml:id="c014L10" type="column" n="L10">ノ取ヤウニテハ寸法</ab>
+<ab xml:id="c014L11" type="column" n="L11">ハイラヌナリ</ab>
+<ab xml:id="c014L12" type="column" n="L12">○髀關甲乙聚英入門</ab>
+<ab xml:id="c014L13" type="column" n="L13">等ニ膝上伏兔ノ後交</ab>
+<ab xml:id="c014L14" type="column" n="L14">文ノ中ニ在云テ寸ヲ</ab>
+<ab xml:id="c014L15" type="column" n="L15">不<hi rend="bracketed">レ</hi>載圖翼ニ曰膝上一</ab>
+<ab xml:id="c014L16" type="column" n="L16">尺一寸ト今從之</ab>
+<ab xml:id="c014L17" type="column" n="L17">○肘上ノ諸穴ハ中指</ab>
+<ab xml:id="c014L18" type="column" n="L18">ノ同身寸ヲ用テヨシ</ab>
+<ab xml:id="c014L19" type="column" n="L19">後ノ脾經モ之ニ倣ヘ</ab>
+<ab xml:id="c014L20" type="column" n="L20">○三陰交千金曰狂邪</ab>
+<ab xml:id="c014L21" type="column" n="L21">驚癇灸<hi rend="bracketed">二</hi>乘命<hi rend="bracketed">一</hi>穴在<hi rend="bracketed">二</hi>内踝</ab>
+<ab xml:id="c014L22" type="column" n="L22">後上行三寸動脉上<hi rend="bracketed">一</hi>又</ab>
+<ab xml:id="c014L23" type="column" n="L23">曰婦人漏下灸<hi rend="bracketed">二</hi>太陰<hi rend="bracketed">一</hi>名<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c014L24" type="column" n="L24">三陰交<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c014L25" type="column" n="L25">○彙解曰内輔骨ヨリ</ab>
+<ab xml:id="c014L26" type="column" n="L26">箕門　血海　内輔骨　膝蓋　膕　陰陵泉　地機　漏谷　三陰交　内踝　商丘　跗　公孫　太白　大都　隱白</ab>
+<ab xml:id="c014L27" type="column" n="L27">箕門血海ノ上六寸内股魚腹ニ似タル處ヲ</ab>
+<ab xml:id="c014L28" type="column" n="L28">押テ見レハ張タル筋アリ此ヲ起筋云其</ab>
+<ab xml:id="c014L29" type="column" n="L29">中ニ少シ脉ノ動スル處即是ナリ<hi rend="bracketed">入禁<hi rend="bracketed">レ</hi>鍼</hi></ab>
+<ab xml:id="c014L30" type="column" n="L30">血海膝臏ノ上廉ノ通リニ縄ヲ引廻シ陰陵</ab>
+<ab xml:id="c014L31" type="column" n="L31">泉ノ通リヲ其縄ノ上ヨリ二寸ニ取ハ此</ab>
+<ab xml:id="c014L32" type="column" n="L32">穴ニ中ル<hi rend="bracketed">甲乙二寸半ニ作レ｜𪜈二寸ノ誤可ナリ</hi></ab>
+<ab xml:id="c014L33" type="column" n="L33">◇陰陵泉内輔骨ノ下廉ニアリ膽經ノ陽陵</ab>
+<ab xml:id="c014L34" type="column" n="L34">泉内外相對スヤヽ高コト一寸ニアリト類</ab>
+<ab xml:id="c014L35" type="column" n="L35">經ノ説ナリ入門禁灸</ab>
+<ab xml:id="c014L36" type="column" n="L36">地機膝下陰陵泉ノ下五寸漏谷ノ上二寸ニ</ab>
+<ab xml:id="c014L37" type="column" n="L37">アリ足ヲ伸テ取ルヘシ</ab>
+<ab xml:id="c014L38" type="column" n="L38">漏谷三陰交ノ上三寸</ab>
+<ab xml:id="c014L39" type="column" n="L39">三陰交内踝上三寸骨筋間ニアリ千金ニモ</ab>
+<ab xml:id="c014L40" type="column" n="L40">内踝上三寸絶骨宛ミタル中ニアリ昔徐</ab>
+<ab xml:id="c014L41" type="column" n="L41">文伯ナル者此穴ヲ寫〆手ノ合谷ヲ補ヒ</ab>
+<ab xml:id="c014L42" type="column" n="L42">胎ヲ墮セシコトアリ故ニ孕婦ノ禁灸類經</ab>
+<ab xml:id="c014L43" type="column" n="L43">○商丘内踝ノ下少シ前ノ陷中足ノ甲ヲ子</ab>
+<ab xml:id="c014L44" type="column" n="L44">チリミレハ踝ノ前ニ横文アリ其中ニ付</ab>
+<ab xml:id="c014L45" type="column" n="L45">ル前ハ肝經ノ中封後ハ腎經ノ照海ナリ</ab>
+<ab xml:id="c014L46" type="column" n="L46">公孫本節ノ後一寸斗ニアリ核骨ニ從</ab>
+<ab xml:id="c014L47" type="column" n="L47">テ押上レハ指止ル處<hi rend="bracketed">此ヨリ別レテ陽｜明ニ入靈樞</hi></ab>
+<ab xml:id="c014L48" type="column" n="L48">□太白大指本節ノ後内側梅核ノ如</ab>
+<ab xml:id="c014L49" type="column" n="L49">キ骨アリ核骨云其下陷中ニアリ</ab>
+<ab xml:id="c014L50" type="column" n="L50">大都大指本節ノ前ノ下陷中赤白肉ノ際ニアリ</ab>
+<ab xml:id="c014L51" type="column" n="L51">醫學綱目ノ本節ノ前ニ取ノ説是ナリ<hi rend="bracketed">肘后方｜禁鍼</hi></ab>
+<ab xml:id="c014L52" type="column" n="L52">☽隱白大指内側爪ノ生際一分ハカリ去テアリ<hi rend="bracketed">素問</hi></ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">踝骨ニ至マテ一尺三</ab>
+<ab xml:id="c015R02" type="column" n="R02">寸先其中ヲ取六寸</ab>
+<ab xml:id="c015R03" type="column" n="R03">トス少下テ漏谷トス</ab>
+<ab xml:id="c015R04" type="column" n="R04">其下中ヲ取テ乃三陰</ab>
+<ab xml:id="c015R05" type="column" n="R05">交也其六寸半中一寸</ab>
+<ab xml:id="c015R06" type="column" n="R06">半ヲ除テ地機ヲ取皆</ab>
+<ab xml:id="c015R07" type="column" n="R07">脛骨ニ着</ab>
+<ab xml:id="c015R08" type="column" n="R08">○陰陵泉以指按輔骨</ab>
+<ab xml:id="c015R09" type="column" n="R09">後傍骨而上則至輔骨</ab>
+<ab xml:id="c015R10" type="column" n="R10">下指止者此穴也</ab>
+<ab xml:id="c015R11" type="column" n="R11">○陰陵泉ヨリ三陰交</ab>
+<ab xml:id="c015R12" type="column" n="R12">マテノ諸穴ハ内輔骨</ab>
+<ab xml:id="c015R13" type="column" n="R13">ノ下廉ヨリ内踝ノ下</ab>
+<ab xml:id="c015R14" type="column" n="R14">マテ一尺三寸ト〆是</ab>
+<ab xml:id="c015R15" type="column" n="R15">ヲ度ルヘシ</ab>
+<ab xml:id="c015R16" type="column" n="R16">○血海箕門等ノ諸穴</ab>
+<ab xml:id="c015R17" type="column" n="R17">ハ横骨ヨリ内輔骨上</ab>
+<ab xml:id="c015R18" type="column" n="R18">マテ一尺八寸ト〆是</ab>
+<ab xml:id="c015R19" type="column" n="R19">ニテ取ル</ab>
+<ab xml:id="c015R20" type="column" n="R20">○十四經ニ大横ハ腹</ab>
+<ab xml:id="c015R21" type="column" n="R21">哀ノ下三寸五分直ニ</ab>
+<ab xml:id="c015R22" type="column" n="R22">臍旁ニ在ト云〱類經</ab>
+<ab xml:id="c015R23" type="column" n="R23">ニモ腹哀ノ下三寸五</ab>
+<ab xml:id="c015R24" type="column" n="R24">分臍ト平ト云サレ𪜈</ab>
+<ab xml:id="c015R25" type="column" n="R25">三寸五分ト取ハ臍ト</ab>
+<ab xml:id="c015R26" type="column" n="R26">中府　周榮　胸郷　天谿　食竇　大包　期門　日月　腹哀　大横　腹結　府舍　衝門　横骨</ab>
+<ab xml:id="c015R27" type="column" n="R27">周榮肺經ノ中府ノ下一寸六分陷者中</ab>
+<ab xml:id="c015R28" type="column" n="R28">花蓋ノ旁六寸ニ在仰テ取仰ケハ肋</ab>
+<ab xml:id="c015R29" type="column" n="R29">骨見エテ求易シ以下諸穴肋骨間ヲ求</ab>
+<ab xml:id="c015R30" type="column" n="R30">胸郷周榮ノ下一寸六分任脉ヲ去六</ab>
+<ab xml:id="c015R31" type="column" n="R31">寸ニアリ</ab>
+<ab xml:id="c015R32" type="column" n="R32">天谿胸郷ノ下一寸六分任脉ヲ去六寸</ab>
+<ab xml:id="c015R33" type="column" n="R33">大包腋下陷ナル處ヨリ下ルコト六寸ニ</ab>
+<ab xml:id="c015R34" type="column" n="R34">在リ臂ヲ上テ取入門云膽經淵液ノ</ab>
+<ab xml:id="c015R35" type="column" n="R35">下三寸ニ在ト靈樞云脾之大絡名<hi rend="bracketed">二</hi>大</ab>
+<ab xml:id="c015R36" type="column" n="R36">包<hi rend="bracketed">一</hi>出<hi rend="bracketed">二</hi>淵腋三寸<hi rend="bracketed">一</hi>布<hi rend="bracketed">二</hi>胸脇<hi rend="bracketed">一</hi><hi rend="bracketed">脇下至<hi rend="bracketed">二</hi>季肋<hi rend="bracketed">一</hi>一尺｜二寸居<hi rend="bracketed">二</hi>其中<hi rend="bracketed">一</hi></hi></ab>
+<ab xml:id="c015R37" type="column" n="R37">食竇天谿ノ下一寸六分任脉中庭旁六寸</ab>
+<ab xml:id="c015R38" type="column" n="R38">腹哀中脘ノ旁四寸半ニ在是ヨリ別テ膽</ab>
+<ab xml:id="c015R39" type="column" n="R39">經ノ日月ニ上リ又食竇ニ行甲乙經ニ</ab>
+<ab xml:id="c015R40" type="column" n="R40">日月下一寸五分入門ニ日月ノ下一寸</ab>
+<ab xml:id="c015R41" type="column" n="R41">トアリ</ab>
+<ab xml:id="c015R42" type="column" n="R42">大横腹哀下三寸直臍旁<hi rend="bracketed">甲｜乙</hi>醫學綱目引<hi rend="bracketed">二</hi>扁</ab>
+<ab xml:id="c015R43" type="column" n="R43">鵲<hi rend="bracketed">一</hi>曰臍旁相去各四寸主<hi rend="bracketed">二</hi>治脚氣<hi rend="bracketed">一</hi>盖此穴</ab>
+<ab xml:id="c015R44" type="column" n="R44">腹結大横直下一寸三分ニ在リ任脉ヲ去</ab>
+<ab xml:id="c015R45" type="column" n="R45">コト四寸半<hi rend="bracketed">甲乙｜腹屈</hi></ab>
+<ab xml:id="c015R46" type="column" n="R46">府舍衝門直上八分任脉ヲ去コト四寸半甲</ab>
+<ab xml:id="c015R47" type="column" n="R47">乙經ニ腹結ノ下三寸トアリ</ab>
+<ab xml:id="c015R48" type="column" n="R48">衝門大横下五寸横骨ノ端股ノ付子ノ約</ab>
+<ab xml:id="c015R49" type="column" n="R49">文ノ内脉ノ動スル處任脉曲骨ノ旁四</ab>
+<ab xml:id="c015R50" type="column" n="R50">寸半類經ニ腹ノ中行ヲ去コト三寸半ト</ab>
+<ab xml:id="c015R51" type="column" n="R51">アリ千金曰泄痢所<hi rend="bracketed">レ</hi>傷煩欲<hi rend="bracketed">レ</hi>死者灸<hi rend="bracketed">二</hi>慈宮<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c015R52" type="column" n="R52">七壯<hi rend="bracketed">衝門一名慈宮ト云甲乙ニ出タリ｜横骨兩邊二寸半ニ在云ハ非ナリ</hi></ab>
+<ab xml:id="c015L01" type="label" n="L01">手少陰心經</ab>
+<ab xml:id="c015L02" type="column" n="L02">平ニハアラス臍ヨリ</ab>
+<ab xml:id="c015L03" type="column" n="L03">五分斗上ニ中ル又衝</ab>
+<ab xml:id="c015L04" type="column" n="L04">門モ臍下四寸五分ニ</ab>
+<ab xml:id="c015L05" type="column" n="L05">ナル故三寸五分云ニ</ab>
+<ab xml:id="c015L06" type="column" n="L06">不<hi rend="bracketed">レ</hi>拘臍ト平ニ求ム衝</ab>
+<ab xml:id="c015L07" type="column" n="L07">門モ曲骨ノ旁ニ中ル</ab>
+<ab xml:id="c015L08" type="column" n="L08">ナリ</ab>
+<ab xml:id="c015L09" type="column" n="L09">○腹哀ヨリ衝門マテ</ab>
+<ab xml:id="c015L10" type="column" n="L10">ノ諸穴ハ闔骬ヨリ天</ab>
+<ab xml:id="c015L11" type="column" n="L11">樞マテ八寸云法ヲ用ユ</ab>
+<ab xml:id="c015L12" type="column" n="L12">○承滿不容ノ下一寸</ab>
+<ab xml:id="c015L13" type="column" n="L13">對上脘承滿旁一寸五</ab>
+<ab xml:id="c015L14" type="column" n="L14">分上ハ兩乳ニ直ニ〆</ab>
+<ab xml:id="c015L15" type="column" n="L15">第二肋ノ端期門ノ穴</ab>
+<ab xml:id="c015L16" type="column" n="L16">ナリ期門ノ下五分日</ab>
+<ab xml:id="c015L17" type="column" n="L17">月ノ穴日月下一寸五</ab>
+<ab xml:id="c015L18" type="column" n="L18">分腹哀ノ穴也</ab>
+<ab xml:id="c015L19" type="column" n="L19">○衝門等ノ諸穴中行</ab>
+<ab xml:id="c015L20" type="column" n="L20">任脉ヲ去コト四寸半云</ab>
+<ab xml:id="c015L21" type="column" n="L21">寸法ハ兩乳間八寸ト</ab>
+<ab xml:id="c015L22" type="column" n="L22">スル法ヲ用此開四寸</ab>
+<ab xml:id="c015L23" type="column" n="L23">半云ヲ圖翼ニハ三寸</ab>
+<ab xml:id="c015L24" type="column" n="L24">半トアレ𪜈四寸半ノ</ab>
+<ab xml:id="c015L25" type="column" n="L25">法ヲ用テ可ナリ</ab>
+<ab xml:id="c015L26" type="column" n="L26">○胃部ノ諸穴トリヤ</ab>
+<ab xml:id="c015L27" type="column" n="L27">少衝　少府　腕骨　神門　陰郄　通里　靈道　腕　少海　青靈　極泉　少衝　肩　極泉　腋　少府　心包絡勞宮穴　少海</ab>
+<ab xml:id="c015L28" type="column" n="L28">☽少衝小指ノ内廉爪ノ生際一分斗ニ在リ</ab>
+<ab xml:id="c015L29" type="column" n="L29">△少府小指ト無名指トヲ屈〆兩指ノ間ニ付</ab>
+<ab xml:id="c015L30" type="column" n="L30">□神門小指ノ後鋭骨ノ端陷中ニ在リ素問陰陽論</ab>
+<ab xml:id="c015L31" type="column" n="L31">ノ注ニ掌後五分ニ在ト云</ab>
+<ab xml:id="c015L32" type="column" n="L32">陰郄神門ノ後五分脉ノ動スル處當小指無名指間</ab>
+<ab xml:id="c015L33" type="column" n="L33">通里神門ノ後一寸陷中ニ在<hi rend="bracketed">別走太陽靈樞</hi></ab>
+<ab xml:id="c015L34" type="column" n="L34">○靈道通里ノ後五分ニ在<hi rend="bracketed">甲乙經</hi>入門掌後一寸五</ab>
+<ab xml:id="c015L35" type="column" n="L35">分ト有リ是素問ノ注ニ合ス</ab>
+<ab xml:id="c015L36" type="column" n="L36">◇少海肘ヲ屈テ頭ノ方ヘ手ヲ上テ肘ノ内廉横文ノ</ab>
+<ab xml:id="c015L37" type="column" n="L37">盡ル處强ク是ヲ按ハ小指ノ先ヘ響ク處是ナリ</ab>
+<ab xml:id="c015L38" type="column" n="L38">甄權曰禁灸</ab>
+<ab xml:id="c015L39" type="column" n="L39">青靈少海ノ上三寸肘ヲ伸臂ヲ上テ取入門禁刺甲</ab>
+<ab xml:id="c015L40" type="column" n="L40">乙千金外臺此穴ヲ載セス</ab>
+<ab xml:id="c015L41" type="column" n="L41">極泉腋下毛中兩筋ノ間動脉ノ胸ノ方ヘ動入ル處</ab>
+<ab xml:id="c015L42" type="column" n="L42">ナリ</ab>
+<ab xml:id="c015L43" type="column" n="L43">少衝極泉</ab>
+<ab xml:id="c015L44" type="column" n="L44">之圖</ab>
+<ab xml:id="c015L45" type="column" n="L45">少府少海之圖</ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/15"/>
+<ab xml:id="c016R01" type="label" n="R01">手太陽小腸經</ab>
+<ab xml:id="c016R02" type="column" n="R02">ウハ肺經ノ標註ニ委</ab>
+<ab xml:id="c016R03" type="column" n="R03">シ</ab>
+<ab xml:id="c016R04" type="column" n="R04">○腹哀ヨリ以下ノ諸</ab>
+<ab xml:id="c016R05" type="column" n="R05">穴張氏ハ中行ノ開三</ab>
+<ab xml:id="c016R06" type="column" n="R06">寸半トス今滑氏ニ從</ab>
+<ab xml:id="c016R07" type="column" n="R07">フ尚其人ノ骨度ニヨ</ab>
+<ab xml:id="c016R08" type="column" n="R08">ルヘシ</ab>
+<ab xml:id="c016R09" type="column" n="R09">○少海ハ肘ノ内大骨</ab>
+<ab xml:id="c016R10" type="column" n="R10">ノ外肘端ヲ去コト五分</ab>
+<ab xml:id="c016R11" type="column" n="R11">ニ在云是滑氏カ説ナ</ab>
+<ab xml:id="c016R12" type="column" n="R12">リ按ニ是ハ小腸經ノ</ab>
+<ab xml:id="c016R13" type="column" n="R13">少海ノ穴ヲ取ヤウナ</ab>
+<ab xml:id="c016R14" type="column" n="R14">リ本經ノ少海ハ甲乙</ab>
+<ab xml:id="c016R15" type="column" n="R15">ニ肘ノ内廉即後陷ル</ab>
+<ab xml:id="c016R16" type="column" n="R16">者ノ中脉動手ニ應ス</ab>
+<ab xml:id="c016R17" type="column" n="R17">ルニ在云是此經ノ少</ab>
+<ab xml:id="c016R18" type="column" n="R18">海ノ取ヤウナルヘシ</ab>
+<ab xml:id="c016R19" type="column" n="R19">今從之</ab>
+<ab xml:id="c016R20" type="column" n="R20">○以自肘至腕一尺二</ab>
+<ab xml:id="c016R21" type="column" n="R21">寸半法定之先取掌横</ab>
+<ab xml:id="c016R22" type="column" n="R22">紋之後一寸當小指之</ab>
+<ab xml:id="c016R23" type="column" n="R23">間点之此為通里之穴</ab>
+<ab xml:id="c016R24" type="column" n="R24">次取横文與通里之中</ab>
+<ab xml:id="c016R25" type="column" n="R25">央動脉中此掌後五分</ab>
+<ab xml:id="c016R26" type="column" n="R26">曲池　天井　少海　支正　孟骨　養老　陽谷　腕骨　後谿　前谷　少澤　前谷　後谿</ab>
+<ab xml:id="c016R27" type="column" n="R27">少海肘ノ尖大骨ノ外肘端ヲ去ルコト五分斗肘</ab>
+<ab xml:id="c016R28" type="column" n="R28">ヲ伸テ見レハ二ツノ骨アリ其中ニ付○於</ab>
+<ab xml:id="c016R29" type="column" n="R29">肘尖下兩骨罅中以指捺<hi rend="bracketed">二</hi>其筋<hi rend="bracketed">一</hi>痠痺應<hi rend="bracketed">二</hi>於小指</ab>
+<ab xml:id="c016R30" type="column" n="R30">之上<hi rend="bracketed">一</hi>是其驗也禁灸甄權</ab>
+<ab xml:id="c016R31" type="column" n="R31">支正陽谷ノ上五寸ニ在<hi rend="bracketed">内注｜靈樞</hi>小陰小海ヲ目的</ab>
+<ab xml:id="c016R32" type="column" n="R32">ニ求ヘシ明堂去<hi rend="bracketed">二</hi>養老穴<hi rend="bracketed">一</hi>四寸陷者中</ab>
+<ab xml:id="c016R33" type="column" n="R33">養老手ヲ俯ムクレハ踝ノ際骨ノ間ニ空有リ是</ab>
+<ab xml:id="c016R34" type="column" n="R34">ナリ甲乙腕骨後一寸陷者中</ab>
+<ab xml:id="c016R35" type="column" n="R35">○陽谷手ノ踝ノ根際陷ナル處起骨ノ間ニ在</ab>
+<ab xml:id="c016R36" type="column" n="R36">●腕骨後谿ヨリ指ヲ以押上レハ起骨ニテ指</ab>
+<ab xml:id="c016R37" type="column" n="R37">ノ止ル處ナリ</ab>
+<ab xml:id="c016R38" type="column" n="R38">□後谿小指本節ノ後ニアリ</ab>
+<ab xml:id="c016R39" type="column" n="R39">△前谷小指外側本節ノ前陷ナル中</ab>
+<ab xml:id="c016R40" type="column" n="R40">☽少澤小指ノ外側爪ノ生際一分斗ニ在リ</ab>
+<ab xml:id="c016R41" type="column" n="R41">圖ノ如ク〆</ab>
+<ab xml:id="c016R42" type="column" n="R42">取ハ一骨ヲ</ab>
+<ab xml:id="c016R43" type="column" n="R43">隔テ前ハ前谷</ab>
+<ab xml:id="c016R44" type="column" n="R44">後ハ後谿ナリ</ab>
+<ab xml:id="c016L01" type="column" n="L01">迺為<hi rend="bracketed">二</hi>陰郄穴<hi rend="bracketed">一</hi>則神門自</ab>
+<ab xml:id="c016L02" type="column" n="L02">在<hi rend="bracketed">二</hi>掌後尖骨端横紋</ab>
+<ab xml:id="c016L03" type="column" n="L03">後<hi rend="bracketed">一</hi>可<hi rend="bracketed">レ</hi>見也</ab>
+<ab xml:id="c016L04" type="column" n="L04">○兌骨言<hi rend="bracketed">二</hi>骨頭尖者<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c016L05" type="column" n="L05">○寸法肺經ノ標注ニ</ab>
+<ab xml:id="c016L06" type="column" n="L06">委シ</ab>
+<ab xml:id="c016L07" type="column" n="L07">○凡言<hi rend="bracketed">二</hi>上下<hi rend="bracketed">一</hi>者向<hi rend="bracketed">レ</hi>肩為</ab>
+<ab xml:id="c016L08" type="column" n="L08">上向<hi rend="bracketed">二</hi>指頭<hi rend="bracketed">一</hi>為<hi rend="bracketed">レ</hi>下故上廉</ab>
+<ab xml:id="c016L09" type="column" n="L09">穴近<hi rend="bracketed">レ</hi>肘下廉穴近<hi rend="bracketed">レ</hi>腕是</ab>
+<ab xml:id="c016L10" type="column" n="L10">上下之辨也</ab>
+<ab xml:id="c016L11" type="column" n="L11">○凡言<hi rend="bracketed">二</hi>前後<hi rend="bracketed">一</hi>者向<hi rend="bracketed">二</hi>指頭<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c016L12" type="column" n="L12">為<hi rend="bracketed">レ</hi>前向<hi rend="bracketed">レ</hi>肩為<hi rend="bracketed">レ</hi>後故謂<hi rend="bracketed">二</hi>掌</ab>
+<ab xml:id="c016L13" type="column" n="L13">後腕後<hi rend="bracketed">一</hi>又前谷在<hi rend="bracketed">二</hi>本節</ab>
+<ab xml:id="c016L14" type="column" n="L14">前<hi rend="bracketed">一</hi>後谿在<hi rend="bracketed">二</hi>本節後<hi rend="bracketed">一</hi>是前</ab>
+<ab xml:id="c016L15" type="column" n="L15">後之義也</ab>
+<ab xml:id="c016L16" type="column" n="L16">○靈樞云陽谷鋭骨之</ab>
+<ab xml:id="c016L17" type="column" n="L17">下陷者中也</ab>
+<ab xml:id="c016L18" type="column" n="L18">○甲乙經云手外側腕</ab>
+<ab xml:id="c016L19" type="column" n="L19">中</ab>
+<ab xml:id="c016L20" type="column" n="L20">○寸法肺經ノ標注ニ</ab>
+<ab xml:id="c016L21" type="column" n="L21">詳ナリ</ab>
+<ab xml:id="c016L22" type="column" n="L22">缺盆　天窻　天容　聽宮　顴髎　肩髃　肩貞　臑俞　天宗　乘風　曲垣　肩外　肩中　大杼　大椎　陶道</ab>
+<ab xml:id="c016L23" type="column" n="L23">天窻天容ノ下扶突ノ後結喉ノ</ab>
+<ab xml:id="c016L24" type="column" n="L24">旁少シ上大筋ノ前動脉ノア</ab>
+<ab xml:id="c016L25" type="column" n="L25">ル陷ナル者ノ中</ab>
+<ab xml:id="c016L26" type="column" n="L26">天容耳ノ下頰車ノ後押ハツレニ</ab>
+<ab xml:id="c016L27" type="column" n="L27">アリ即頰車ノ後ナリ</ab>
+<ab xml:id="c016L28" type="column" n="L28">顴髎頰先ノ骨ヲ鳩骨ト云其骨</ab>
+<ab xml:id="c016L29" type="column" n="L29">ノ下廉陷ナル中入門禁灸</ab>
+<ab xml:id="c016L30" type="column" n="L30">聽宮耳前ヒラ〱シタル肉ヲ珠</ab>
+<ab xml:id="c016L31" type="column" n="L31">子云其前ヲ押ハ穴アリ是也</ab>
+<ab xml:id="c016L32" type="column" n="L32">肩中大椎ノ旁二寸肩胛ノ内廉陷</ab>
+<ab xml:id="c016L33" type="column" n="L33">中ニ在<hi rend="bracketed">甲乙</hi></ab>
+<ab xml:id="c016L34" type="column" n="L34">肩外陶道ノ旁三寸肩胛ノ上廉去</ab>
+<ab xml:id="c016L35" type="column" n="L35"><hi rend="bracketed">レ</hi>脊三寸入門云大杼旁三寸ニアリ</ab>
+<ab xml:id="c016L36" type="column" n="L36">曲垣肩ノ中央曲胛ノ陷中之ヲ按</ab>
+<ab xml:id="c016L37" type="column" n="L37">〆痛ム處</ab>
+<ab xml:id="c016L38" type="column" n="L38">乘風天髎ノ外肩上小髃骨後臂ヲ</ab>
+<ab xml:id="c016L39" type="column" n="L39">上レハ空アリ是ナリ</ab>
+<ab xml:id="c016L40" type="column" n="L40">天宗肩解ノ下二寸乘風ノ後大骨ノ下</ab>
+<ab xml:id="c016L41" type="column" n="L41">陷ナル者ノ中<hi rend="bracketed">臑俞ノ上ノ骨ヨリ内｜方ノ行止リノ下廉</hi></ab>
+<ab xml:id="c016L42" type="column" n="L42">臑俞ハ肩貞ヨリ上行肩端臑ノ上肩骨</ab>
+<ab xml:id="c016L43" type="column" n="L43">下際ニアリ</ab>
+<ab xml:id="c016L44" type="column" n="L44">肩貞臑骨ト甲骨トノ解メノ陷ミ紋ノ</ab>
+<ab xml:id="c016L45" type="column" n="L45">盡ル處大腸經ノ横ノカタノ後ニ付</ab>
+<ab xml:id="c016L46" type="column" n="L46">ル入門禁<hi rend="bracketed">レ</hi>灸</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/16"/>
+<ab xml:id="c017R01" type="label" n="R01">足太陽膀胱經</ab>
+<ab xml:id="c017R02" type="column" n="R02">○第二行前從<hi rend="bracketed">二</hi>眉頭睛</ab>
+<ab xml:id="c017R03" type="column" n="R03">明<hi rend="bracketed">一</hi>後至<hi rend="bracketed">二</hi>天柱<hi rend="bracketed">一</hi>係<hi rend="bracketed">二</hi>一線<hi rend="bracketed">一</hi>定</ab>
+<ab xml:id="c017R04" type="column" n="R04">之曲差至<hi rend="bracketed">二</hi>玉枕<hi rend="bracketed">一</hi>為<hi rend="bracketed">二</hi>六寸</ab>
+<ab xml:id="c017R05" type="column" n="R05">半<hi rend="bracketed">一</hi>布<hi rend="bracketed">二</hi>置諸穴<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c017R06" type="column" n="R06">○資生曰銅人云玉枕</ab>
+<ab xml:id="c017R07" type="column" n="R07">絡却後一寸五分</ab>
+<ab xml:id="c017R08" type="column" n="R08">○頭部諸穴寸法ハ縱</ab>
+<ab xml:id="c017R09" type="column" n="R09">ニハ前後髮際一尺二</ab>
+<ab xml:id="c017R10" type="column" n="R10">寸ノ法ヲ用横ニハ頭</ab>
+<ab xml:id="c017R11" type="column" n="R11">ノ圍リ二尺六寸ト〆</ab>
+<ab xml:id="c017R12" type="column" n="R12">用委クハ督脉ノ標注</ab>
+<ab xml:id="c017R13" type="column" n="R13">ニ出</ab>
+<ab xml:id="c017R14" type="column" n="R14">○玉枕甲乙經ニハ絡</ab>
+<ab xml:id="c017R15" type="column" n="R15">却ノ後七分腦戸ノ旁</ab>
+<ab xml:id="c017R16" type="column" n="R16">一寸三分トアリ按ニ</ab>
+<ab xml:id="c017R17" type="column" n="R17">絡却ノ後一寸五分ト</ab>
+<ab xml:id="c017R18" type="column" n="R18">スレハ督脉腦戸ノ旁</ab>
+<ab xml:id="c017R19" type="column" n="R19">ニ不<hi rend="bracketed">レ</hi>中又髮際ニ入コト</ab>
+<ab xml:id="c017R20" type="column" n="R20">三寸ニモ非ス〆髮際</ab>
+<ab xml:id="c017R21" type="column" n="R21">ニ入コト五寸ニ中ルナ</ab>
+<ab xml:id="c017R22" type="column" n="R22">睛明　攢竹　督脉ノ神庭　曲差　五處　承光　通天　絡却　玉枕　天柱</ab>
+<ab xml:id="c017R23" type="column" n="R23">睛明目ノ内眥ノ外<hi rend="bracketed">素問｜甲乙禁灸</hi></ab>
+<ab xml:id="c017R24" type="column" n="R24">攢竹眉ノ頭陷中<hi rend="bracketed">入門｜禁刺</hi></ab>
+<ab xml:id="c017R25" type="column" n="R25">入門ニ曲差ト神庭</ab>
+<ab xml:id="c017R26" type="column" n="R26">ノ間ニ眉中云穴ア</ab>
+<ab xml:id="c017R27" type="column" n="R27">リ然レ𪜈禁<hi rend="bracketed">二</hi>鍼灸<hi rend="bracketed">一</hi>故</ab>
+<ab xml:id="c017R28" type="column" n="R28">不<hi rend="bracketed">レ</hi>記</ab>
+<ab xml:id="c017R29" type="column" n="R29">曲差神庭ノ旁一寸五分前髮ニ入</ab>
+<ab xml:id="c017R30" type="column" n="R30">コト伍分</ab>
+<ab xml:id="c017R31" type="column" n="R31">五處曲差ノ後五分上星ノ旁一寸</ab>
+<ab xml:id="c017R32" type="column" n="R32">五分<hi rend="bracketed">甲乙｜禁灸</hi></ab>
+<ab xml:id="c017R33" type="column" n="R33">承光五處ノ後一寸五分ニ在<hi rend="bracketed">資生</hi>甲</ab>
+<ab xml:id="c017R34" type="column" n="R34">乙二寸トアリ又禁灸水熱穴論</ab>
+<ab xml:id="c017R35" type="column" n="R35">ノ註千金一寸トアリ</ab>
+<ab xml:id="c017R36" type="column" n="R36">通天甲乙ニ承光ノ後一寸五分百</ab>
+<ab xml:id="c017R37" type="column" n="R37">會ノ旁一寸五分本經ハ是ナリ</ab>
+<ab xml:id="c017R38" type="column" n="R38">督脉ノ百會ニ行絡却穴ニ出云</ab>
+<ab xml:id="c017R39" type="column" n="R39">絡却通天ノ後一寸五分<hi rend="bracketed">誤</hi>甲乙經</ab>
+<ab xml:id="c017R40" type="column" n="R40">一寸三分禁<hi rend="bracketed">レ</hi>鍼</ab>
+<ab xml:id="c017R41" type="column" n="R41">玉枕絡却ノ後七分腦戸ノ旁一寸</ab>
+<ab xml:id="c017R42" type="column" n="R42">三分禁鍼<hi rend="bracketed">類經</hi><hi rend="bracketed">千金外臺絡却後｜七分半分寸諸説アリ</hi></ab>
+<ab xml:id="c017R43" type="column" n="R43">天柱挾<hi rend="bracketed">レ</hi>項後髮際大筋ノ外廉陷ナ</ab>
+<ab xml:id="c017R44" type="column" n="R44">ル者ノ中<hi rend="bracketed">甲乙</hi>此ヨリ大椎陶道ニ</ab>
+<ab xml:id="c017R45" type="column" n="R45">會シ大杼ニ出ル者ヲ頭ノ二行</ab>
+<ab xml:id="c017R46" type="column" n="R46">トス附分ニ出ル者ヲ三行ト云</ab>
+<ab xml:id="c017L01" type="column" n="L01">リ絡却ノ後七分ニ〆</ab>
+<ab xml:id="c017L02" type="column" n="L02">モ腦戸ニモ枕骨ニモ</ab>
+<ab xml:id="c017L03" type="column" n="L03">不合故ニ一抱子ノ説</ab>
+<ab xml:id="c017L04" type="column" n="L04">ニ從テ絡却ノ後三寸</ab>
+<ab xml:id="c017L05" type="column" n="L05">五分トス然レハ枕骨</ab>
+<ab xml:id="c017L06" type="column" n="L06">腦戸ニモ中リ髮際ニ</ab>
+<ab xml:id="c017L07" type="column" n="L07">入コト三寸ニモナルナリ</ab>
+<ab xml:id="c017L08" type="column" n="L08">○曲差侠<hi rend="bracketed">二</hi>神庭兩傍<hi rend="bracketed">一</hi>各</ab>
+<ab xml:id="c017L09" type="column" n="L09">一寸五分髮際ニ在ト</ab>
+<ab xml:id="c017L10" type="column" n="L10">甲乙ニアレ𪜈折量シ</ab>
+<ab xml:id="c017L11" type="column" n="L11">難シ彙解ニ曰今以<hi rend="bracketed">二</hi>直</ab>
+<ab xml:id="c017L12" type="column" n="L12">睛明上<hi rend="bracketed">一</hi>為<hi rend="bracketed">二</hi>曲差<hi rend="bracketed">一</hi>直瞳子</ab>
+<ab xml:id="c017L13" type="column" n="L13">髎上為<hi rend="bracketed">二</hi>本神<hi rend="bracketed">一</hi>其間以<hi rend="bracketed">下</hi>直</ab>
+<ab xml:id="c017L14" type="column" n="L14">瞳子髎上入<hi rend="bracketed">二</hi>髮際<hi rend="bracketed">一</hi>五分<hi rend="bracketed">上</hi></ab>
+<ab xml:id="c017L15" type="column" n="L15">為<hi rend="bracketed">二</hi>臨泣<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>然先定<hi rend="bracketed">二</hi>頭角<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c017L16" type="column" n="L16">自<hi rend="bracketed">二</hi>神庭<hi rend="bracketed">一</hi>至<hi rend="bracketed">二</hi>額角<hi rend="bracketed">一</hi>為<hi rend="bracketed">二</hi>四寸</ab>
+<ab xml:id="c017L17" type="column" n="L17">五分<hi rend="bracketed">一</hi>分置<hi rend="bracketed">二</hi>四穴<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c017L18" type="column" n="L18">○背二行三行ノ開ノ</ab>
+<ab xml:id="c017L19" type="column" n="L19">寸ハ兩乳ノ間八寸ノ</ab>
+<ab xml:id="c017L20" type="column" n="L20">法ヲ用其意血氣形志</ab>
+<ab xml:id="c017L21" type="column" n="L21">論ニ見ユ</ab>
+<ab xml:id="c017L22" type="column" n="L22">○背二行ノ開キハ張</ab>
+<ab xml:id="c017L23" type="column" n="L23">氏ノ發明ニ從テ二寸</ab>
+<ab xml:id="c017L24" type="column" n="L24">トスル也三行ノ開ハ</ab>
+<ab xml:id="c017L25" type="column" n="L25">廿一白環　廿中膂　十九膀胱俞　十八小腸俞　十七關元俞　十六大腸俞　十五氣海俞　十四腎俞　十三三焦俞　十二胃俞　十一脾俞　十膽俞　九肝俞　八　七膈俞　六督俞　五心俞　四厥陰俞　三肺俞　二風門　一大杼　陶道　大椎</ab>
+<ab xml:id="c017L26" type="column" n="L26">白環俞二十一椎下<hi rend="bracketed">甲乙</hi>禁灸</ab>
+<ab xml:id="c017L27" type="column" n="L27">中膂廿椎ノ下起肉ノ間伏〆取ル</ab>
+<ab xml:id="c017L28" type="column" n="L28">膀胱俞十九椎ノ下陷ナル者ノ中ナリ</ab>
+<ab xml:id="c017L29" type="column" n="L29">伏〆取之</ab>
+<ab xml:id="c017L30" type="column" n="L30">小腸俞十八椎ノ下<hi rend="bracketed">甲乙</hi>伏而取<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c017L31" type="column" n="L31">關元俞十七椎ノ下入門ニ出</ab>
+<ab xml:id="c017L32" type="column" n="L32">大腸俞十六椎ノ下<hi rend="bracketed">甲乙</hi>伏而取<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c017L33" type="column" n="L33">氣海俞十五椎ノ下入門ニ出</ab>
+<ab xml:id="c017L34" type="column" n="L34">腎俞十四椎之下本事方與<hi rend="bracketed">レ</hi>臍平也</ab>
+<ab xml:id="c017L35" type="column" n="L35">三焦俞十三椎之下</ab>
+<ab xml:id="c017L36" type="column" n="L36">胃俞十二椎之下</ab>
+<ab xml:id="c017L37" type="column" n="L37">脾俞十一椎ノ下</ab>
+<ab xml:id="c017L38" type="column" n="L38">膽俞十椎ノ下</ab>
+<ab xml:id="c017L39" type="column" n="L39">肝俞九椎ノ下　刺〆肝ニアタレハ五</ab>
+<ab xml:id="c017L40" type="column" n="L40">日ニ死</ab>
+<ab xml:id="c017L41" type="column" n="L41">膈俞七椎ノ下<hi rend="bracketed">難經</hi>血會膈俞</ab>
+<ab xml:id="c017L42" type="column" n="L42">督俞六椎ノ下</ab>
+<ab xml:id="c017L43" type="column" n="L43">心俞五椎ノ下<hi rend="bracketed">甲乙</hi>禁灸入門禁鍼千金</ab>
+<ab xml:id="c017L44" type="column" n="L44">諸風篇云。治<hi rend="bracketed">二</hi>不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>食胸中滿。膈上逆氣。</ab>
+<ab xml:id="c017L45" type="column" n="L45">悶熱<hi rend="bracketed">一</hi>。灸<hi rend="bracketed">二</hi>心俞<hi rend="bracketed">一</hi>。二七<hi rend="bracketed">壯</hi>千金翼心煩短氣</ab>
+<ab xml:id="c017L46" type="column" n="L46">灸<hi rend="bracketed">二</hi>心俞<hi rend="bracketed">一</hi>百壯</ab>
+<ab xml:id="c017L47" type="column" n="L47">厥陰俞四椎ノ下<hi rend="bracketed">千金</hi>闕俞</ab>
+<ab xml:id="c017L48" type="column" n="L48">肺俞三椎ノ下千金對乳引縄度之</ab>
+<ab xml:id="c017L49" type="column" n="L49">風門二椎ノ下陷ナル者ノ中</ab>
+<ab xml:id="c017L50" type="column" n="L50">大杼一椎ノ下兩旁各一寸半<hi rend="bracketed">甲乙</hi>以下</ab>
+<ab xml:id="c017L51" type="column" n="L51">皆同シ但シ十椎マテ正坐〆取ル<hi rend="bracketed">類經</hi></ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">三寸半トス背俞篇五</ab>
+<ab xml:id="c018R02" type="column" n="R02">藏ノ俞ヲ取法ニ脊ヲ</ab>
+<ab xml:id="c018R03" type="column" n="R03">挾テ相去コト三寸所ト</ab>
+<ab xml:id="c018R04" type="column" n="R04">有ニ因テ張氏曰挾ト</ab>
+<ab xml:id="c018R05" type="column" n="R05">ハ物ヲ間テ左右ニ取</ab>
+<ab xml:id="c018R06" type="column" n="R06">義ナリ故ニ脊骨ヲ一</ab>
+<ab xml:id="c018R07" type="column" n="R07">寸除テ左右各三寸ト</ab>
+<ab xml:id="c018R08" type="column" n="R08">スレハ脊骨ヲ入レテ</ab>
+<ab xml:id="c018R09" type="column" n="R09">ハ四寸ニナル依テカ</ab>
+<ab xml:id="c018R10" type="column" n="R10">タ〱二寸開ニナルト</ab>
+<ab xml:id="c018R11" type="column" n="R11">云〱按ニ脊骨ノ兩旁</ab>
+<ab xml:id="c018R12" type="column" n="R12">ノ高キ肉ヲ脊ト云其</ab>
+<ab xml:id="c018R13" type="column" n="R13">肉ノ内ヲ按テ見レハ</ab>
+<ab xml:id="c018R14" type="column" n="R14">溝ノ如ク陷キ處アリ</ab>
+<ab xml:id="c018R15" type="column" n="R15">此中ニ求ルヲ要トス</ab>
+<ab xml:id="c018R16" type="column" n="R16">○刺瘧篇五胠腧<hi rend="bracketed">張曰｜胠脇</hi></ab>
+<ab xml:id="c018R17" type="column" n="R17">也各適<hi rend="bracketed">二</hi>肥瘦<hi rend="bracketed">一</hi>出<hi rend="bracketed">二</hi>其血<hi rend="bracketed">一</hi>也</ab>
+<ab xml:id="c018R18" type="column" n="R18">次注云五胠腧謂<hi rend="bracketed">二</hi>譩</ab>
+<ab xml:id="c018R19" type="column" n="R19">譆<hi rend="bracketed">一</hi>昆以為<hi rend="bracketed">二</hi>魄戸神堂意</ab>
+<ab xml:id="c018R20" type="column" n="R20">喜膈關魂門五穴<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c018R21" type="column" n="R21">○形志篇曰欲<hi rend="bracketed">レ</hi>知<hi rend="bracketed">二</hi>背俞<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c018R22" type="column" n="R22">先度<hi rend="bracketed">二</hi>兩乳間<hi rend="bracketed">一</hi>中<hi rend="bracketed">ヨリ</hi>折<hi rend="bracketed">レ</hi>之更</ab>
+<ab xml:id="c018R23" type="column" n="R23">以<hi rend="bracketed">二</hi>他草<hi rend="bracketed">一</hi>度而去<hi rend="bracketed">レ</hi>半已即</ab>
+<ab xml:id="c018R24" type="column" n="R24">以<hi rend="bracketed">二</hi>兩隅<hi rend="bracketed">一</hi>相拄也乃舉以</ab>
+<ab xml:id="c018R25" type="column" n="R25">度<hi rend="bracketed">二</hi>其背<hi rend="bracketed">一</hi>令<hi rend="bracketed">下</hi>其一隅居<hi rend="bracketed">上</hi></ab>
+<ab xml:id="c018R26" type="column" n="R26">長强　會陽　下髎　中髎　次髎　上髎　廿一　二十　十九　十八　十七　十六　十五　十四　十三　十二　十一　十　九　八　七　六　五　四　三　二　一　大椎　環跳　秩邊　胞肓　志室　肓門　胃倉　意舍　陽綱　魂門　膈關　意喜　神堂　膏肓　魄戸　附分</ab>
+<ab xml:id="c018R27" type="column" n="R27">會陽陰尾骨ノ兩旁<hi rend="bracketed">甲乙</hi></ab>
+<ab xml:id="c018R28" type="column" n="R28">秩邊廿一椎ノ下或云廿椎ノ下ト</ab>
+<ab xml:id="c018R29" type="column" n="R29">胞肓十九椎ノ下</ab>
+<ab xml:id="c018R30" type="column" n="R30">上髎次髎中髎下髎左右合テ八</ab>
+<ab xml:id="c018R31" type="column" n="R31">髎云腰髁骨ノ間ニ在リヨク</ab>
+<ab xml:id="c018R32" type="column" n="R32">探リ求レハ骨間ニ空アリ即</ab>
+<ab xml:id="c018R33" type="column" n="R33">是ナリ尚圖ヲ考ヘシ千金大</ab>
+<ab xml:id="c018R34" type="column" n="R34">小便不利灸<hi rend="bracketed">二</hi>八髎之穴<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c018R35" type="column" n="R35">志室十四椎ノ下</ab>
+<ab xml:id="c018R36" type="column" n="R36">肓門十三椎ノ下鳩尾ニ中ルト云</ab>
+<ab xml:id="c018R37" type="column" n="R37">ハ誤ナリ入門痞根ノ穴盖是也</ab>
+<ab xml:id="c018R38" type="column" n="R38">胃倉十二椎ノ下</ab>
+<ab xml:id="c018R39" type="column" n="R39">意舍十一椎ノ下</ab>
+<ab xml:id="c018R40" type="column" n="R40">陽綱十椎ノ下</ab>
+<ab xml:id="c018R41" type="column" n="R41">魂門九椎ノ下</ab>
+<ab xml:id="c018R42" type="column" n="R42">膈關七椎ノ下</ab>
+<ab xml:id="c018R43" type="column" n="R43">譩譆六椎ノ下肩膊内廉</ab>
+<ab xml:id="c018R44" type="column" n="R44">神堂五椎ノ下</ab>
+<ab xml:id="c018R45" type="column" n="R45">膏肓四五椎ノ間此穴晉ヨリ以前</ab>
+<ab xml:id="c018R46" type="column" n="R46">未タ知ル者無クシテ後人ノ發</ab>
+<ab xml:id="c018R47" type="column" n="R47">明ニ出ト云〱標注ニ委シ</ab>
+<ab xml:id="c018R48" type="column" n="R48">魄戸三椎ノ下正坐〆取<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c018R49" type="column" n="R49">附分二椎ノ下脊中ヲ去コト各三寸</ab>
+<ab xml:id="c018R50" type="column" n="R50">此ヲ三行ト云以下諸穴皆三寸</ab>
+<ab xml:id="c018R51" type="column" n="R51">半ノ開ト知ヘシ</ab>
+<ab xml:id="c018L01" type="column" n="L01">齊<hi rend="bracketed">二</hi>背大椎<hi rend="bracketed">一</hi>兩隅在<hi rend="bracketed">下</hi>下當<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c018L02" type="column" n="L02">其下隅<hi rend="bracketed">一</hi>肺俞也復下<hi rend="bracketed">二</hi>一</ab>
+<ab xml:id="c018L03" type="column" n="L03">度<hi rend="bracketed">一</hi>左角肝俞也右角脾</ab>
+<ab xml:id="c018L04" type="column" n="L04">之俞也復下<hi rend="bracketed">二</hi>一度<hi rend="bracketed">一</hi>腎之</ab>
+<ab xml:id="c018L05" type="column" n="L05">俞也是謂<hi rend="bracketed">二</hi>五藏之俞<hi rend="bracketed">一</hi>灸</ab>
+<ab xml:id="c018L06" type="column" n="L06">刺之度也</ab>
+<ab xml:id="c018L07" type="column" n="L07">○膏肓ノ穴ハ正坐ノ</ab>
+<ab xml:id="c018L08" type="column" n="L08">兩旁ノ肘骨ヲ同クナ</ab>
+<ab xml:id="c018L09" type="column" n="L09">ラベ兩ノ掌ヲ以頤ヲカ</ab>
+<ab xml:id="c018L10" type="column" n="L10">カヘサスレハ脊ノ胛</ab>
+<ab xml:id="c018L11" type="column" n="L11">骨開ク其胛骨ノ際ヲ</ab>
+<ab xml:id="c018L12" type="column" n="L12">探テ見レハ四五椎ノ</ab>
+<ab xml:id="c018L13" type="column" n="L13">間ノ開キニ當リ指ヲ</ab>
+<ab xml:id="c018L14" type="column" n="L14">入ルヽ程ノ空アリ按</ab>
+<ab xml:id="c018L15" type="column" n="L15">之ハ痛ムナリコレ此</ab>
+<ab xml:id="c018L16" type="column" n="L16">穴ナリ以下三行ノ開</ab>
+<ab xml:id="c018L17" type="column" n="L17">キ此穴ノ開ニ從テ三</ab>
+<ab xml:id="c018L18" type="column" n="L18">寸半ニモ四寸ニモ取</ab>
+<ab xml:id="c018L19" type="column" n="L19">ヘシ</ab>
+<ab xml:id="c018L20" type="column" n="L20">○心俞甲乙諸書皆禁</ab>
+<ab xml:id="c018L21" type="column" n="L21">灸ト云然𪜈千金ニ風</ab>
+<ab xml:id="c018L22" type="column" n="L22">心ニ中ル時ハ忽ニ心</ab>
+<ab xml:id="c018L23" type="column" n="L23">俞ニ灸スルコト百壯續</ab>
+<ab xml:id="c018L24" type="column" n="L24">命湯ヲ服ス又云吐逆</ab>
+<ab xml:id="c018L25" type="column" n="L25">不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>食者ハ百壯灸ス</ab>
+<ab xml:id="c018L26" type="column" n="L26">殷門　承扶　浮郄　委陽　委中　膕　外輔骨　合陽　承筋　承山　腓腸　飛陽　跗陽　外踝　崑崙　申脉　金門　僕參　京骨　束骨　通谷　至陰　跗</ab>
+<ab xml:id="c018L27" type="column" n="L27">承扶直立スレハ高肉垂下ル下ノ横</ab>
+<ab xml:id="c018L28" type="column" n="L28">文ノ中委中ノ直上ニ中ル禁灸</ab>
+<ab xml:id="c018L29" type="column" n="L29">殷門承扶ノ下六寸</ab>
+<ab xml:id="c018L30" type="column" n="L30">浮郄<hi rend="bracketed">甲乙</hi>委陽ノ上一寸膝ヲ屈〆取</ab>
+<ab xml:id="c018L31" type="column" n="L31">又浮郄委陽ト並付ル云説モアリ</ab>
+<ab xml:id="c018L32" type="column" n="L32">委陽承扶ノ下一尺一寸委中ヨリ外</ab>
+<ab xml:id="c018L33" type="column" n="L33">方兩筋間ニ取身ヲ屈〆取<hi rend="bracketed">此中指同｜身寸ヲ用</hi></ab>
+<ab xml:id="c018L34" type="column" n="L34">◇委中ヲリカヽミ正中約文ノ中脉動</ab>
+<ab xml:id="c018L35" type="column" n="L35">スル處</ab>
+<ab xml:id="c018L36" type="column" n="L36">合陽委中ノ下膝約文ノ中央ノ下二寸<hi rend="bracketed">甲乙</hi></ab>
+<ab xml:id="c018L37" type="column" n="L37">承筋合陽承山ノ間正中ナリ<hi rend="bracketed">甲乙禁刺</hi></ab>
+<ab xml:id="c018L38" type="column" n="L38">承山跟ヨリ指ヲ以押上ケ腨肉ニテ指</ab>
+<ab xml:id="c018L39" type="column" n="L39">ノ止ル處飛陽ト並ス</ab>
+<ab xml:id="c018L40" type="column" n="L40">飛陽外踝上七寸陷中ニ在リ承山マテ</ab>
+<ab xml:id="c018L41" type="column" n="L41">ハ委中ノ通リニ付此ヨリ踝ノ後方ニ付</ab>
+<ab xml:id="c018L42" type="column" n="L42">跗陽外踝上三寸太陽ノ前少陽後兩筋</ab>
+<ab xml:id="c018L43" type="column" n="L43">骨ノ間</ab>
+<ab xml:id="c018L44" type="column" n="L44">崑崙外踝後地ヨリ直ニ上コト三寸兩筋</ab>
+<ab xml:id="c018L45" type="column" n="L45">骨ノ間聚英姙婦刺<hi rend="bracketed">レ</hi>之落胎</ab>
+<ab xml:id="c018L46" type="column" n="L46">申脉踝下ヲ按ハ爪ヲ入ル程ノ空是也</ab>
+<ab xml:id="c018L47" type="column" n="L47">僕參崑崙下踝下陷中ニアリ</ab>
+<ab xml:id="c018L48" type="column" n="L48">金門外踝下一寸踝ヨリ前ヘヨセテ取此寸法ニ</ab>
+<ab xml:id="c018L49" type="column" n="L49">ハ外踝ヨリ京骨マテ三寸ト云法ヲ用ユ</ab>
+<ab xml:id="c018L50" type="column" n="L50">●京骨小指ノ外廉後ヘ丸キ骨ノ際ニ付</ab>
+<ab xml:id="c018L51" type="column" n="L51">□束骨本節ノ後ニアリ</ab>
+<ab xml:id="c018L52" type="column" n="L52">△通谷本節ノ前ニアリ</ab>
+<ab xml:id="c018L53" type="column" n="L53">☽至陰爪ノ</ab>
+<ab xml:id="c018L54" type="column" n="L54">生際一分ハ</ab>
+<ab xml:id="c018L55" type="column" n="L55">カリニアリ</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/18"/>
+<ab xml:id="c019R01" type="label" n="R01">足少陰腎經</ab>
+<ab xml:id="c019R02" type="column" n="R02">ト按ニ崔氏患門モ五</ab>
+<ab xml:id="c019R03" type="column" n="R03">椎ニ近シ因テ考レハ</ab>
+<ab xml:id="c019R04" type="column" n="R04">病ノ緩急ニヨルカ是</ab>
+<ab xml:id="c019R05" type="column" n="R05">故アレハ損ナキノ謂</ab>
+<ab xml:id="c019R06" type="column" n="R06">カ</ab>
+<ab xml:id="c019R07" type="column" n="R07">○千金翼曰對<hi rend="bracketed">レ</hi>臍當<hi rend="bracketed">レ</hi>背</ab>
+<ab xml:id="c019R08" type="column" n="R08">兩邊相去一寸五分名<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c019R09" type="column" n="R09">腎俞<hi rend="bracketed">一</hi>本事方曰與<hi rend="bracketed">レ</hi>臍平</ab>
+<ab xml:id="c019R10" type="column" n="R10">此捷法也千金翼又曰</ab>
+<ab xml:id="c019R11" type="column" n="R11">腎俞主<hi rend="bracketed">二</hi>五藏虚勞少腹</ab>
+<ab xml:id="c019R12" type="column" n="R12">强急脹熱<hi rend="bracketed">一</hi>灸五十壯老</ab>
+<ab xml:id="c019R13" type="column" n="R13">少損<hi rend="bracketed">レ</hi>之若虚冷可<hi rend="bracketed">二</hi>至百</ab>
+<ab xml:id="c019R14" type="column" n="R14">壯<hi rend="bracketed">一</hi>横開二寸灸<hi rend="bracketed">レ</hi>之腰痛</ab>
+<ab xml:id="c019R15" type="column" n="R15">不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>動者令<hi rend="bracketed">二</hi>病人正立<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c019R16" type="column" n="R16">以<hi rend="bracketed">二</hi>竹杖<hi rend="bracketed">一</hi>柱<hi rend="bracketed">レ</hi>地度至<hi rend="bracketed">レ</hi>臍取</ab>
+<ab xml:id="c019R17" type="column" n="R17">杖灸<hi rend="bracketed">二</hi>度背脊<hi rend="bracketed">一</hi>灸<hi rend="bracketed">二</hi>杖頭<hi rend="bracketed">一</hi>隨<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c019R18" type="column" n="R18">年壯良灸訖藏<hi rend="bracketed">二</hi>竹杖<hi rend="bracketed">一</hi>勿<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c019R19" type="column" n="R19">令<hi rend="bracketed">二</hi>人得<hi rend="bracketed">一</hi>之丈夫痔下血</ab>
+<ab xml:id="c019R20" type="column" n="R20">脱肛不<hi rend="bracketed">レ</hi>食長泄痢婦人</ab>
+<ab xml:id="c019R21" type="column" n="R21">崩中去血帶下淋露去</ab>
+<ab xml:id="c019R22" type="column" n="R22">赤白雜汁皆灸<hi rend="bracketed">レ</hi>之此侠<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c019R23" type="column" n="R23">兩旁各一寸横開三寸<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c019R24" type="column" n="R24">灸<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c019R25" type="column" n="R25">○秩邊明堂十四經入</ab>
+<ab xml:id="c019R26" type="column" n="R26">門原理等廿椎ノ下</ab>
+<ab xml:id="c019R27" type="column" n="R27">陰包　陰谷　曲泉　膝關　漏谷　三陰交　築賓　復溜　交信　太谿　大鐘　水泉　照海　然谷　湧泉　公孫</ab>
+<ab xml:id="c019R28" type="column" n="R28">陰谷内輔骨ノ後大筋ノ下小筋ノ上ニ</ab>
+<ab xml:id="c019R29" type="column" n="R29">アリ膝ヲ少シ屈テ取肝經ノ曲泉ノ</ab>
+<ab xml:id="c019R30" type="column" n="R30">後ニテ委中ト並ヒ付ル</ab>
+<ab xml:id="c019R31" type="column" n="R31">築賓交信ノ直上腨ノ垂下ル肉ノ際ニ</ab>
+<ab xml:id="c019R32" type="column" n="R32">アリ<hi rend="bracketed">聚英｜醫統</hi>踝ノ上五寸ト云</ab>
+<ab xml:id="c019R33" type="column" n="R33">交信脾經ノ三陰交ノ方ニ付故ニ少陰</ab>
+<ab xml:id="c019R34" type="column" n="R34">ノ<hi rend="bracketed">復溜</hi>穴前太陰<hi rend="bracketed">三陰交</hi>ノ後筋骨間ト云</ab>
+<ab xml:id="c019R35" type="column" n="R35">即復溜ノ並ナリ内踝上二寸</ab>
+<ab xml:id="c019R36" type="column" n="R36">○復溜内踝上二寸内踝ヨリ五分ハカ</ab>
+<ab xml:id="c019R37" type="column" n="R37">リ後ノ方ニテ大筋ノ際ニ在一筋ヲ</ab>
+<ab xml:id="c019R38" type="column" n="R38">隔テ交信ノ穴ヲ付刺腰痛論ノ注ニ</ab>
+<ab xml:id="c019R39" type="column" n="R39">内踝上二寸動脉ノ處ト云ミ</ab>
+<ab xml:id="c019R40" type="column" n="R40">大鐘内踝ノ後繞跟別走<hi rend="bracketed">二</hi>太陽<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c019R41" type="column" n="R41">水泉内踝後大谿下一寸ニアリ</ab>
+<ab xml:id="c019R42" type="column" n="R42">太谿内踝後五分斗リ脉動スル處○男</ab>
+<ab xml:id="c019R43" type="column" n="R43">子婦人病有<hi rend="bracketed">二</hi>此脉<hi rend="bracketed">一</hi>則生無則死<hi rend="bracketed">聚英</hi></ab>
+<ab xml:id="c019R44" type="column" n="R44">□照海内踝ノ下一寸ニアリ今試ニ内</ab>
+<ab xml:id="c019R45" type="column" n="R45">踝ノ下ニ一指ヲ隔テ探リ求レハ筋</ab>
+<ab xml:id="c019R46" type="column" n="R46">骨ノ間ニ陷處アリ是ナリ</ab>
+<ab xml:id="c019R47" type="column" n="R47">△然谷足ノ内踝ノ前ノ高骨ヲ然骨ト云</ab>
+<ab xml:id="c019R48" type="column" n="R48">其骨ノ直下陷ナル處<hi rend="bracketed">甲乙</hi></ab>
+<ab xml:id="c019R49" type="column" n="R49">☽湧泉足ノウラ陷中足ヲ屈シ指ヲマキ</ab>
+<ab xml:id="c019R50" type="column" n="R50">テ取ヘシ</ab>
+<ab xml:id="c019L01" type="column" n="L01">トス資生内經注甲乙</ab>
+<ab xml:id="c019L02" type="column" n="L02">廿一ノ下トス</ab>
+<ab xml:id="c019L03" type="column" n="L03">○素問曰刺<hi rend="bracketed">二</hi>郄中</ab>
+<ab xml:id="c019L04" type="column" n="L04">結絡<hi rend="bracketed">一</hi>如<hi rend="bracketed">二</hi>黍米<hi rend="bracketed">一</hi>刺<hi rend="bracketed">レ</hi>之血射</ab>
+<ab xml:id="c019L05" type="column" n="L05">以<hi rend="bracketed">レ</hi>黒見<hi rend="bracketed">二</hi>赤血<hi rend="bracketed">一</hi>而已次注</ab>
+<ab xml:id="c019L06" type="column" n="L06">曰郄中則委中穴</ab>
+<ab xml:id="c019L07" type="column" n="L07">○承扶ヨリ委中マテ</ab>
+<ab xml:id="c019L08" type="column" n="L08">ノ穴ハ髀樞ヨリ膝中</ab>
+<ab xml:id="c019L09" type="column" n="L09">マテ一尺九寸ト云法</ab>
+<ab xml:id="c019L10" type="column" n="L10">ヲ以度ヘシ</ab>
+<ab xml:id="c019L11" type="column" n="L11">○委中ヨリ崑崙マテ</ab>
+<ab xml:id="c019L12" type="column" n="L12">ノ穴ハ膝ヨリ外踝ノ</ab>
+<ab xml:id="c019L13" type="column" n="L13">上廉マテ一尺六寸ト</ab>
+<ab xml:id="c019L14" type="column" n="L14">云法ヲ用ユヘシ</ab>
+<ab xml:id="c019L15" type="column" n="L15">○水泉照海等ノ寸法</ab>
+<ab xml:id="c019L16" type="column" n="L16">ニハ内踝下ヨリ地マ</ab>
+<ab xml:id="c019L17" type="column" n="L17">テ三寸ノ法ヲ用ユ</ab>
+<ab xml:id="c019L18" type="column" n="L18">○内踝ヨリ以上諸穴</ab>
+<ab xml:id="c019L19" type="column" n="L19">ノ寸法ハ内輔骨ノ下</ab>
+<ab xml:id="c019L20" type="column" n="L20">ヨリ内踝ノ下廉マテ</ab>
+<ab xml:id="c019L21" type="column" n="L21">一尺三寸ト云法ヲ用</ab>
+<ab xml:id="c019L22" type="column" n="L22">ユ</ab>
+<ab xml:id="c019L23" type="column" n="L23">○腹部ノ諸穴横ノ寸</ab>
+<ab xml:id="c019L24" type="column" n="L24">ニハ兩乳ノ間八寸云</ab>
+<ab xml:id="c019L25" type="column" n="L25">法ヲ用テ度リ縱ノ寸</ab>
+<ab xml:id="c019L26" type="column" n="L26">曲骨　横骨　大赫　氣穴　四滿　中注　肓俞　商曲　石關　陰都　通谷　幽門　巨闕　鳩尾　步廊　神封　靈墟　神藏　或中　俞府</ab>
+<ab xml:id="c019L27" type="column" n="L27">横骨大赫ノ下一寸肓俞ノ下五寸任</ab>
+<ab xml:id="c019L28" type="column" n="L28">脉曲骨ノ旁五分ニ在リ入門一寸</ab>
+<ab xml:id="c019L29" type="column" n="L29">五分トス禁鍼是ヨリ幽門マテ中</ab>
+<ab xml:id="c019L30" type="column" n="L30">行開五分</ab>
+<ab xml:id="c019L31" type="column" n="L31">大赫氣穴ノ下一寸</ab>
+<ab xml:id="c019L32" type="column" n="L32">氣穴四滿ノ下一寸</ab>
+<ab xml:id="c019L33" type="column" n="L33">四滿中注ノ下一寸千金挾<hi rend="bracketed">二</hi>丹田<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c019L34" type="column" n="L34">中注肓俞ノ下一寸</ab>
+<ab xml:id="c019L35" type="column" n="L35">肓俞臍ノ旁ニ在</ab>
+<ab xml:id="c019L36" type="column" n="L36">商曲石關ノ下一寸</ab>
+<ab xml:id="c019L37" type="column" n="L37">石關陰都ノ下一寸並<hi rend="bracketed">二</hi>建里<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c019L38" type="column" n="L38">陰都通谷ノ下一寸挾<hi rend="bracketed">二</hi>胃管<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c019L39" type="column" n="L39">通谷幽門ノ下一寸挾<hi rend="bracketed">二</hi>上脘<hi rend="bracketed">一</hi>類經</ab>
+<ab xml:id="c019L40" type="column" n="L40">幽門巨闕ノ兩旁各五分</ab>
+<ab xml:id="c019L41" type="column" n="L41">步廊神封ノ下一寸六分横對<hi rend="bracketed">二</hi>中庭<hi rend="bracketed">一</hi>稍</ab>
+<ab xml:id="c019L42" type="column" n="L42">下コト六分所</ab>
+<ab xml:id="c019L43" type="column" n="L43">神封靈墟ノ下一寸六分</ab>
+<ab xml:id="c019L44" type="column" n="L44">靈墟神藏ノ下一寸六分</ab>
+<ab xml:id="c019L45" type="column" n="L45">神藏或中ノ下一寸六分</ab>
+<ab xml:id="c019L46" type="column" n="L46">或中俞府ノ下一寸</ab>
+<ab xml:id="c019L47" type="column" n="L47">俞府璇璣ノ旁二寸此穴ヨリ步廊マ</ab>
+<ab xml:id="c019L48" type="column" n="L48">テ六穴皆中行ヲ去コト二寸トアレ</ab>
+<ab xml:id="c019L49" type="column" n="L49">𪜈醫門摘要ニ胸部ノ間一肋取<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c019L50" type="column" n="L50">トアリ是ナリ</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/19"/>
+<ab xml:id="c020R01" type="label" n="R01">手厥陰心包絡經</ab>
+<ab xml:id="c020R02" type="column" n="R02">ニハ臍上ハ八寸ノ法</ab>
+<ab xml:id="c020R03" type="column" n="R03">ヲ用臍下ハ五寸ト云</ab>
+<ab xml:id="c020R04" type="column" n="R04">法ヲ用ヘシ胃部縱ノ</ab>
+<ab xml:id="c020R05" type="column" n="R05">寸ニハ九寸ト云法ヲ</ab>
+<ab xml:id="c020R06" type="column" n="R06">用ルナリ肺經ノ標注</ab>
+<ab xml:id="c020R07" type="column" n="R07">ニ委シ</ab>
+<ab xml:id="c020R08" type="column" n="R08">○腹部諸穴ノ開ヲ一</ab>
+<ab xml:id="c020R09" type="column" n="R09">寸五分トスル説アリ</ab>
+<ab xml:id="c020R10" type="column" n="R10">是資生經ノ王執中カ</ab>
+<ab xml:id="c020R11" type="column" n="R11">説ニテ可ナルニ似タ</ab>
+<ab xml:id="c020R12" type="column" n="R12">リ腎經ノ開一寸半又</ab>
+<ab xml:id="c020R13" type="column" n="R13">胃經ノ開一寸半又脾</ab>
+<ab xml:id="c020R14" type="column" n="R14">經ノ開一寸半トナリ</ab>
+<ab xml:id="c020R15" type="column" n="R15">テ三經皆ヒトシキコト</ab>
+<ab xml:id="c020R16" type="column" n="R16">ヲ得テヨシ然レ𪜈氣</ab>
+<ab xml:id="c020R17" type="column" n="R17">府論ニ衝脉ノ氣發ス</ab>
+<ab xml:id="c020R18" type="column" n="R18">ル處ノ者二十二穴鳩尾</ab>
+<ab xml:id="c020R19" type="column" n="R19">外ヲ挾ムコト各半寸臍</ab>
+<ab xml:id="c020R20" type="column" n="R20">ニ至マテ寸コトニ一</ab>
+<ab xml:id="c020R21" type="column" n="R21">寸トアリ奇經衝脉ハ</ab>
+<ab xml:id="c020R22" type="column" n="R22">足少陰ノ經ニ並テ上</ab>
+<ab xml:id="c020R23" type="column" n="R23">行ス是ニ因テ考レハ</ab>
+<ab xml:id="c020R24" type="column" n="R24">中行開五分トスヘシ</ab>
+<ab xml:id="c020R25" type="column" n="R25">今鍼治シテ試ルニ腹</ab>
+<ab xml:id="c020R26" type="column" n="R26">中ハ何經ニテモ病ノ</ab>
+<ab xml:id="c020R27" type="column" n="R27">天泉　天地　乳　曲澤　郄門　間使　内關　大陵　勞宮　中衝</ab>
+<ab xml:id="c020R28" type="column" n="R28">天地腋下横文ノ頭ヨリ三寸乳ノ旁一寸</ab>
+<ab xml:id="c020R29" type="column" n="R29">任脉ヲ去コト五寸ニ在リ肋骨ノ間ニ探</ab>
+<ab xml:id="c020R30" type="column" n="R30">リ求ム</ab>
+<ab xml:id="c020R31" type="column" n="R31">天泉腋下横文ノ頭ヨリ下二寸ニ在リ</ab>
+<ab xml:id="c020R32" type="column" n="R32">◇曲澤肘ノ内廉ハ下陷ナル者ノ中肘ヲ</ab>
+<ab xml:id="c020R33" type="column" n="R33">屈〆取ル靈樞肺經ノ尺澤ト心經ノ少</ab>
+<ab xml:id="c020R34" type="column" n="R34">海トノ正中ニアリ</ab>
+<ab xml:id="c020R35" type="column" n="R35">郄門大陵ノ後五寸兩筋ノ間入門曲澤ヲ</ab>
+<ab xml:id="c020R36" type="column" n="R36">的ニ〆取ル</ab>
+<ab xml:id="c020R37" type="column" n="R37">○間使大陵ノ後三寸曲澤ヲ的ニ〆取ル</ab>
+<ab xml:id="c020R38" type="column" n="R38">内關大陵ノ後二寸曲澤ヲ的ニ取入門外</ab>
+<ab xml:id="c020R39" type="column" n="R39">關ト相對ス類經</ab>
+<ab xml:id="c020R40" type="column" n="R40">□大陵腕ノ横文ノ中兩骨ノ間ニテ中指</ab>
+<ab xml:id="c020R41" type="column" n="R41">ノ通ニ付十二原篇曰陽中之太陽心也</ab>
+<ab xml:id="c020R42" type="column" n="R42">其原出於大陵是心包經而為<hi rend="bracketed">二</hi>心之原<hi rend="bracketed">一</hi>也</ab>
+<ab xml:id="c020R43" type="column" n="R43">△勞宮中指食指ノ屈スル處ニ〆少シ動</ab>
+<ab xml:id="c020R44" type="column" n="R44">脉アリ是ナリ經穴彙解曰勞宮屈<hi rend="bracketed">レ</hi>指。使<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c020R45" type="column" n="R45">掌中凹。直中指内間<hi rend="bracketed">一</hi>横文中陷者。是也</ab>
+<ab xml:id="c020R46" type="column" n="R46">☽中衝中指ノ内側爪ノ生際一分所ニア</ab>
+<ab xml:id="c020R47" type="column" n="R47">リ</ab>
+<ab xml:id="c020L01" type="label" n="L01">手少陽三焦經</ab>
+<ab xml:id="c020L02" type="column" n="L02">凝處ヲ鍼スレハ必動</ab>
+<ab xml:id="c020L03" type="column" n="L03">アリ腹中ハ五藏六府</ab>
+<ab xml:id="c020L04" type="column" n="L04">ノ所在スル處ナレハ</ab>
+<ab xml:id="c020L05" type="column" n="L05">萬病ノ原唯腹ニ在ト</ab>
+<ab xml:id="c020L06" type="column" n="L06">知ヘシ死生ヲ訣スル</ab>
+<ab xml:id="c020L07" type="column" n="L07">コトモ腹候アリ別ニシ</ab>
+<ab xml:id="c020L08" type="column" n="L08">ルス</ab>
+<ab xml:id="c020L09" type="column" n="L09">○内經侠臍旁各五分</ab>
+<ab xml:id="c020L10" type="column" n="L10">至<hi rend="bracketed">二</hi>横骨<hi rend="bracketed">一</hi>廿コトニ</ab>
+<ab xml:id="c020L11" type="column" n="L11">○陰都ノ穴一鍼四効</ab>
+<ab xml:id="c020L12" type="column" n="L12">アリ又主<hi rend="bracketed">二</hi>治五噎吞酸</ab>
+<ab xml:id="c020L13" type="column" n="L13">多唾嘔吐不<hi rend="bracketed">レ</hi>止<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c020L14" type="column" n="L14">○稻垣道恒筋骨銅人</ab>
+<ab xml:id="c020L15" type="column" n="L15">圖曰手厥陰中衝穴古</ab>
+<ab xml:id="c020L16" type="column" n="L16">來不<hi rend="bracketed">レ</hi>辨<hi rend="bracketed">二</hi>中指内外<hi rend="bracketed">一</hi>靈樞</ab>
+<ab xml:id="c020L17" type="column" n="L17">曰勞宮掌中中指本節</ab>
+<ab xml:id="c020L18" type="column" n="L18">之内間也勞宮在<hi rend="bracketed">二</hi>内側<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c020L19" type="column" n="L19">則中衝亦當<hi rend="bracketed">レ</hi>在<hi rend="bracketed">二</hi>中指内</ab>
+<ab xml:id="c020L20" type="column" n="L20">側<hi rend="bracketed">一</hi>也七十一篇曰心主</ab>
+<ab xml:id="c020L21" type="column" n="L21">之脉於<hi rend="bracketed">二</hi>中指之端内屈</ab>
+<ab xml:id="c020L22" type="column" n="L22">臂臑　消濼　清冷淵　天井　四瀆　三陽絡　會宗　支溝　外關　陽池　中渚　液門　關衝</ab>
+<ab xml:id="c020L23" type="column" n="L23">消濼臂ノ外ニアリ手ヲ伸子ナリテ見レハ</ab>
+<ab xml:id="c020L24" type="column" n="L24">臑ノ肉高ク起ル其端ニ付ル清冷淵ヨリ</ab>
+<ab xml:id="c020L25" type="column" n="L25">指ヲ以押上レハ指ノ止ル處ナリ</ab>
+<ab xml:id="c020L26" type="column" n="L26">清冷淵天井ノ直上一寸ニ在千金肘尖ノ上</ab>
+<ab xml:id="c020L27" type="column" n="L27">三寸</ab>
+<ab xml:id="c020L28" type="column" n="L28">◇天井肘ノ尖ヨリ上二寸ニアリ兩肋ノ間</ab>
+<ab xml:id="c020L29" type="column" n="L29">肘ヲ屈〆少シ伸レハ陷處ニアリ其正中</ab>
+<ab xml:id="c020L30" type="column" n="L30">ノ陷處ナリ甄權曰四肘後一寸ニアリ手</ab>
+<ab xml:id="c020L31" type="column" n="L31">ヲ叉シ膝頭ヲ按〆取ト</ab>
+<ab xml:id="c020L32" type="column" n="L32">四瀆肘ノ尖ヨリ三陽絡ヲ的ニ五寸ニ取ル</ab>
+<ab xml:id="c020L33" type="column" n="L33">三陽絡支溝ノ上一寸<hi rend="bracketed">甲乙</hi>禁刺</ab>
+<ab xml:id="c020L34" type="column" n="L34">會宗陽池ノ上三寸支溝ヨリ大指ノ方ヘ一</ab>
+<ab xml:id="c020L35" type="column" n="L35">寸程ヨセテ取ル</ab>
+<ab xml:id="c020L36" type="column" n="L36">○支溝陽池ノ上三寸兩骨ノ間陷ナル中</ab>
+<ab xml:id="c020L37" type="column" n="L37">外關陽池ノ上二寸別走<hi rend="bracketed">二</hi>心主<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c020L38" type="column" n="L38">●陽池腕ノ横文ノ中陷ナル處小指ト無名</ab>
+<ab xml:id="c020L39" type="column" n="L39">指トノ間ニテ陽谷ト並テ取ル</ab>
+<ab xml:id="c020L40" type="column" n="L40">□中渚本節ノ後ニアリ入門手ヲ握テ取ル</ab>
+<ab xml:id="c020L41" type="column" n="L41">ヘシ</ab>
+<ab xml:id="c020L42" type="column" n="L42">△液門本節ノ前ニアリ手ヲ握テ取ルヘシ</ab>
+<ab xml:id="c020L43" type="column" n="L43">☽關衝手ノ無名指ノ外側爪ノ生際一分所</ab>
+<ab xml:id="c020L44" type="column" n="L44">ニアリ權禁灸</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">循<hi rend="bracketed">二</hi>中指内廉<hi rend="bracketed">一</hi>以<hi rend="bracketed">テ</hi>留<hi rend="bracketed">二</hi>於</ab>
+<ab xml:id="c021R02" type="column" n="R02">掌中<hi rend="bracketed">一</hi>既曰<hi rend="bracketed">二</hi>端内<hi rend="bracketed">一</hi>曰<hi rend="bracketed">二</hi>内廉<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c021R03" type="column" n="R03">明是中指内側爪甲角</ab>
+<ab xml:id="c021R04" type="column" n="R04">○天地ノ穴ハ腋下ノ</ab>
+<ab xml:id="c021R05" type="column" n="R05">寸ニ不<hi rend="bracketed">レ</hi>拘乳旁一寸ニ</ab>
+<ab xml:id="c021R06" type="column" n="R06">取ヘシ此寸法ハ兩乳</ab>
+<ab xml:id="c021R07" type="column" n="R07">ノ間八寸之法ヲ用</ab>
+<ab xml:id="c021R08" type="column" n="R08">○天泉ノ寸法ハ肘ヨ</ab>
+<ab xml:id="c021R09" type="column" n="R09">リ肩マテ一尺云法ニ</ab>
+<ab xml:id="c021R10" type="column" n="R10">テ度ヘシ詳ニ肺經ノ</ab>
+<ab xml:id="c021R11" type="column" n="R11">標注ニ出ス</ab>
+<ab xml:id="c021R12" type="column" n="R12">○大陵ヨリ曲澤マテ</ab>
+<ab xml:id="c021R13" type="column" n="R13">ノ諸穴皆腕ヨリ肘ノ</ab>
+<ab xml:id="c021R14" type="column" n="R14">折目マテ一尺ノ法ニ</ab>
+<ab xml:id="c021R15" type="column" n="R15">テ度ル是亦肺經ノ標</ab>
+<ab xml:id="c021R16" type="column" n="R16">注ニ詳ニス</ab>
+<ab xml:id="c021R17" type="column" n="R17">○千金風癩篇腕後五</ab>
+<ab xml:id="c021R18" type="column" n="R18">寸臂上兩骨間</ab>
+<ab xml:id="c021R19" type="column" n="R19">○陽池ヨリ四瀆マテ</ab>
+<ab xml:id="c021R20" type="column" n="R20">ノ諸穴ハ肘ヨリ腕マ</ab>
+<ab xml:id="c021R21" type="column" n="R21">テ一尺二寸半ノ法ヲ</ab>
+<ab xml:id="c021R22" type="column" n="R22">用ヘシ</ab>
+<ab xml:id="c021R23" type="column" n="R23">○支溝ト會宗トノ間</ab>
+<ab xml:id="c021R24" type="column" n="R24">ノ寸ハ中指同身寸ヲ</ab>
+<ab xml:id="c021R25" type="column" n="R25">絲竹空　和髎　耳門　角孫　顱息　瘈脉　翳風　天牖　膽經肩井　缺盆　天髎　肩髎　肩終　臑會</ab>
+<ab xml:id="c021R26" type="column" n="R26">絲竹空眉ノ後少ク眉毛中ニ入陷處ニアリ</ab>
+<ab xml:id="c021R27" type="column" n="R27"><hi rend="bracketed">甲乙</hi>禁<hi rend="bracketed">レ</hi>灸</ab>
+<ab xml:id="c021R28" type="column" n="R28">和髎耳ノ前鋭髮ノ下邊骨ノ上此所目尻ノ</ab>
+<ab xml:id="c021R29" type="column" n="R29">方ヘ横ニ動スル脉アリ即是ナリ　類經</ab>
+<ab xml:id="c021R30" type="column" n="R30">禁灸</ab>
+<ab xml:id="c021R31" type="column" n="R31">耳門耳ノ前ヒラツク肉ノ上陷ナル中ニア</ab>
+<ab xml:id="c021R32" type="column" n="R32">リ<hi rend="bracketed">甲乙</hi>禁<hi rend="bracketed">レ</hi>灸有<hi rend="bracketed">レ</hi>病不<hi rend="bracketed">レ</hi>過<hi rend="bracketed">二</hi>三壯<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c021R33" type="column" n="R33">角孫耳廓ノ上中間開<hi rend="bracketed">レ</hi>口有<hi rend="bracketed">レ</hi>孔<hi rend="bracketed">甲乙</hi>耳ヲ前ノ方</ab>
+<ab xml:id="c021R34" type="column" n="R34">ヘ押カヘセハ耳ノ上方尖所ニ陷處アリ是</ab>
+<ab xml:id="c021R35" type="column" n="R35">ナリ</ab>
+<ab xml:id="c021R36" type="column" n="R36">顱息</ab>
+<ab xml:id="c021R37" type="column" n="R37">瘈脉二所ハ角孫ヨリ翳風マテノ寸ヲ三ツニ</ab>
+<ab xml:id="c021R38" type="column" n="R38">折角孫ニアテ第一ノ折目ヲ顱息トシ二ノ</ab>
+<ab xml:id="c021R39" type="column" n="R39">折メヲ瘈脉トス</ab>
+<ab xml:id="c021R40" type="column" n="R40">翳風耳ノ後尖ノ角陷處ニアリ是ヲ押ハ耳中</ab>
+<ab xml:id="c021R41" type="column" n="R41">ニ引テ痛ムナリ</ab>
+<ab xml:id="c021R42" type="column" n="R42">天牖頭ノ大筋ノ外缺盆ノ上小腸經天容ノ後</ab>
+<ab xml:id="c021R43" type="column" n="R43">天柱ノ前完骨ノ下髮際ノ中其後一寸横ハ</ab>
+<ab xml:id="c021R44" type="column" n="R44">亞門ノ通リニアタル</ab>
+<ab xml:id="c021R45" type="column" n="R45">天髎缺盆中凹骨ノ間陷中<hi rend="bracketed">甲乙</hi>聚英</ab>
+<ab xml:id="c021R46" type="column" n="R46">云誤鍼陷所令<hi rend="bracketed">二</hi>人卒死<hi rend="bracketed">一</hi>肩井ノ後</ab>
+<ab xml:id="c021R47" type="column" n="R47">肩髎肩髃ノ後一寸所ニアリ臂ヲ上</ab>
+<ab xml:id="c021R48" type="column" n="R48">レハ陷アリ是ナリ</ab>
+<ab xml:id="c021R49" type="column" n="R49">臑會肩ノ前カト肩頭ヲ去コト三寸宛</ab>
+<ab xml:id="c021R50" type="column" n="R50">々中ニアリ</ab>
+<ab xml:id="c021L01" type="label" n="L01">足少陽膽經</ab>
+<ab xml:id="c021L02" type="column" n="L02">用</ab>
+<ab xml:id="c021L03" type="column" n="L03">○天井消濼等ノ穴ハ</ab>
+<ab xml:id="c021L04" type="column" n="L04">大椎ヨリ肘尻マテ一</ab>
+<ab xml:id="c021L05" type="column" n="L05">尺七寸ト云法ヲ用テ</ab>
+<ab xml:id="c021L06" type="column" n="L06">度ヘシ委クハ肺經ノ</ab>
+<ab xml:id="c021L07" type="column" n="L07">標注ニシルス</ab>
+<ab xml:id="c021L08" type="column" n="L08">○肩髎ヨリ臑會マテ</ab>
+<ab xml:id="c021L09" type="column" n="L09">ノ寸法ハ大椎ヨリ肘</ab>
+<ab xml:id="c021L10" type="column" n="L10">尻マテ一尺七寸ノ法</ab>
+<ab xml:id="c021L11" type="column" n="L11">ヲ用</ab>
+<ab xml:id="c021L12" type="column" n="L12">○肩井ノ後耳後等ニ</ab>
+<ab xml:id="c021L13" type="column" n="L13">ハ中指同身寸ヲ用</ab>
+<ab xml:id="c021L14" type="column" n="L14">○天牖頭筋間缺盆上</ab>
+<ab xml:id="c021L15" type="column" n="L15">天容之後天柱前完骨</ab>
+<ab xml:id="c021L16" type="column" n="L16">後髮際上資生禁灸入</ab>
+<ab xml:id="c021L17" type="column" n="L17">門禁刺</ab>
+<ab xml:id="c021L18" type="column" n="L18">○靈樞任脉側七次動</ab>
+<ab xml:id="c021L19" type="column" n="L19">脉</ab>
+<ab xml:id="c021L20" type="column" n="L20">一次人迎足陽明也</ab>
+<ab xml:id="c021L21" type="column" n="L21">二次扶突手陽明也</ab>
+<ab xml:id="c021L22" type="column" n="L22">三次天窻手太陽也</ab>
+<ab xml:id="c021L23" type="column" n="L23">四次天容足少陽也</ab>
+<ab xml:id="c021L24" type="column" n="L24">五次天牖手少陽也</ab>
+<ab xml:id="c021L25" type="column" n="L25">六次天柱足太陽也</ab>
+<ab xml:id="c021L26" type="column" n="L26">七次風府督脉也</ab>
+<ab xml:id="c021L27" type="column" n="L27">瞳子髎　陽白　臨泣　本神　聽會　客主人　懸顱　懸釐　頷厭　曲鬢　率谷　天衝　浮白　竅陰　完骨　肩井</ab>
+<ab xml:id="c021L28" type="column" n="L28">瞳子髎目外眥五分ニアリ入門禁<hi rend="bracketed">二</hi>鍼灸<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c021L29" type="column" n="L29">聽會耳前陷中客主人ヨリ斜三寸動脉ノ中口ヲ</ab>
+<ab xml:id="c021L30" type="column" n="L30">開テ取</ab>
+<ab xml:id="c021L31" type="column" n="L31">客主人耳前起骨ノ上口ヲ開ケハ空アリ是ナリ</ab>
+<ab xml:id="c021L32" type="column" n="L32">曲鬢耳ノ上少シク前頷ヲタヽケハ空アリ即是</ab>
+<ab xml:id="c021L33" type="column" n="L33">ナリ</ab>
+<ab xml:id="c021L34" type="column" n="L34">懸釐俗ニ云コメカミノ下ニアリ</ab>
+<ab xml:id="c021L35" type="column" n="L35">コメカミハ物ヲ嚙トキ動處ヲ</ab>
+<ab xml:id="c021L36" type="column" n="L36">云</ab>
+<ab xml:id="c021L37" type="column" n="L37">懸顱コメカミノ正中ナリ</ab>
+<ab xml:id="c021L38" type="column" n="L38">頷厭コメカミノ上廉以圖考ヘシ</ab>
+<ab xml:id="c021L39" type="column" n="L39">次注禁<hi rend="bracketed">二</hi>深刺<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c021L40" type="column" n="L40">陽白眉毛ノ上一寸黒目ノ正中</ab>
+<ab xml:id="c021L41" type="column" n="L41">臨泣目ノ上黒目ノ正中ニアタリ</ab>
+<ab xml:id="c021L42" type="column" n="L42">髮際ニ入コト五分本神ト曲差ノ</ab>
+<ab xml:id="c021L43" type="column" n="L43">中間ニアリ</ab>
+<ab xml:id="c021L44" type="column" n="L44">本神膀胱經ノ曲差ノ旁一寸五分</ab>
+<ab xml:id="c021L45" type="column" n="L45">前髮際ニ入コト四分督脉神庭ノ</ab>
+<ab xml:id="c021L46" type="column" n="L46">旁三寸ニアリ</ab>
+<ab xml:id="c021L47" type="column" n="L47">完骨此處完骨云骨アリ其直下入<hi rend="bracketed">二</hi>髮際<hi rend="bracketed">一</hi>四分</ab>
+<ab xml:id="c021L48" type="column" n="L48">竅陰完骨ト浮白ノ正中ニアリ</ab>
+<ab xml:id="c021L49" type="column" n="L49">浮白天衝ノ直下一寸<hi rend="bracketed">甲乙</hi>髮際ニ入コト一寸</ab>
+<ab xml:id="c021L50" type="column" n="L50">天衝耳後ノ上髮際ニ入コト二寸前ヘ行クコト</ab>
+<ab xml:id="c021L51" type="column" n="L51">三分率谷ノ後ニアタル</ab>
+<ab xml:id="c021L52" type="column" n="L52">率谷耳上入<hi rend="bracketed">二</hi>髮際<hi rend="bracketed">一</hi>一寸五分陷中開<hi rend="bracketed">レ</hi>口則有<hi rend="bracketed">レ</hi>空</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">○面部縱ノ寸ニハ髮</ab>
+<ab xml:id="c022R02" type="column" n="R02">際ヨリ頤マテ一尺ト</ab>
+<ab xml:id="c022R03" type="column" n="R03">〆是ヲ用ヘシ横ノ寸</ab>
+<ab xml:id="c022R04" type="column" n="R04">ハ耳門ヨリ耳門マテ</ab>
+<ab xml:id="c022R05" type="column" n="R05">一尺三寸ト〆是ニテ</ab>
+<ab xml:id="c022R06" type="column" n="R06">度ルヘシ</ab>
+<ab xml:id="c022R07" type="column" n="R07">○頭部縱ノ寸ハ前ノ</ab>
+<ab xml:id="c022R08" type="column" n="R08">髮際ヨリ後髮際マテ</ab>
+<ab xml:id="c022R09" type="column" n="R09">一尺二寸ノ法ヲ用督</ab>
+<ab xml:id="c022R10" type="column" n="R10">脉ノ標注ニ詳ニス横</ab>
+<ab xml:id="c022R11" type="column" n="R11">ノ寸ニハ頭ノメクリ</ab>
+<ab xml:id="c022R12" type="column" n="R12">二尺六寸ト〆度ルヘ</ab>
+<ab xml:id="c022R13" type="column" n="R13">シ</ab>
+<ab xml:id="c022R14" type="column" n="R14">○氣府論ノ註ニ懸釐</ab>
+<ab xml:id="c022R15" type="column" n="R15">刺コト深ケレハ人ヲ〆</ab>
+<ab xml:id="c022R16" type="column" n="R16">耳聞コト無ラシムトア</ab>
+<ab xml:id="c022R17" type="column" n="R17">リ</ab>
+<ab xml:id="c022R18" type="column" n="R18">○腦空承靈ノ下一寸</ab>
+<ab xml:id="c022R19" type="column" n="R19">五分トアレ𪜈一寸五</ab>
+<ab xml:id="c022R20" type="column" n="R20">分ニ〆ハ後髮際ニ入</ab>
+<ab xml:id="c022R21" type="column" n="R21">コト五寸五分ニナリテ</ab>
+<ab xml:id="c022R22" type="column" n="R22">玉枕ヲ夾ムノ理ナシ</ab>
+<ab xml:id="c022R23" type="column" n="R23">故ニ寸法ニ不<hi rend="bracketed">レ</hi>拘唯玉</ab>
+<ab xml:id="c022R24" type="column" n="R24">枕ヲ夾テ取トキハ髮</ab>
+<ab xml:id="c022R25" type="column" n="R25">際ニ入コト三寸ニナル</ab>
+<ab xml:id="c022R26" type="column" n="R26">臨泣　目窓　正營　承靈　腦空　風池　缺盆　肩井　淵液　輒筋　期門　日月　章門　京門　帶脉　五樞　維道　居髎　環跳</ab>
+<ab xml:id="c022R27" type="column" n="R27">目窓臨泣ノ下一寸</ab>
+<ab xml:id="c022R28" type="column" n="R28">正營目窓ノ下一寸</ab>
+<ab xml:id="c022R29" type="column" n="R29">承靈正營ノ下一寸五分類經禁刺</ab>
+<ab xml:id="c022R30" type="column" n="R30">腦空承靈ノ下一寸五分入<hi rend="bracketed">二</hi>後髮際<hi rend="bracketed">一</hi>三</ab>
+<ab xml:id="c022R31" type="column" n="R31">寸千金挾<hi rend="bracketed">二</hi>玉枕<hi rend="bracketed">一</hi>傍枕骨下陷中</ab>
+<ab xml:id="c022R32" type="column" n="R32">風池風府兩傍顳顬ノ後髮際陷ナル</ab>
+<ab xml:id="c022R33" type="column" n="R33">者ノ中之ヲ按<hi rend="bracketed">レ</hi>耳中ニ引</ab>
+<ab xml:id="c022R34" type="column" n="R34">肩井肩上ノ陷ミ缺盆ノ上乳頭ニア</ab>
+<ab xml:id="c022R35" type="column" n="R35">タル類經缺盆後一寸半孕婦禁<hi rend="bracketed">レ</hi>鍼</ab>
+<ab xml:id="c022R36" type="column" n="R36">淵液腋下三寸心經曲泉ノ下臂ヲ舉</ab>
+<ab xml:id="c022R37" type="column" n="R37">テ取禁<hi rend="bracketed">二</hi>鍼灸<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c022R38" type="column" n="R38">輒筋淵液ヨリ一寸所乳ノ方ヘヨル</ab>
+<ab xml:id="c022R39" type="column" n="R39">日月期門ノ下五分</ab>
+<ab xml:id="c022R40" type="column" n="R40">京門肋骨ノ端ニアリ腎募ナリ甲乙</ab>
+<ab xml:id="c022R41" type="column" n="R41">ニ季肋下一寸八分トアリ圖翼ニ</ab>
+<ab xml:id="c022R42" type="column" n="R42">臍上五分ノ旁九寸半季肋本脊ヲ</ab>
+<ab xml:id="c022R43" type="column" n="R43">挾ニアリ側卧屈<hi rend="bracketed">二</hi>上足<hi rend="bracketed">一</hi>伸<hi rend="bracketed">二</hi>下足<hi rend="bracketed">一</hi>擧<hi rend="bracketed">レ</hi>臂</ab>
+<ab xml:id="c022R44" type="column" n="R44">取ル</ab>
+<ab xml:id="c022R45" type="column" n="R45">帶脉肋骨ノ下一寸八分類經臍旁八</ab>
+<ab xml:id="c022R46" type="column" n="R46">寸半</ab>
+<ab xml:id="c022R47" type="column" n="R47">五樞帶脉ノ下三寸斜ニ取<hi rend="bracketed">一曰水道｜旁一寸半</hi></ab>
+<ab xml:id="c022R48" type="column" n="R48">維道章門ノ下五寸三分</ab>
+<ab xml:id="c022R49" type="column" n="R49">環跳兩足ヲ並ヘテ立テハ腰ニ陷ム</ab>
+<ab xml:id="c022R50" type="column" n="R50">處アリ是ナリ京門ノ下通リニアリ</ab>
+<ab xml:id="c022R51" type="column" n="R51">居髎章門ノ下六寸三分圖ノ如ク微</ab>
+<ab xml:id="c022R52" type="column" n="R52">シ斜ニ取</ab>
+<ab xml:id="c022L01" type="column" n="L01">此説得タリトス入門</ab>
+<ab xml:id="c022L02" type="column" n="L02">ノ説ナリ</ab>
+<ab xml:id="c022L03" type="column" n="L03">○寸法ハ諸經ノ冠注</ab>
+<ab xml:id="c022L04" type="column" n="L04">ニ詳ニス故ニ爰ニ贅</ab>
+<ab xml:id="c022L05" type="column" n="L05">セス但シ足ノ寸法ハ</ab>
+<ab xml:id="c022L06" type="column" n="L06">陽經ノ寸法ヲ考用ヘ</ab>
+<ab xml:id="c022L07" type="column" n="L07">シ陰經トハ異ナルコト</ab>
+<ab xml:id="c022L08" type="column" n="L08">有ト知ヘシ</ab>
+<ab xml:id="c022L09" type="column" n="L09">○骨度篇ハ季肋ヨ</ab>
+<ab xml:id="c022L10" type="column" n="L10">リ髀樞マテ六寸トア</ab>
+<ab xml:id="c022L11" type="column" n="L11">リ然レ𪜈居髎ハ章門</ab>
+<ab xml:id="c022L12" type="column" n="L12">ノ下八寸三分トアリ</ab>
+<ab xml:id="c022L13" type="column" n="L13">コレヲ見ルニ二寸三</ab>
+<ab xml:id="c022L14" type="column" n="L14">分余アリ穩ナラス故</ab>
+<ab xml:id="c022L15" type="column" n="L15">ニ張氏ノ説ニ帶脉ヨ</ab>
+<ab xml:id="c022L16" type="column" n="L16">リ斜ニ取ルト云説得</ab>
+<ab xml:id="c022L17" type="column" n="L17">タリトス</ab>
+<ab xml:id="c022L18" type="column" n="L18">○骨度篇曰季脇以</ab>
+<ab xml:id="c022L19" type="column" n="L19">至<hi rend="bracketed">二</hi>髀樞<hi rend="bracketed">一</hi>長六寸。</ab>
+<ab xml:id="c022L20" type="column" n="L20">○第三行前自<hi rend="bracketed">二</hi>直瞳子</ab>
+<ab xml:id="c022L21" type="column" n="L21">後至<hi rend="bracketed">二</hi>風池<hi rend="bracketed">一</hi>引<hi rend="bracketed">二</hi>一線<hi rend="bracketed">一</hi>。定<hi rend="bracketed">二</hi>第</ab>
+<ab xml:id="c022L22" type="column" n="L22">三行<hi rend="bracketed">一</hi>自<hi rend="bracketed">二</hi>前髮際<hi rend="bracketed">一</hi>至<hi rend="bracketed">二</hi>腦空<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c022L23" type="column" n="L23">折量為<hi rend="bracketed">二</hi>五寸五分<hi rend="bracketed">一</hi>。入<hi rend="bracketed">二</hi>髮</ab>
+<ab xml:id="c022L24" type="column" n="L24">際<hi rend="bracketed">一</hi>五分取<hi rend="bracketed">二</hi>臨泣<hi rend="bracketed">一</hi>次第處</ab>
+<ab xml:id="c022L25" type="column" n="L25">置腦空挾<hi rend="bracketed">二</hi>玉枕<hi rend="bracketed">一</hi>。其穴易</ab>
+<ab xml:id="c022L26" type="column" n="L26">竅陰　侠谿　地五會　臨泣　丘墟　懸鐘　光明　陽輔　外丘　陽交　下廉　陽陵泉　陽關　中瀆　風市　千金灸脚氣</ab>
+<ab xml:id="c022L27" type="column" n="L27">☽竅陰第四指ノ外側爪際一分所ニ</ab>
+<ab xml:id="c022L28" type="column" n="L28">△侠谿本節ノ前ニアリ指ヲ屈〆取</ab>
+<ab xml:id="c022L29" type="column" n="L29">地五會本節ノ後ニアリ指ヲ屈〆取</ab>
+<ab xml:id="c022L30" type="column" n="L30"><hi rend="bracketed">甲乙</hi>灸<hi rend="bracketed">レ</hi>之令<hi rend="bracketed">二</hi>人痩不<hi rend="bracketed">レ</hi>出<hi rend="bracketed">一</hi>三年死禁刺</ab>
+<ab xml:id="c022L31" type="column" n="L31">□臨泣第四指ヨリ指ヲ以押上レハ</ab>
+<ab xml:id="c022L32" type="column" n="L32">跗ノ中程ニテ指ノ止ル處<hi rend="bracketed">甲乙</hi>去<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c022L33" type="column" n="L33">侠谿<hi rend="bracketed">一</hi>一寸五分</ab>
+<ab xml:id="c022L34" type="column" n="L34">●丘墟外踝ノ下ニテ前ノ方胃經ノ解谿ト一</ab>
+<ab xml:id="c022L35" type="column" n="L35">筋ヲ隔ツ</ab>
+<ab xml:id="c022L36" type="column" n="L36">懸鐘外踝ノ正中ノ上三寸微ク脉ノ動スル</ab>
+<ab xml:id="c022L37" type="column" n="L37">處ニアリ足三陽絡按之陽明脉<hi rend="bracketed">跗上ノ</hi>絶</ab>
+<ab xml:id="c022L38" type="column" n="L38">乃取<hi rend="bracketed">レ</hi>之<hi rend="bracketed">甲乙</hi>千金絶骨灸<hi rend="bracketed">二</hi>脚氣<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c022L39" type="column" n="L39">陽輔外踝ノ上四寸輔骨ノ前絶端前ニ如コト</ab>
+<ab xml:id="c022L40" type="column" n="L40">三分去<hi rend="bracketed">二</hi>丘墟<hi rend="bracketed">一</hi>七寸</ab>
+<ab xml:id="c022L41" type="column" n="L41">光明外踝ノ上五寸陷ナル中別走<hi rend="bracketed">二</hi>厥陰<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c022L42" type="column" n="L42">◇陽交外踝ノ上七寸陽陵泉ノ直下外丘ト並</ab>
+<ab xml:id="c022L43" type="column" n="L43">下廉ノ後外丘ノ前</ab>
+<ab xml:id="c022L44" type="column" n="L44">外丘陽交ノ後一筋ヲ隔テアリ外踝上七寸</ab>
+<ab xml:id="c022L45" type="column" n="L45">骨陷ノ中</ab>
+<ab xml:id="c022L46" type="column" n="L46">陽陵泉膝下ノ外尖骨ノ前陷中<hi rend="bracketed">脾經ノ陰陵｜泉ニ對スル名也</hi></ab>
+<ab xml:id="c022L47" type="column" n="L47">陽ノ外輔骨ノ上膝蓋ノ旁股ノ方ヨリ兩筋</ab>
+<ab xml:id="c022L48" type="column" n="L48">ノ間ヲ按指止ル處陽陵泉ノ上三寸所ニ</ab>
+<ab xml:id="c022L49" type="column" n="L49">アリ<hi rend="bracketed">甲乙</hi>禁灸入門禁鍼</ab>
+<ab xml:id="c022L50" type="column" n="L50">中瀆膝ヲ屈横文ノ外カトノ頭ヨリ環跳ヲ</ab>
+<ab xml:id="c022L51" type="column" n="L51">的ニ五寸ニ取分肉間陷中入門禁刺灸</ab>
+<ab xml:id="c022L52" type="column" n="L52">風市立テ兩手ヲ下ケ中指盡ル處兩筋間</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/22"/>
+<ab xml:id="c023R01" type="label" n="R01">足厥陰肝經</ab>
+<ab xml:id="c023R02" type="column" n="R02">得也。</ab>
+<ab xml:id="c023R03" type="column" n="R03">○肩井肩上陷者中缺</ab>
+<ab xml:id="c023R04" type="column" n="R04">盆上又曰前直<hi rend="bracketed">二</hi>乳中<hi rend="bracketed">一</hi>。聖</ab>
+<ab xml:id="c023R05" type="column" n="R05">濟曰大骨前一寸半以<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c023R06" type="column" n="R06">三指<hi rend="bracketed">一</hi>按取<hi rend="bracketed">レ</hi>之。當<hi rend="bracketed">二</hi>中指下</ab>
+<ab xml:id="c023R07" type="column" n="R07">陷者<hi rend="bracketed">一</hi>是也。</ab>
+<ab xml:id="c023R08" type="column" n="R08">○京門監骨腰中季肋</ab>
+<ab xml:id="c023R09" type="column" n="R09">本侠<hi rend="bracketed">レ</hi>脊。千金屈<hi rend="bracketed">二</hi>上足<hi rend="bracketed">一</hi>伸<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c023R10" type="column" n="R10">下足<hi rend="bracketed">一</hi>舉<hi rend="bracketed">レ</hi>臂取<hi rend="bracketed">レ</hi>之。監骨攝<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c023R11" type="column" n="R11">持腰股之骨<hi rend="bracketed">一</hi>也。</ab>
+<ab xml:id="c023R12" type="column" n="R12">○就<hi rend="bracketed">二</hi>脇腹之交<hi rend="bracketed">一</hi>取<hi rend="bracketed">二</hi>章門<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c023R13" type="column" n="R13">故曰<hi rend="bracketed">二</hi>季脇<hi rend="bracketed">一</hi>。向<hi rend="bracketed">レ</hi>後更有<hi rend="bracketed">二</hi>小</ab>
+<ab xml:id="c023R14" type="column" n="R14">肋<hi rend="bracketed">一</hi>。其本是京門也。即曰<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c023R15" type="column" n="R15">季肋<hi rend="bracketed">一</hi>是也。章門曰<hi rend="bracketed">レ</hi>端京</ab>
+<ab xml:id="c023R16" type="column" n="R16">門曰<hi rend="bracketed">レ</hi>本。可<hi rend="bracketed">レ</hi>以見也。</ab>
+<ab xml:id="c023R17" type="column" n="R17">○經穴彙解曰按陽明</ab>
+<ab xml:id="c023R18" type="column" n="R18">經下廉。本經外丘。太陽</ab>
+<ab xml:id="c023R19" type="column" n="R19">經飛揚。共踝上七寸。是</ab>
+<ab xml:id="c023R20" type="column" n="R20">三陽之分肉也。</ab>
+<ab xml:id="c023R21" type="column" n="R21">○藏府病形篇曰其寒</ab>
+<ab xml:id="c023R22" type="column" n="R22">熱者。取<hi rend="bracketed">二</hi>陽陵泉<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c023R23" type="column" n="R23">○刺腰痛篇曰刺<hi rend="bracketed">二</hi>少陽</ab>
+<ab xml:id="c023R24" type="column" n="R24">成骨之端<hi rend="bracketed">一</hi>出<hi rend="bracketed">レ</hi>血。成骨在<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c023R25" type="column" n="R25">膝外廉之骨獨起者<hi rend="bracketed">一</hi>。妻</ab>
+<ab xml:id="c023R26" type="column" n="R26">善全曰按此謂<hi rend="bracketed">二</hi>陽陵泉<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c023R27" type="column" n="R27">大敦　行間　太衝　中封　三陰交　蠡溝　中都　膝關　曲泉　陰包　五里</ab>
+<ab xml:id="c023R28" type="column" n="R28">☽大敦大指ノ端三毛ノ中ニアリ俗</ab>
+<ab xml:id="c023R29" type="column" n="R29">ニ七毛ト云</ab>
+<ab xml:id="c023R30" type="column" n="R30">△行間大指ト次指ノ間前後ニ小骨</ab>
+<ab xml:id="c023R31" type="column" n="R31">ノ尖アリテ陷ナル中脉動スル處</ab>
+<ab xml:id="c023R32" type="column" n="R32">□太衝大指本節ノ後ヨリ跗ノ方ヘ</ab>
+<ab xml:id="c023R33" type="column" n="R33">指ヲ以押上ルト指ノ止ル處微動脉</ab>
+<ab xml:id="c023R34" type="column" n="R34">アリ是ナリ甲乙本節ノ後二寸或</ab>
+<ab xml:id="c023R35" type="column" n="R35">一寸五分刺腰痛論二寸トアリ考</ab>
+<ab xml:id="c023R36" type="column" n="R36">ヘシ資生太衝ノ脉ノ有無ヲ診〆</ab>
+<ab xml:id="c023R37" type="column" n="R37">死生ヲ訣スト聚英ニモ此コトヲ載</ab>
+<ab xml:id="c023R38" type="column" n="R38">○中封少シ指ヲ屈〆足クヒヲ子チ</ab>
+<ab xml:id="c023R39" type="column" n="R39">レハ踝前ノ下方ニ陷處アリ是ナ</ab>
+<ab xml:id="c023R40" type="column" n="R40">リ甲乙諸書内踝ノ前一寸トアリ</ab>
+<ab xml:id="c023R41" type="column" n="R41">非ナリ氣府論ノ注一寸半ト是也</ab>
+<ab xml:id="c023R42" type="column" n="R42">蠡溝内踝ノ上五寸中封ノ上通リ向</ab>
+<ab xml:id="c023R43" type="column" n="R43">ス子ノ際ニ</ab>
+<ab xml:id="c023R44" type="column" n="R44">中都蠡溝ノ上二寸内踝ノ上七寸</ab>
+<ab xml:id="c023R45" type="column" n="R45">膝關胃經ノ犢鼻ノ穴ヲ取テ糸ヲ引</ab>
+<ab xml:id="c023R46" type="column" n="R46">廻ラシテ其糸ノ處ニ假点シ其下</ab>
+<ab xml:id="c023R47" type="column" n="R47">二寸ニ取ル</ab>
+<ab xml:id="c023R48" type="column" n="R48">◇曲泉内輔骨ノ下大筋ノ上膝ヲ屈</ab>
+<ab xml:id="c023R49" type="column" n="R49">〆横文ノ頭ニ取ル</ab>
+<ab xml:id="c023R50" type="column" n="R50">陰包膝ノ上四寸股ノ内廉兩筋ノ間</ab>
+<ab xml:id="c023R51" type="column" n="R51">ニアリ曲泉ノ上ヨリモ四寸ニ取</ab>
+<ab xml:id="c023R52" type="column" n="R52">テ可ナリ</ab>
+<ab xml:id="c023L01" type="column" n="L01">吳昆曰陽關穴。張注曰</ab>
+<ab xml:id="c023L02" type="column" n="L02">此骭骨之上端所<hi rend="bracketed">二</hi>以成</ab>
+<ab xml:id="c023L03" type="column" n="L03">立其身<hi rend="bracketed">一</hi>故曰<hi rend="bracketed">二</hi>成骨<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c023L04" type="column" n="L04">○寸法ハ脾經ノ標注</ab>
+<ab xml:id="c023L05" type="column" n="L05">ニ詳ニス</ab>
+<ab xml:id="c023L06" type="column" n="L06">○大敦コノ穴古來種</ab>
+<ab xml:id="c023L07" type="column" n="L07">種ノ説アレ𪜈靈樞ニ</ab>
+<ab xml:id="c023L08" type="column" n="L08">足ノ大指ノ端三毛ノ</ab>
+<ab xml:id="c023L09" type="column" n="L09">中ニ及也トアリ故ニ</ab>
+<ab xml:id="c023L10" type="column" n="L10">俗ニ七毛ト云處ニ取</ab>
+<ab xml:id="c023L11" type="column" n="L11">ナリ千金ニ足大指聚</ab>
+<ab xml:id="c023L12" type="column" n="L12">毛ノ中トアリ石淋ノ</ab>
+<ab xml:id="c023L13" type="column" n="L13">者此ニ灸ス又衄血不</ab>
+<ab xml:id="c023L14" type="column" n="L14">止者ニモ灸ス</ab>
+<ab xml:id="c023L15" type="column" n="L15">○在<hi rend="bracketed">レ</hi>腹曰<hi rend="bracketed">レ</hi>募。在<hi rend="bracketed">レ</hi>背曰<hi rend="bracketed">レ</hi>俞。</ab>
+<ab xml:id="c023L16" type="column" n="L16">募者募結之義而。經脉</ab>
+<ab xml:id="c023L17" type="column" n="L17">結聚于此俞者輸也。脉</ab>
+<ab xml:id="c023L18" type="column" n="L18">氣轉輸于此也。</ab>
+<ab xml:id="c023L19" type="column" n="L19">○章門千金外臺次註</ab>
+<ab xml:id="c023L20" type="column" n="L20">以下諸書皆作<hi rend="bracketed">二</hi>季肋<hi rend="bracketed">一</hi>。不<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c023L21" type="column" n="L21">辨<hi rend="bracketed">二</hi>其義<hi rend="bracketed">一</hi>也。當<hi rend="bracketed">レ</hi>言<hi rend="bracketed">二</hi>季脇<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c023L22" type="column" n="L22">○京門季肋之端也。○</ab>
+<ab xml:id="c023L23" type="column" n="L23">千金曰監骨腰中季肋。</ab>
+<ab xml:id="c023L24" type="column" n="L24">本侠<hi rend="bracketed">レ</hi>脊。按肋未<hi rend="bracketed">レ</hi>連接<hi rend="bracketed">二</hi>腰</ab>
+<ab xml:id="c023L25" type="column" n="L25">骨<hi rend="bracketed">一</hi>。略屬<hi rend="bracketed">二</hi>腰部<hi rend="bracketed">一</hi>。故曰<hi rend="bracketed">二</hi>監骨</ab>
+<ab xml:id="c023L26" type="column" n="L26">鳩尾　期門　日月　章門　京門　臍　小腹　氣衝　羊矢骨　陰廉　五里　横骨　陰股</ab>
+<ab xml:id="c023L27" type="column" n="L27">期門乳ノ通第二肋ノ端ニアリ</ab>
+<ab xml:id="c023L28" type="column" n="L28">肝ノ募ナリ承滿ノ旁各一寸</ab>
+<ab xml:id="c023L29" type="column" n="L29">五分上直<hi rend="bracketed">二</hi>兩乳<hi rend="bracketed">一</hi>舉<hi rend="bracketed">レ</hi>臂取<hi rend="bracketed">レ</hi>之甲乙</ab>
+<ab xml:id="c023L30" type="column" n="L30">承滿作<hi rend="bracketed">二</hi>不容<hi rend="bracketed">一</hi>誤<hi rend="bracketed">千金</hi>奔豚灸<hi rend="bracketed">二</hi>期門<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c023L31" type="column" n="L31">章門季脇ノ端ニアリ側卧〆上</ab>
+<ab xml:id="c023L32" type="column" n="L32">足ヲ屈シ下足ヲ伸テ取ル脾</ab>
+<ab xml:id="c023L33" type="column" n="L33">募ナリ寺島氏ノ説ニ女子ハ</ab>
+<ab xml:id="c023L34" type="column" n="L34">季肋ノ外ニ擎夫骨有テ肋一</ab>
+<ab xml:id="c023L35" type="column" n="L35">ツ多シ故ニ男女取ヤウヲ異</ab>
+<ab xml:id="c023L36" type="column" n="L36">ニスト云リ類經云一曰肘尖</ab>
+<ab xml:id="c023L37" type="column" n="L37">ノ盡ル處ニ在ト又入門ニモ</ab>
+<ab xml:id="c023L38" type="column" n="L38">然リ是捷法ナリ</ab>
+<ab xml:id="c023L39" type="column" n="L39">氣衝ハ胃經ノ穴ナリ禁<hi rend="bracketed">二</hi>灸刺<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c023L40" type="column" n="L40">陰廉股ノ付根陰器ノ旁ヲサク</ab>
+<ab xml:id="c023L41" type="column" n="L41">リ見レハ皮肉ノ下ニ核ノ如</ab>
+<ab xml:id="c023L42" type="column" n="L42">キ者アリ是ヲ羊矢骨ト云此</ab>
+<ab xml:id="c023L43" type="column" n="L43">穴其下ニアリ氣衝ヲ去コト二</ab>
+<ab xml:id="c023L44" type="column" n="L44">寸動脉ノ處陰股横文ノ中</ab>
+<ab xml:id="c023L45" type="column" n="L45">○入門載<hi rend="bracketed">二</hi>羊矢骨<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c023L46" type="column" n="L46">五里陰廉ノ下ヨリ斜ニ二寸陰</ab>
+<ab xml:id="c023L47" type="column" n="L47">股ノ中脉ノ動スル處甲乙氣</ab>
+<ab xml:id="c023L48" type="column" n="L48">衝ヲ去コト三寸トアリ</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/23"/>
+<ab xml:id="c024R01" type="column" n="R01">腰中。</ab>
+<ab xml:id="c024R02" type="column" n="R02">○期門寶鑑曰令<hi rend="bracketed">二</hi>人仰</ab>
+<ab xml:id="c024R03" type="column" n="R03">卧<hi rend="bracketed">一</hi>從<hi rend="bracketed">二</hi>臍心正中<hi rend="bracketed">一</hi>向<hi rend="bracketed">レ</hi>上五</ab>
+<ab xml:id="c024R04" type="column" n="R04">寸。以<hi rend="bracketed">レ</hi>墨点定。從<hi rend="bracketed">二</hi>墨点<hi rend="bracketed">一</hi>兩</ab>
+<ab xml:id="c024R05" type="column" n="R05">邊横量各二寸半。此乃</ab>
+<ab xml:id="c024R06" type="column" n="R06">正穴。大約直<hi rend="bracketed">二</hi>兩乳<hi rend="bracketed">一</hi>為<hi rend="bracketed">レ</hi>的。</ab>
+<ab xml:id="c024R07" type="column" n="R07">此編所<hi rend="bracketed">レ</hi>載。係<hi rend="bracketed">二</hi>平日試驗<hi rend="bracketed">一</hi>。如<hi rend="bracketed">二</hi>其主治<hi rend="bracketed">一</hi>。撮<hi rend="bracketed">二</hi>錄醫心方<hi rend="bracketed">一</hi>。細注<hi rend="bracketed">二</hi>穴下<hi rend="bracketed">一</hi>。令<hi rend="bracketed">二</hi>人易</ab>
+<ab xml:id="c024R08" type="column" n="R08">曉<hi rend="bracketed">一</hi>。夫一鍼一艾。應<hi rend="bracketed">レ</hi>變無<hi rend="bracketed">レ</hi>窮。運<hi rend="bracketed">二</hi>於指掌<hi rend="bracketed">一</hi>。辨<hi rend="bracketed">二</hi>于咄嗟<hi rend="bracketed">一</hi>。無<hi rend="bracketed">レ</hi>適不<hi rend="bracketed">レ</hi>宜。其取<hi rend="bracketed">レ</hi>效</ab>
+<ab xml:id="c024R09" type="column" n="R09">在<hi rend="bracketed">二</hi>藥力所<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>及之處<hi rend="bracketed">一</hi>。功用多端。難<hi rend="bracketed">二</hi>備述<hi rend="bracketed">一</hi>焉。</ab>
+<ab xml:id="c024R10" type="column" n="R10">了菴誌</ab>
+<ab xml:id="c024R11" type="column" n="R11">唐中書侍郎崔悌序。曰骨蒸病者。又名<hi rend="bracketed">二</hi>傳尸<hi rend="bracketed">一</hi>。又謂<hi rend="bracketed">二</hi>殗殜<hi rend="bracketed">一</hi>。又稱<hi rend="bracketed">二</hi>伏連</ab>
+<ab xml:id="c024R12" type="column" n="R12">又曰<hi rend="bracketed">二</hi>無辜<hi rend="bracketed">一</hi>。丈夫以<hi rend="bracketed">二</hi>癖氣<hi rend="bracketed">一</hi>為<hi rend="bracketed">レ</hi>根。婦人以<hi rend="bracketed">二</hi>血氣<hi rend="bracketed">一</hi>為<hi rend="bracketed">レ</hi>本。無<hi rend="bracketed">二</hi>長少<hi rend="bracketed">一</hi>。多染<hi rend="bracketed">二</hi>此病<hi rend="bracketed">一</hi>。嬰</ab>
+<ab xml:id="c024R13" type="column" n="R13">孺之流。傳注更苦。其為<hi rend="bracketed">レ</hi>状也髮乾而聳。或聚或分。或腹中有<hi rend="bracketed">レ</hi>塊。或腦</ab>
+<ab xml:id="c024R14" type="column" n="R14">後兩邊有<hi rend="bracketed">レ</hi>結。多者至<hi rend="bracketed">二</hi>五六<hi rend="bracketed">一</hi>。或夜卧盜汗。夢與<hi rend="bracketed">レ</hi>鬼交。雖<hi rend="bracketed">二</hi>自視分明<hi rend="bracketed">一</hi>。而四</ab>
+<ab xml:id="c024R15" type="column" n="R15">肢無<hi rend="bracketed">レ</hi>力。或上氣食少。漸就<hi rend="bracketed">二</hi>沈羸<hi rend="bracketed">一</hi>。縱延<hi rend="bracketed">二</hi>時日<hi rend="bracketed">一</hi>。終於<hi rend="bracketed">二</hi>殆盡<hi rend="bracketed">一</hi>。余昔忝<hi rend="bracketed">二</hi>潞州司</ab>
+<ab xml:id="c024R16" type="column" n="R16">馬<hi rend="bracketed">一</hi>。嘗三十日灸治一十三人。前後瘥者數逾<hi rend="bracketed">二</hi>二百<hi rend="bracketed">一</hi>。扶<hi rend="bracketed">レ</hi>危拯<hi rend="bracketed">レ</hi>急。非<hi rend="bracketed">二</hi>止單</ab>
+<ab xml:id="c024R17" type="column" n="R17">攻骨蒸<hi rend="bracketed">一</hi>。又別療<hi rend="bracketed">レ</hi>氣療<hi rend="bracketed">レ</hi>風。或瘴。或勞。或邪。患状既廣。不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">二</hi>具述<hi rend="bracketed">一</hi>。略陳<hi rend="bracketed">二</hi>梗</ab>
+<ab xml:id="c024R18" type="column" n="R18">槪<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c024R19" type="column" n="R19">陳仕賢濟世良方。曰青囊經云。此四花穴法。醫者固要<hi rend="bracketed">二</hi>精於點取<hi rend="bracketed">一</hi>。患</ab>
+<ab xml:id="c024R20" type="column" n="R20">者全在<hi rend="bracketed">レ</hi>慎<hi rend="bracketed">二</hi>於保養<hi rend="bracketed">一</hi>。不<hi rend="bracketed">レ</hi>然。何能取<hi rend="bracketed">レ</hi>効。男女五勞七傷。氣虚血弱。骨蒸盜</ab>
+<ab xml:id="c024R21" type="column" n="R21">汗。形容憔悴。咳嗽痰喘。五心煩熱。諸虚体衰。腹中積聚。久病痼疾。凡</ab>
+<ab xml:id="c024R22" type="column" n="R22">有<hi rend="bracketed">二</hi>所<hi rend="bracketed">レ</hi>見<hi rend="bracketed">一</hi>悉皆治<hi rend="bracketed">レ</hi>之。</ab>
+<ab xml:id="c024L01" type="label" n="L01">四花圖</ab>
+<ab xml:id="c024L02" type="column" n="L02">人ヲ〆正坐セシ〆縄</ab>
+<ab xml:id="c024L03" type="column" n="L03">ヲ以頸ヲ廻シ後ハ大</ab>
+<ab xml:id="c024L04" type="column" n="L04">椎上ニアテ縄ノ雙頭</ab>
+<ab xml:id="c024L05" type="column" n="L05">ヲ鳩尾ニアテヽ切斷</ab>
+<ab xml:id="c024L06" type="column" n="L06">シ後ヘマハシ前ハ結</ab>
+<ab xml:id="c024L07" type="column" n="L07">喉ニカケ縄ノ雙頭脊</ab>
+<ab xml:id="c024L08" type="column" n="L08">骨上ニ盡ル處ニ假点</ab>
+<ab xml:id="c024L09" type="column" n="L09">シ口吻ヲ度ル所ノ縄</ab>
+<ab xml:id="c024L10" type="column" n="L10">ノ正中ヲ假点上ニア</ab>
+<ab xml:id="c024L11" type="column" n="L11">テ左右ノ縄端ニ点ス</ab>
+<ab xml:id="c024L12" type="column" n="L12">又右ノ縄ヲ縱ニシ縄</ab>
+<ab xml:id="c024L13" type="column" n="L13">端上下ヘ点スルコト圖</ab>
+<ab xml:id="c024L14" type="column" n="L14">ノ如シ</ab>
+<ab xml:id="c024L15" type="column" n="L15">度口吻圖　鳩尾　縄雙頭　大椎　脊骨</ab>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/24"/>
+<ab xml:id="c025R01" type="label" n="R01">患門圖</ab>
+<ab xml:id="c025R02" type="column" n="R02">人ヲ〆正立セシ〆足ニ</ab>
+<ab xml:id="c025R03" type="column" n="R03">縄ヲ踏シ〆縄頭ハ足</ab>
+<ab xml:id="c025R04" type="column" n="R04">ノ大指頭ト齊フシ跟</ab>
+<ab xml:id="c025R05" type="column" n="R05">ヘカケ引上シテ膕ノ</ab>
+<ab xml:id="c025R06" type="column" n="R06">横文ニアテヽ切斷シ</ab>
+<ab xml:id="c025R07" type="column" n="R07">更ニ正坐セシ〆右ノ</ab>
+<ab xml:id="c025R08" type="column" n="R08">縄端ヲ鼻頭ヘアテ頭</ab>
+<ab xml:id="c025R09" type="column" n="R09">上ヨリ脊スチヘ向テ</ab>
+<ab xml:id="c025R10" type="column" n="R10">垂下シ縄盡ル處ニ假</ab>
+<ab xml:id="c025R11" type="column" n="R11">点ス鼻下ヨリ兩口吻</ab>
+<ab xml:id="c025R12" type="column" n="R12">マテ人字形ニ度ル所</ab>
+<ab xml:id="c025R13" type="column" n="R13">ノ縄ノ正中ヲ假点ニ</ab>
+<ab xml:id="c025R14" type="column" n="R14">アテ左右二穴ヲ取ル</ab>
+<ab xml:id="c025R15" type="column" n="R15">人字形　患門二穴四花四穴成圖　縄頭　膝中横文　縄頭　縄頭　假点脊骨</ab>
+<ab xml:id="c025L01" type="column" n="L01">○風市患人ヲ正座セ</ab>
+<ab xml:id="c025L02" type="column" n="L02">シ〆兩手ヲ重テ髀ニ</ab>
+<ab xml:id="c025L03" type="column" n="L03">ツケ其中指ノ頭アタ</ab>
+<ab xml:id="c025L04" type="column" n="L04">ル處是其穴ナリ</ab>
+<ab xml:id="c025L05" type="column" n="L05">○膝眼膝頭前兩ノ傍</ab>
+<ab xml:id="c025L06" type="column" n="L06">ヲクホム處膝ヲ堅テ</ab>
+<ab xml:id="c025L07" type="column" n="L07">取ヘシ</ab>
+<ab xml:id="c025L08" type="column" n="L08">中風</ab>
+<ab xml:id="c025L09" type="column" n="L09">少海<hi rend="bracketed">手臂｜攣急</hi>温溜<hi rend="bracketed">肩不｜舉</hi>百會<hi rend="bracketed">頂痛頭重如<hi rend="bracketed">レ</hi>脱。不可<hi rend="bracketed">二</hi>｜左右顧<hi rend="bracketed">一</hi>。癲疾。耳鳴。癇</hi></ab>
+<ab xml:id="c025L10" type="column" n="L10">脚氣</ab>
+<ab xml:id="c025L11" type="column" n="L11">八處穴<hi rend="bracketed">千金ニ｜出タリ</hi>初風市<hi rend="bracketed">奇俞脚｜氣要穴</hi>二伏兔　三犢</ab>
+<ab xml:id="c025L12" type="column" n="L12">鼻<hi rend="bracketed">膝中痛。｜不仁</hi>四膝眼<hi rend="bracketed">奇俞膝弱｜冷。脛痛</hi>五三里　六上廉</ab>
+<ab xml:id="c025L13" type="column" n="L13"><hi rend="bracketed">膝腫不<hi rend="bracketed">二</hi>｜久立<hi rend="bracketed">一</hi></hi>七下廉　八絶骨<hi rend="bracketed">凡此諸穴。灸不<hi rend="bracketed">三</hi>必一頓盡<hi rend="bracketed">二</hi>壯｜數<hi rend="bracketed">一</hi>。可<hi rend="bracketed">二</hi>日日灸報<hi rend="bracketed">レ</hi>之。三日中</hi></ab>
+<ab xml:id="c025L14" type="column" n="L14"><hi rend="bracketed">盡<hi rend="bracketed">二</hi>壯數<hi rend="bracketed">一</hi>為<hi rend="bracketed">レ</hi>佳。病<hi rend="bracketed">二</hi>一脚<hi rend="bracketed">一</hi>則灸<hi rend="bracketed">二</hi>一脚<hi rend="bracketed">一</hi>。病<hi rend="bracketed">二</hi>兩脚<hi rend="bracketed">一</hi>則灸<hi rend="bracketed">二</hi>兩脚<hi rend="bracketed">一</hi>。一方云。如<hi rend="bracketed">レ</hi>覺<hi rend="bracketed">二</hi>脚｜惡<hi rend="bracketed">一</hi>便灸<hi rend="bracketed">二</hi>三里及絶骨各一處<hi rend="bracketed">一</hi>。兩脚惡者合<hi rend="bracketed">二</hi>四處<hi rend="bracketed">一</hi>灸<hi rend="bracketed">レ</hi>之。多少隨<hi rend="bracketed">二</hi>病之</hi></ab>
+<ab xml:id="c025L15" type="column" n="L15"><hi rend="bracketed">輕重<hi rend="bracketed">一</hi>。大要雖<hi rend="bracketed">レ</hi>輕不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">レ</hi>減<hi rend="bracketed">二</hi>百壯<hi rend="bracketed">一</hi>。｜不<hi rend="bracketed">レ</hi>瘥速以<hi rend="bracketed">レ</hi>次灸<hi rend="bracketed">レ</hi>之。多多益佳。</hi></ab>
+<ab xml:id="c025L16" type="column" n="L16">承山<hi rend="bracketed">腰背痛｜脛不仁</hi>三陰交<hi rend="bracketed">足下熱。脛痛不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">二</hi>｜久立<hi rend="bracketed">一</hi>。濕痺不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>行。</hi></ab>
+<ab xml:id="c025L17" type="column" n="L17">轉胞</ab>
+<ab xml:id="c025L18" type="column" n="L18">關元<hi rend="bracketed"><unclear>而</unclear>血在<hi rend="bracketed">レ</hi>内不<hi rend="bracketed">レ</hi>下。轉｜胞不<hi rend="bracketed">レ</hi>得<hi rend="bracketed">レ</hi>溺。小腹滿。</hi>氣海<hi rend="bracketed">小腹疝氣｜腹中切痛</hi>水分<hi rend="bracketed">可<hi rend="bracketed">レ</hi>針裏｜急腹中</hi></ab>
+<ab xml:id="c025L19" type="column" n="L19"><hi rend="bracketed">拘｜痛</hi></ab>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/25"/>
+<ab xml:id="c026R01" type="column" n="R01">○積氣アル人痢ヲ病</ab>
+<ab xml:id="c026R02" type="column" n="R02">テ藥氣ヲ惡ムモノハ</ab>
+<ab xml:id="c026R03" type="column" n="R03">灸ヲ佳トス又腹力憊</ab>
+<ab xml:id="c026R04" type="column" n="R04">タル者腰脚無<hi rend="bracketed">レ</hi>力モノ</ab>
+<ab xml:id="c026R05" type="column" n="R05">灸尤良</ab>
+<ab xml:id="c026R06" type="column" n="R06">○瘧ニ灸スルニ二法ア</ab>
+<ab xml:id="c026R07" type="column" n="R07">リ一ハ劫カシテ此ヲ斷</ab>
+<ab xml:id="c026R08" type="column" n="R08">截シ一ハ久瘧勞瘧類</ab>
+<ab xml:id="c026R09" type="column" n="R09">神氣ヲ鼓舞スル也景</ab>
+<ab xml:id="c026R10" type="column" n="R10">岳全書云。若痞成難<hi rend="bracketed">レ</hi>消</ab>
+<ab xml:id="c026R11" type="column" n="R11">者。灸<hi rend="bracketed">二</hi>章門水道等穴<hi rend="bracketed">一</hi>。注</ab>
+<ab xml:id="c026R12" type="column" n="R12">宜<hi rend="bracketed">二</hi>稍大多灸<hi rend="bracketed">一</hi>。連灸得<hi rend="bracketed">レ</hi>愈。</ab>
+<ab xml:id="c026R13" type="column" n="R13">痢泄瀉</ab>
+<ab xml:id="c026R14" type="column" n="R14">臍下一寸<hi rend="bracketed">絶下白如<hi rend="bracketed">二</hi>鼻涕<hi rend="bracketed">一</hi>者。灸<hi rend="bracketed">二</hi>｜臍下<hi rend="bracketed">一</hi>五十壯。肘後方。</hi>三里<hi rend="bracketed">腹中寒脹滿。｜善嘔口禁。</hi>天</ab>
+<ab xml:id="c026R15" type="column" n="R15">樞<hi rend="bracketed">腸鳴食｜不<hi rend="bracketed">レ</hi>化</hi>關元<hi rend="bracketed">寒氣入<hi rend="bracketed">二</hi>少｜腹<hi rend="bracketed">一</hi>疝痛</hi>不容<hi rend="bracketed">胃｜痛</hi>中脘　氣海</ab>
+<ab xml:id="c026R16" type="column" n="R16"><hi rend="bracketed">小腹疝氣。腹中切痛。以上四｜穴共ニ冷痢久痢痔痢最效</hi>期門<hi rend="bracketed">足寒心｜切痛</hi>腎俞<hi rend="bracketed">洞洩食｜不<hi rend="bracketed">レ</hi>化</hi></ab>
+<ab xml:id="c026R17" type="column" n="R17">瘧</ab>
+<ab xml:id="c026R18" type="column" n="R18">鬼哭　大敦　湧泉　大椎<hi rend="bracketed">三四十壯灸ス素｜問出タリ</hi></ab>
+<ab xml:id="c026R19" type="column" n="R19">八關<hi rend="bracketed">刺出<hi rend="bracketed">レ</hi>血｜素問</hi>右五處斷截ノ法也</ab>
+<ab xml:id="c026R20" type="column" n="R20">肩背諸穴　章門<hi rend="bracketed">久瘧勞瘧｜ニヨシ</hi></ab>
+<ab xml:id="c026R21" type="column" n="R21">水腫鼓脹</ab>
+<ab xml:id="c026R22" type="column" n="R22">灸<hi rend="bracketed">二</hi>鼓脹<hi rend="bracketed">一</hi>法<hi rend="bracketed">先以<hi rend="bracketed">二</hi>味噌<hi rend="bracketed">一</hi>填<hi rend="bracketed">二</hi>滿神闕<hi rend="bracketed">一</hi>。熟艾一錢分為<hi rend="bracketed">二</hi>三壯<hi rend="bracketed">一</hi>。安<hi rend="bracketed">二</hi>臍上<hi rend="bracketed">一</hi>。｜令<hi rend="bracketed">二</hi>火氣通<hi rend="bracketed">一</hi>。味噌甚厚則火氣不<hi rend="bracketed">レ</hi>通。甚薄則臍上糜</hi></ab>
+<ab xml:id="c026R23" type="column" n="R23"><hi rend="bracketed">爛。火氣通徹為<hi rend="bracketed">レ</hi>度一日三回盡<hi rend="bracketed">二</hi>一錢艾<hi rend="bracketed">一</hi>也。灸前預以<hi rend="bracketed">レ</hi>縄度<hi rend="bracketed">二</hi>腹圍<hi rend="bracketed">一</hi>灸｜後七日以<hi rend="bracketed">二</hi>腹減<hi rend="bracketed">一</hi>為<hi rend="bracketed">レ</hi>驗。長州栗山氏傳ト云ヘリ</hi></ab>
+<ab xml:id="c026R24" type="column" n="R24">中暑　霍亂　宿食</ab>
+<ab xml:id="c026L01" type="column" n="L01">○外臺水病雜療部。引<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c026L02" type="column" n="L02">集驗療水腹大臍平者</ab>
+<ab xml:id="c026L03" type="column" n="L03">法<hi rend="bracketed">一</hi>。灸<hi rend="bracketed">二</hi>臍中<hi rend="bracketed">一</hi>。無<hi rend="bracketed">二</hi>文理<hi rend="bracketed">一</hi>者。不<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c026L04" type="column" n="L04">可<hi rend="bracketed">レ</hi>療。</ab>
+<ab xml:id="c026L05" type="column" n="L05">○景岳全書。腫脹門云。</ab>
+<ab xml:id="c026L06" type="column" n="L06">主<hi rend="bracketed">二</hi>水腫膨脹。腸鳴如<hi rend="bracketed">レ</hi>水</ab>
+<ab xml:id="c026L07" type="column" n="L07">之聲<hi rend="bracketed">一</hi>。極效。</ab>
+<ab xml:id="c026L08" type="column" n="L08">○孫文胤云。治<hi rend="bracketed">二</hi>霍亂欲<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c026L09" type="column" n="L09">絶<hi rend="bracketed">一</hi>。但胸中微有<hi rend="bracketed">二</hi>熱氣<hi rend="bracketed">一</hi>用<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c026L10" type="column" n="L10">鹽填<hi rend="bracketed">二</hi>平臍中<hi rend="bracketed">一</hi>。灼<hi rend="bracketed">レ</hi>艾不<hi rend="bracketed">レ</hi>計<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c026L11" type="column" n="L11">壯數<hi rend="bracketed">一</hi>即甦。</ab>
+<ab xml:id="c026L12" type="column" n="L12">○又曰。吐瀉日久服<hi rend="bracketed">レ</hi>藥</ab>
+<ab xml:id="c026L13" type="column" n="L13">不<hi rend="bracketed">レ</hi>效垂<hi rend="bracketed">レ</hi>死之極。天樞氣</ab>
+<ab xml:id="c026L14" type="column" n="L14">海灸效。</ab>
+<ab xml:id="c026L15" type="column" n="L15">○宿食不<hi rend="bracketed">レ</hi>吐不<hi rend="bracketed">レ</hi>下。臍中</ab>
+<ab xml:id="c026L16" type="column" n="L16">痛者。多灸<hi rend="bracketed">レ</hi>之。或鍼<hi rend="bracketed">レ</hi>之。吐</ab>
+<ab xml:id="c026L17" type="column" n="L17">下為<hi rend="bracketed">レ</hi>度。若吐下而腹痛</ab>
+<ab xml:id="c026L18" type="column" n="L18">不<hi rend="bracketed">レ</hi>止者。必是疝瘕。亦宜<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c026L19" type="column" n="L19">針灸<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c026L20" type="column" n="L20">○張介賓曰。凡堅硬之</ab>
+<ab xml:id="c026L21" type="column" n="L21">積必在<hi rend="bracketed">二</hi>腸胃之外募原</ab>
+<ab xml:id="c026L22" type="column" n="L22">之間<hi rend="bracketed">一</hi>。原非<hi rend="bracketed">二</hi>藥力所<hi rend="bracketed">レ</hi>能<hi rend="bracketed">レ</hi>猝</ab>
+<ab xml:id="c026L23" type="column" n="L23">至<hi rend="bracketed">一</hi>。又曰。此堅頑之積非<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c026L24" type="column" n="L24">火攻<hi rend="bracketed">一</hi>終難<hi rend="bracketed">二</hi>消散<hi rend="bracketed">一</hi>。故莫<hi rend="bracketed">レ</hi>妙<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c026L25" type="column" n="L25">於灸<hi rend="bracketed">一</hi>。余在<hi rend="bracketed">二</hi>燕都<hi rend="bracketed">一</hi>。嘗治<hi rend="bracketed">二</hi>愈</ab>
+<ab xml:id="c026L26" type="column" n="L26">天樞<hi rend="bracketed">繞<hi rend="bracketed">レ</hi>臍而痛。腸｜鳴食不<hi rend="bracketed">レ</hi>化。</hi>神闕　關元<hi rend="bracketed">腰背痛｜疝痛</hi></ab>
+<ab xml:id="c026L27" type="column" n="L27">章門　氣海<hi rend="bracketed">腹中｜切痛</hi></ab>
+<ab xml:id="c026L28" type="column" n="L28">痰　喘息　咳嗽　哮証</ab>
+<ab xml:id="c026L29" type="column" n="L29">肺俞<hi rend="bracketed">寒熱呼吸不<hi rend="bracketed">レ</hi>得<hi rend="bracketed">レ</hi>卧。欬上氣。嘔｜沫喘氣。胸滿背急。不<hi rend="bracketed">レ</hi>嗜<hi rend="bracketed">レ</hi>食。</hi>鬲俞<hi rend="bracketed">欬鬲寒。食飲｜不<hi rend="bracketed">レ</hi>下。胸痛。</hi></ab>
+<ab xml:id="c026L30" type="column" n="L30">四花　患門</ab>
+<ab xml:id="c026L31" type="column" n="L31">積聚　奔豚　痞塊　蟲積　疝</ab>
+<ab xml:id="c026L32" type="column" n="L32">章門<hi rend="bracketed">胸滿喘息。心痛腰痛。｜腹中雷鳴。食飲不<hi rend="bracketed">レ</hi>化。</hi>京門<hi rend="bracketed">腰痛。腹䐜｜脹引<hi rend="bracketed">二</hi>背脊<hi rend="bracketed">一</hi></hi>不容</ab>
+<ab xml:id="c026L33" type="column" n="L33">天樞<hi rend="bracketed">千金云。腹脹腸鳴。氣上衝<hi rend="bracketed">レ</hi>胸不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">二</hi>久立<hi rend="bracketed">一</hi>腹中痛濯濯。冬｜日重感<hi rend="bracketed">二</hi>于寒<hi rend="bracketed">一</hi>則泄。當<hi rend="bracketed">レ</hi>臍而痛。腸胃間遊氣切痛。食不<hi rend="bracketed">レ</hi>化。</hi></ab>
+<ab xml:id="c026L34" type="column" n="L34"><hi rend="bracketed">不<hi rend="bracketed">レ</hi>嗜<hi rend="bracketed">レ</hi>食。身腫侠｜臍急。天樞主<hi rend="bracketed">レ</hi>之。</hi>第二行</ab>
+<ab xml:id="c026L35" type="column" n="L35">第三行</ab>
+<ab xml:id="c026L36" type="column" n="L36"><hi rend="bracketed">治<hi rend="bracketed">レ</hi>疝灸法。令<hi rend="bracketed">二</hi>病者合<hi rend="bracketed">レ</hi>口<hi rend="bracketed">一</hi>。以<hi rend="bracketed">レ</hi>草横量<hi rend="bracketed">二</hi>兩口角<hi rend="bracketed">一</hi>。為<hi rend="bracketed">二</hi>一｜掐<hi rend="bracketed">一</hi>。照<hi rend="bracketed">レ</hi>此再加<hi rend="bracketed">二</hi>二掐<hi rend="bracketed">一</hi>。共為<hi rend="bracketed">二</hi>三掐<hi rend="bracketed">一</hi>屈成<hi rend="bracketed">二</hi>三角<hi rend="bracketed">一</hi>如<hi rend="bracketed">二</hi>△状<hi rend="bracketed">一</hi>。</hi></ab>
+<ab xml:id="c026L37" type="column" n="L37"><hi rend="bracketed">將<hi rend="bracketed">二</hi>上角<hi rend="bracketed">一</hi>安<hi rend="bracketed">二</hi>臍中心<hi rend="bracketed">一</hi>。兩角安<hi rend="bracketed">二</hi>臍下兩旁<hi rend="bracketed">一</hi>。當<hi rend="bracketed">二</hi>下兩角｜處<hi rend="bracketed">一</hi>是穴。左患灸<hi rend="bracketed">レ</hi>右。右患灸<hi rend="bracketed">レ</hi>左。左右俱患。即兩灸</hi></ab>
+<ab xml:id="c026L38" type="column" n="L38"><hi rend="bracketed">之　此法出<hi rend="bracketed">二</hi>神應經<hi rend="bracketed">一</hi></hi></ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">痞塊在<hi rend="bracketed">二</hi>左脇<hi rend="bracketed">一</hi>者數人。則</ab>
+<ab xml:id="c027R02" type="column" n="R02">皆以<hi rend="bracketed">二</hi>灸法<hi rend="bracketed">一</hi>收<hi rend="bracketed">レ</hi>功也。</ab>
+<ab xml:id="c027R03" type="column" n="R03">○又云。灸<hi rend="bracketed">レ</hi>痞者。須<hi rend="bracketed">レ</hi>灸<hi rend="bracketed">二</hi>痞</ab>
+<ab xml:id="c027R04" type="column" n="R04">根<hi rend="bracketed">一</hi>。其法在<hi rend="bracketed">二</hi>背脊十三椎</ab>
+<ab xml:id="c027R05" type="column" n="R05">下<hi rend="bracketed">一</hi>。當<hi rend="bracketed">二</hi>脊中<hi rend="bracketed">一</hi>点<hi rend="bracketed">レ</hi>墨記<hi rend="bracketed">レ</hi>之。此</ab>
+<ab xml:id="c027R06" type="column" n="R06">非<hi rend="bracketed">二</hi>灸穴<hi rend="bracketed">一</hi>却於<hi rend="bracketed">二</hi>墨之兩旁<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c027R07" type="column" n="R07">各開三寸半。以<hi rend="bracketed">二</hi>指揣摸<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c027R08" type="column" n="R08">微有<hi rend="bracketed">二</hi>動脉<hi rend="bracketed">一</hi>即点穴灸<hi rend="bracketed">レ</hi>之。</ab>
+<ab xml:id="c027R09" type="column" n="R09">大約與<hi rend="bracketed">レ</hi>臍平。多灸<hi rend="bracketed">二</hi>左邊<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c027R10" type="column" n="R10">或左右俱灸。此痞根也。</ab>
+<ab xml:id="c027R11" type="column" n="R11">○八髎</ab>
+<ab xml:id="c027R12" type="column" n="R12">上髎次髎中髎下髎以</ab>
+<ab xml:id="c027R13" type="column" n="R13">上四穴。左右ヲ合セテ</ab>
+<ab xml:id="c027R14" type="column" n="R14">是ヲ八髎ト云。腰髁骨</ab>
+<ab xml:id="c027R15" type="column" n="R15">ノ下一寸脊ヲ侠摸索</ab>
+<ab xml:id="c027R16" type="column" n="R16">スレハ穴アリ是也素</ab>
+<ab xml:id="c027R17" type="column" n="R17">問云。八髎在<hi rend="bracketed">二</hi>腰尾分間<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c027R18" type="column" n="R18">入門云。上髎下狹。類經</ab>
+<ab xml:id="c027R19" type="column" n="R19">云拾六椎下不<hi rend="bracketed">レ</hi>是。當<hi rend="bracketed">二</hi>十</ab>
+<ab xml:id="c027R20" type="column" n="R20">八椎<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c027R21" type="column" n="R21">外陵穴<hi rend="bracketed">在<hi rend="bracketed">二</hi>臍左右各開一寸半<hi rend="bracketed">一</hi>｜灸<hi rend="bracketed">レ</hi>疝立效。永不<hi rend="bracketed">二</hi>再發<hi rend="bracketed">一</hi>。</hi>大横穴<hi rend="bracketed">在<hi rend="bracketed">二</hi>夾臍兩旁｜上直<hi rend="bracketed">二</hi>兩乳<hi rend="bracketed">一</hi></hi></ab>
+<ab xml:id="c027R22" type="column" n="R22">治<hi rend="bracketed">レ</hi>疝灸法<hi rend="bracketed">千金方云。腰痛不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">二</hi>俛仰<hi rend="bracketed">一</hi>者。令<hi rend="bracketed">二</hi>患者正立<hi rend="bracketed">一</hi>。以<hi rend="bracketed">レ</hi>竹｜柱<hi rend="bracketed">レ</hi>地度至<hi rend="bracketed">レ</hi>臍。斷<hi rend="bracketed">レ</hi>竹。乃度<hi rend="bracketed">二</hi>背脊<hi rend="bracketed">一</hi>。灸<hi rend="bracketed">二</hi>竹上頭處<hi rend="bracketed">一</hi>。隨<hi rend="bracketed">二</hi>年</hi></ab>
+<ab xml:id="c027R23" type="column" n="R23"><hi rend="bracketed">壯<hi rend="bracketed">一</hi>。</hi></ab>
+<ab xml:id="c027R24" type="column" n="R24">八髎腰部脚部</ab>
+<ab xml:id="c027R25" type="column" n="R25">此圖以<hi rend="bracketed">二</hi>朽骨<hi rend="bracketed">一</hi>証<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c027R26" type="column" n="R26">腰髁骨<hi rend="bracketed">一名腰｜監骨</hi></ab>
+<ab xml:id="c027R27" type="column" n="R27">外面</ab>
+<ab xml:id="c027R28" type="column" n="R28">上髎　次髎　中髎　下髎</ab>
+<ab xml:id="c027R29" type="column" n="R29">内面</ab>
+<ab xml:id="c027L01" type="column" n="L01">○丹臺玉案云。大法瘡</ab>
+<ab xml:id="c027L02" type="column" n="L02">癰之在<hi rend="bracketed">レ</hi>外者。初發無<hi rend="bracketed">レ</hi>如<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c027L03" type="column" n="L03">一灸<hi rend="bracketed">一</hi>艾炷一透。其毒立</ab>
+<ab xml:id="c027L04" type="column" n="L04">效。若延至<hi rend="bracketed">二</hi>六七日<hi rend="bracketed">一</hi>。則不<hi rend="bracketed">レ</hi></ab>
+<ab xml:id="c027L05" type="column" n="L05">可<hi rend="bracketed">レ</hi>灸矣。毒之淺者點<hi rend="bracketed">レ</hi>之</ab>
+<ab xml:id="c027L06" type="column" n="L06">毒之深者决<hi rend="bracketed">レ</hi>之。毒之尤</ab>
+<ab xml:id="c027L07" type="column" n="L07">深而針力所<hi rend="bracketed">レ</hi>不<hi rend="bracketed">レ</hi>及則烙</ab>
+<ab xml:id="c027L08" type="column" n="L08">之。</ab>
+<ab xml:id="c027L09" type="column" n="L09">○耳ノ前後項頸ノ邊</ab>
+<ab xml:id="c027L10" type="column" n="L10">絡脉凝リタルハ是氣</ab>
+<ab xml:id="c027L11" type="column" n="L11">血ノ壅塞スル也宜ク</ab>
+<ab xml:id="c027L12" type="column" n="L12">其上灸シテ疏通セシ</ab>
+<ab xml:id="c027L13" type="column" n="L13">ムヘシ必ス肩尖膏肓</ab>
+<ab xml:id="c027L14" type="column" n="L14">曲池身柱肘尖肩井ノ</ab>
+<ab xml:id="c027L15" type="column" n="L15">穴ニ拘ルナカレ</ab>
+<ab xml:id="c027L16" type="column" n="L16">痔下血</ab>
+<ab xml:id="c027L17" type="column" n="L17">長强<hi rend="bracketed">腰痛。洞洩。痙｜痔。大小便難。</hi>八髎</ab>
+<ab xml:id="c027L18" type="column" n="L18">癰疔</ab>
+<ab xml:id="c027L19" type="column" n="L19">灸<hi rend="bracketed">發背初起未<hi rend="bracketed">レ</hi>成。及諸熱腫。以<hi rend="bracketed">二</hi>濕紙<hi rend="bracketed">一</hi>捐<hi rend="bracketed">レ</hi>上。先乾所是頭。着<hi rend="bracketed">レ</hi>艾灸｜<hi rend="bracketed">レ</hi>之。不<hi rend="bracketed">レ</hi>論<hi rend="bracketed">二</hi>壯數<hi rend="bracketed">一</hi>。痛者。灸至<hi rend="bracketed">二</hi>不<hi rend="bracketed">レ</hi>痛<hi rend="bracketed">一</hi>。不<hi rend="bracketed">レ</hi>痛者。灸至<hi rend="bracketed">レ</hi>痛乃止。其毒即散。</hi></ab>
+<ab xml:id="c027L20" type="column" n="L20"><hi rend="bracketed">不<hi rend="bracketed">レ</hi>散亦免<hi rend="bracketed">二</hi>内攻<hi rend="bracketed">一</hi>。｜神方也。李絳兵部手集</hi></ab>
+<ab xml:id="c027L21" type="column" n="L21">隔蒜灸法<hi rend="bracketed">以<hi rend="bracketed">レ</hi>蒜搗爛。攤<hi rend="bracketed">二</hi>患處<hi rend="bracketed">一</hi>。鋪<hi rend="bracketed">レ</hi>艾灸<hi rend="bracketed">二</hi>其｜上<hi rend="bracketed">一</hi>。蒜敗再換。醫學入門</hi></ab>
+<ab xml:id="c027L22" type="column" n="L22">疔腫灸法<hi rend="bracketed">灸<hi rend="bracketed">二</hi>掌後横紋後五指<hi rend="bracketed">一</hi>。男左女右。七壯即瘥。已｜用得<hi rend="bracketed">レ</hi>効。疔腫灸法雖<hi rend="bracketed">レ</hi>多。此一法甚驗。出<hi rend="bracketed">二</hi>於意</hi></ab>
+<ab xml:id="c027L23" type="column" n="L23"><hi rend="bracketed">表<hi rend="bracketed">一</hi>也　千｜金方</hi></ab>
+<ab xml:id="c027L24" type="column" n="L24">瘰癧</ab>
+<ab xml:id="c027L25" type="column" n="L25">隔蒜灸<hi rend="bracketed">一切瘰癧。在<hi rend="bracketed">二</hi>項上及觸所<hi rend="bracketed">一</hi>。但有<hi rend="bracketed">二</hi>内結凝。似<hi rend="bracketed">下</hi>作<hi rend="bracketed">二</hi>瘻及｜癰癤者<hi rend="bracketed">上</hi>。以<hi rend="bracketed">二</hi>獨蒜<hi rend="bracketed">一</hi>截<hi rend="bracketed">二</hi>兩頭<hi rend="bracketed">一</hi>留<hi rend="bracketed">レ</hi>心。大作<hi rend="bracketed">二</hi>艾炷<hi rend="bracketed">一</hi>。稱<hi rend="bracketed">二</hi>蒜大小<hi rend="bracketed">一</hi></hi></ab>
+<ab xml:id="c027L26" type="column" n="L26"><hi rend="bracketed">帖<hi rend="bracketed">二</hi>癧子上<hi rend="bracketed">一</hi>灸<hi rend="bracketed">レ</hi>之。但取<hi rend="bracketed">レ</hi>熱而已。取<hi rend="bracketed">レ</hi>消止。又灸<hi rend="bracketed">二</hi>患｜人脊兩邊腋下後文上<hi rend="bracketed">一</hi>。隨<hi rend="bracketed">二</hi>年壯<hi rend="bracketed">一</hi>。千金方</hi></ab>
+<ab xml:id="c027L27" type="column" n="L27">眼　耳　肩　背　痛</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">○一切齒痛喉病少商</ab>
+<ab xml:id="c028R02" type="column" n="R02">ヲ刺スヘシ血出則良</ab>
+<ab xml:id="c028R03" type="column" n="R03"><unclear>益</unclear>深者血不出再ヒ合</ab>
+<ab xml:id="c028R04" type="column" n="R04">谷ヲ刺ヘシ</ab>
+<ab xml:id="c028R05" type="column" n="R05">○喉風初起足ノ大指</ab>
+<ab xml:id="c028R06" type="column" n="R06">ヲ屈シ第一節横紋ノ</ab>
+<ab xml:id="c028R07" type="column" n="R07">盡ル所内外ニ灸ス三</ab>
+<ab xml:id="c028R08" type="column" n="R08">十壯痛ヲ知サル者</ab>
+<ab xml:id="c028R09" type="column" n="R09">知マテ灸スヘシ</ab>
+<ab xml:id="c028R10" type="column" n="R10">○患者ヲ正立セシメ</ab>
+<ab xml:id="c028R11" type="column" n="R11">長サ身ト齊キ竹ヲ以</ab>
+<ab xml:id="c028R12" type="column" n="R12">地ヨリ立テ額ニアテ</ab>
+<ab xml:id="c028R13" type="column" n="R13">臍ニ當ル處ニ目印ヲ</ab>
+<ab xml:id="c028R14" type="column" n="R14">ツケ其竹ヲ背ニマワ</ab>
+<ab xml:id="c028R15" type="column" n="R15">シ先ニ記シヲク所ノ</ab>
+<ab xml:id="c028R16" type="column" n="R16">臍ニ當ル處ヲ脊骨ニ</ab>
+<ab xml:id="c028R17" type="column" n="R17">アテ其處ニ點シ同身</ab>
+<ab xml:id="c028R18" type="column" n="R18">寸ノ法ヲ以左右各一</ab>
+<ab xml:id="c028R19" type="column" n="R19">寸ツヽ開點ス又其處</ab>
+<ab xml:id="c028R20" type="column" n="R20">ヨリ同身寸ニテ左右</ab>
+<ab xml:id="c028R21" type="column" n="R21">ヘ一寸ツヽ開點ス又</ab>
+<ab xml:id="c028R22" type="column" n="R22">脊椎正中ノ点上下一</ab>
+<ab xml:id="c028R23" type="column" n="R23">灸<hi rend="bracketed">手大指甲｜後一寸</hi>　内廉横紋　頭白肉際<hi rend="bracketed">治<hi rend="bracketed">二</hi>雀｜目<hi rend="bracketed">一</hi></hi></ab>
+<ab xml:id="c028R24" type="column" n="R24">合谷<hi rend="bracketed">疳眼｜雀目</hi>　糸竹空<hi rend="bracketed">青盲。又頭痛。｜目中赤眩々。</hi>　肩井<hi rend="bracketed">肩背｜痺痛。</hi></ab>
+<ab xml:id="c028R25" type="column" n="R25"><hi rend="bracketed">臂不｜擧。</hi>　三里<hi rend="bracketed">肘｜寒</hi>　肺俞<hi rend="bracketed">喘氣。胸｜滿。背急。</hi>　膏肓</ab>
+<ab xml:id="c028R26" type="column" n="R26">鼻　口喉</ab>
+<ab xml:id="c028R27" type="column" n="R27">巨骨<hi rend="bracketed">二五壯治<hi rend="bracketed">二</hi>齲齒<hi rend="bracketed">一</hi>。又｜肩中痛不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">二</hi>動搖<hi rend="bracketed">一</hi>。</hi>　合谷　頸項部<hi rend="bracketed">絡張｜結核</hi></ab>
+<ab xml:id="c028R28" type="column" n="R28"><hi rend="bracketed">スル所咽喉齒｜舌一切主<hi rend="bracketed">レ</hi>之</hi></ab>
+<ab xml:id="c028R29" type="column" n="R29">治<hi rend="bracketed">二</hi>婦人經閉白沃<hi rend="bracketed">一</hi>法　治<hi rend="bracketed">二</hi>婦人小便頻數<hi rend="bracketed">一</hi>法</ab>
+<ab xml:id="c028L01" type="column" n="L01">寸ツヽ去テ点ス總テ</ab>
+<ab xml:id="c028L02" type="column" n="L02">七穴也</ab>
+<ab xml:id="c028L03" type="column" n="L03">○三穴灸</ab>
+<ab xml:id="c028L04" type="column" n="L04">少腹横紋任脉通リニ</ab>
+<ab xml:id="c028L05" type="column" n="L05">當テ一穴ソレヨリ又</ab>
+<ab xml:id="c028L06" type="column" n="L06">左右ヘ一寸半ツヽ開</ab>
+<ab xml:id="c028L07" type="column" n="L07">通ノ三穴也</ab>
+<ab xml:id="c028L08" type="column" n="L08">○艾灸ハ小數ナレ𪜈</ab>
+<ab xml:id="c028L09" type="column" n="L09">小兒ニ於テハ起死回</ab>
+<ab xml:id="c028L10" type="column" n="L10">生ノ功アリ驚風慢驚</ab>
+<ab xml:id="c028L11" type="column" n="L11">風其因胎毒ノ塊トナ</ab>
+<ab xml:id="c028L12" type="column" n="L12">リテ飲食時氣ニ感觸</ab>
+<ab xml:id="c028L13" type="column" n="L13">シ不時ニ奔騰スル也</ab>
+<ab xml:id="c028L14" type="column" n="L14">成長スル迄治セサレ</ab>
+<ab xml:id="c028L15" type="column" n="L15">ハ癲癇トナル此病對</ab>
+<ab xml:id="c028L16" type="column" n="L16">症ノ藥ヲ與ヘ章門天</ab>
+<ab xml:id="c028L17" type="column" n="L17">樞神關氣海其外諸處</ab>
+<ab xml:id="c028L18" type="column" n="L18">艾灸數百壯スヘシ是</ab>
+<ab xml:id="c028L19" type="column" n="L19">亦濟生之一助也</ab>
+<ab xml:id="c028L20" type="column" n="L20">○初生小兒夜啼ニ不</ab>
+<ab xml:id="c028L21" type="column" n="L21">容天樞灸スヘシ奇驗</ab>
+<ab xml:id="c028L22" type="column" n="L22">アリ</ab>
+<ab xml:id="c028L23" type="column" n="L23">○尿床灸効第一也十</ab>
+<ab xml:id="c028L24" type="column" n="L24">三椎骨ノ左右ヘ七マ</ab>
+<ab xml:id="c028L25" type="column" n="L25">リテ五十壯奇効アリ</ab>
+<ab xml:id="c028L26" type="column" n="L26">驚癇</ab>
+<ab xml:id="c028L27" type="column" n="L27">身柱<hi rend="bracketed">身熱狂走。｜瘈瘲癲疾。</hi>　章門<hi rend="bracketed">胸滿脇痛。腹中｜腸鳴。食不<hi rend="bracketed">レ</hi>化。</hi>　氣海<hi rend="bracketed">腹｜中</hi></ab>
+<ab xml:id="c028L28" type="column" n="L28"><hi rend="bracketed">切痛。卧｜善驚。</hi>天樞<hi rend="bracketed">腹脹腸鳴。氣上｜食不<hi rend="bracketed">レ</hi>化。不<hi rend="bracketed">レ</hi>嗜<hi rend="bracketed">レ</hi>食。</hi>神闕<hi rend="bracketed">繞<hi rend="bracketed">レ</hi>臍痛。衝<hi rend="bracketed">レ</hi>胸不｜得<hi rend="bracketed">レ</hi>息。水腹大滿。</hi></ab>
+<ab xml:id="c028L29" type="column" n="L29"><hi rend="bracketed">腹中雷鳴。　千金方曰。唯陰癇。<hi rend="bracketed">後世所<hi rend="bracketed">レ</hi>謂｜慢驚風也</hi>可<hi rend="bracketed">二</hi>鍼灸爪<hi rend="bracketed">一</hi><hi rend="bracketed">レ</hi>之。又云。目反｜時上衝<hi rend="bracketed">二</hi>心。　上視。眸子動。當<hi rend="bracketed">レ</hi>灸<hi rend="bracketed">レ</hi>之。又曰。若風病大動。手足掣瘲者。</hi></ab>
+<ab xml:id="c028L30" type="column" n="L30"><hi rend="bracketed">盡灸<hi rend="bracketed">二</hi>手足｜十指端<hi rend="bracketed">一</hi>。</hi></ab>
+<ab xml:id="c028L31" type="column" n="L31">小兒</ab>
+<ab xml:id="c028L32" type="column" n="L32"><hi rend="bracketed">初生下<hi rend="bracketed">レ</hi>發<hi rend="bracketed">二</hi>啼聲<hi rend="bracketed">一</hi>者。或臍風撮口。灸<hi rend="bracketed">二</hi>章門<hi rend="bracketed">一</hi>。不<hi rend="bracketed">レ</hi>語似<hi rend="bracketed">レ</hi>瘂者亦佳。俗間ニ｜無病ノ小兒ニ灸炳スルハ非也。千金方曰。凡小兒新生無<hi rend="bracketed">レ</hi>疾。慎</hi></ab>
+<ab xml:id="c028L33" type="column" n="L33"><hi rend="bracketed">不<hi rend="bracketed">レ</hi>可<hi rend="bracketed">三</hi>逆鍼<hi rend="bracketed">二</hi>灸之<hi rend="bracketed">一</hi>。如<hi rend="bracketed">二</hi>逆鍼灸<hi rend="bracketed">一</hi>。則｜忍<hi rend="bracketed">レ</hi>痛動<hi rend="bracketed">二</hi>其五臓<hi rend="bracketed">一</hi>因喜成<hi rend="bracketed">レ</hi>癇。</hi></ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">又關元亦佳ナリ</ab>
+<ab xml:id="c029R02" type="column" n="R02">○疳疾形氣未<hi rend="bracketed">レ</hi>衰者。灸<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c029R03" type="column" n="R03">章門<hi rend="bracketed">一</hi>。其効勝<hi rend="bracketed">二</hi>藥石<hi rend="bracketed">一</hi>。</ab>
+<ab xml:id="c029R04" type="column" n="R04">○少兒氣<unclear>僻</unclear>拘<unclear>戾</unclear>。客忤。</ab>
+<ab xml:id="c029R05" type="column" n="R05">睡驚夢魘ノ類。灸功如</ab>
+<ab xml:id="c029R06" type="column" n="R06">神</ab>
+<ab xml:id="c029L01" type="label" n="L01">跋</ab>
+<ab xml:id="c029L02" type="column" n="L02">鍼灸之爲<hi rend="bracketed">レ</hi>術。其用廣矣。而於<hi rend="bracketed">二</hi>起<hi rend="bracketed">レ</hi>痺救<hi rend="bracketed">一</hi><hi rend="bracketed">レ</hi>急。</ab>
+<ab xml:id="c029L03" type="column" n="L03">功動最速。故軒岐主論<hi rend="bracketed">レ</hi>之。仲景資以補</ab>
+<ab xml:id="c029L04" type="column" n="L04"><hi rend="bracketed">レ</hi>治。其他盧扁之所<hi rend="bracketed">レ</hi>説。王孫之所<hi rend="bracketed">レ</hi>傳。列<hi rend="bracketed">二</hi>之</ab>
+<ab xml:id="c029L05" type="column" n="L05">藥餌<hi rend="bracketed">一</hi>。未<hi rend="bracketed">二</hi>嘗偏廢<hi rend="bracketed">一</hi>。自<hi rend="bracketed">三</hi>後世立爲<hi rend="bracketed">二</hi>專門<hi rend="bracketed">一</hi>。世醫</ab>
+<ab xml:id="c029L06" type="column" n="L06">往々置<hi rend="bracketed">レ</hi>諸不<hi rend="bracketed">レ</hi>問。我邦又有<hi rend="bracketed">二</hi>一弊<hi rend="bracketed">一</hi>。盲僧施</ab>
+<ab xml:id="c029L07" type="column" n="L07"><hi rend="bracketed">レ</hi>鍼。巫尼行<hi rend="bracketed">レ</hi>灸。此皆不學無術。不<hi rend="bracketed">レ</hi>知<hi rend="bracketed">三</hi>經穴</ab>
+<ab xml:id="c029L08" type="column" n="L08">主治爲<hi rend="bracketed">二</hi>何物<hi rend="bracketed">一</hi>。託<hi rend="bracketed">二</hi>神授靈感<hi rend="bracketed">一</hi>。以欺<hi rend="bracketed">二</hi>世俗<hi rend="bracketed">一</hi>。其</ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01">害匪<hi rend="bracketed">二</hi>淺鮮<hi rend="bracketed">一</hi>。我友今村祇卿深慨焉。乃著<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c030R02" type="column" n="R02">此書<hi rend="bracketed">一</hi>。以精<hi rend="bracketed">二</hi>究其道<hi rend="bracketed">一</hi>。蓋祇卿性識明敏。學</ab>
+<ab xml:id="c030R03" type="column" n="R03">術深微。述作甚富。此特其緒餘耳。然亦</ab>
+<ab xml:id="c030R04" type="column" n="R04">可<hi rend="bracketed">三</hi>以見<hi rend="bracketed">二</hi>其用<hi rend="bracketed">レ</hi>心之深且切<hi rend="bracketed">一</hi>矣。詩云。惟其</ab>
+<ab xml:id="c030R05" type="column" n="R05">有<hi rend="bracketed">レ</hi>之。是以似<hi rend="bracketed">レ</hi>之。祇卿之謂也。</ab>
+<ab xml:id="c030R06" type="column" n="R06">文久癸亥南至前一日</ab>
+<ab xml:id="c030R07" type="column" n="R07"><unclear>秦</unclear>行黒田惟孝識</ab>
+<ab xml:id="c030L01" type="label" n="L01">鍼灸指掌跋</ab>
+<ab xml:id="c030L02" type="column" n="L02">鍼灸之於<hi rend="bracketed">二</hi>醫藥<hi rend="bracketed">一</hi>如<hi rend="bracketed">レ</hi>無<hi rend="bracketed">二</hi>甚關係<hi rend="bracketed">一</hi>然而其所<hi rend="bracketed">三</hi>以</ab>
+<ab xml:id="c030L03" type="column" n="L03">導<hi rend="bracketed">レ</hi>滯宣<hi rend="bracketed">レ</hi>鬱俾<hi rend="bracketed">二</hi>氣血流通<hi rend="bracketed">一</hi>者未<hi rend="bracketed">下</hi>嘗不<hi rend="bracketed">中</hi>與<hi rend="bracketed">二</hi>方藥<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c030L04" type="column" n="L04">相須而並行<hi rend="bracketed">上</hi>焉夫人身氣血凝滯則必釀<hi rend="bracketed">二</hi>疾</ab>
+<ab xml:id="c030L05" type="column" n="L05">病<hi rend="bracketed">一</hi>猶<hi rend="bracketed">三</hi>國家法令蠱弊則必生<hi rend="bracketed">二</hi>禍患<hi rend="bracketed">一</hi>也故善治</ab>
+<ab xml:id="c030L06" type="column" n="L06"><hi rend="bracketed">レ</hi>國者務去<hi rend="bracketed">二</hi>蠱弊<hi rend="bracketed">一</hi>則患生<hi rend="bracketed">二</hi>由生<hi rend="bracketed">一</hi>焉善養<hi rend="bracketed">レ</hi>生亦</ab>
+<ab xml:id="c030L07" type="column" n="L07">預導<hi rend="bracketed">二</hi>氣血<hi rend="bracketed">一</hi>兮病何以釀焉然則鍼灸之於<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c030L08" type="column" n="L08">醫藥<hi rend="bracketed">一</hi>豈可<hi rend="bracketed">レ</hi>謂<hi rend="bracketed">三</hi>甚無<hi rend="bracketed">二</hi>關係<hi rend="bracketed">一</hi>哉家大人用<hi rend="bracketed">二</hi>心於</ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">醫事<hi rend="bracketed">一</hi>至深至切嚮梓<hi rend="bracketed">二</hi>脚氣鉤要<hi rend="bracketed">一</hi>繼以<hi rend="bracketed">二</hi>醫事</ab>
+<ab xml:id="c031R02" type="column" n="R02">啓源<hi rend="bracketed">一</hi>今復推<hi rend="bracketed">二</hi>究經絡<hi rend="bracketed">一</hi>指<hi rend="bracketed">二</hi>點腧穴<hi rend="bracketed">一</hi>圖而著<hi rend="bracketed">レ</hi>之將<hi rend="bracketed">下</hi></ab>
+<ab xml:id="c031R03" type="column" n="R03">以俾<hi rend="bracketed">中</hi>鍼灸與<hi rend="bracketed">二</hi>方藥<hi rend="bracketed">一</hi>相須而並行<hi rend="bracketed">上</hi>焉蓋鍼灸之爲</ab>
+<ab xml:id="c031R04" type="column" n="R04"><hi rend="bracketed">レ</hi>技分寸少差毫釐千里往々誤<hi rend="bracketed">レ</hi>人是以家君</ab>
+<ab xml:id="c031R05" type="column" n="R05">出<hi rend="bracketed">二</hi>於廣濟不<hi rend="bracketed">レ</hi>得<hi rend="bracketed">レ</hi>已之苦心<hi rend="bracketed">一</hi>也刻此謹書以</ab>
+<ab xml:id="c031R06" type="column" n="R06">詒<hi rend="bracketed">二</hi>同志<hi rend="bracketed">一</hi>云</ab>
+<ab xml:id="c031R07" type="column" n="R07">文久三年癸亥復月</ab>
+<ab xml:id="c031R08" type="column" n="R08">男順拜識</ab>
+<ab xml:id="c031L01" type="label" n="L01">了奄今村先生著述目録</ab>
+<ab xml:id="c031L02" type="column" n="L02">傷寒論私考　八卷</ab>
+<ab xml:id="c031L03" type="column" n="L03">傷寒論ヲ讀ムハ假令ハ詩ノ物ヲ比シ易ノ象ヲ假ルカ如シ句外ニ餘義アリ字外ニ</ab>
+<ab xml:id="c031L04" type="column" n="L04">微旨アリテ此ニ詳カナレハ彼ニ畧シ文ヲ互ニシテ義ヲ示シ數症ヲ混同シテ治法一</ab>
+<ab xml:id="c031L05" type="column" n="L05">端ヲ擧ケ方ヲ出シテ症ヲ畧シ論アレハ方ナシ脉ヲ擧レハ症ヲ畧シ苟モ法ヲ尋</ab>
+<ab xml:id="c031L06" type="column" n="L06">例ヲ照スニ非レハ深意ノ寓スル所知レ難シ我先生數十年來刻苦揣摩シテ</ab>
+<ab xml:id="c031L07" type="column" n="L07">牛毛ヲ析キ蠶絲ヲ披キ初學ノ爲ニ之ヲ辨明シ治療ノ一活用ヲ示シ攷證詳</ab>
+<ab xml:id="c031L08" type="column" n="L08">密マタ餘蘊ナシ長沙ノ道ヲ探討セント欲セハ此書檢查セサルヘカラス</ab>
+<ab xml:id="c031L09" type="column" n="L09">金匱雕題　三卷</ab>
+<ab xml:id="c031L10" type="column" n="L10">此書斷爛ナルヿ人ノ知ル所也先生能例ヲ照シ義ヲ尋テ疑難ノ章ヲ辨シ</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">挿入ノ文ヲ正シ一々攷證ヲ擧テ注解ヲ加ヘ疑惑ノ患ナカラシム信ニ啓益ノ書也</ab>
+<ab xml:id="c032R02" type="column" n="R02">温疫論訂正　二卷</ab>
+<ab xml:id="c032R03" type="column" n="R03">疫論ハ呉氏未定ノ草本也故ニ叙症錯亂シ文義不亮ノ所多シ逐條刪定シ</ab>
+<ab xml:id="c032R04" type="column" n="R04">テ治疫ノ法則ヲ示ス可謂呉氏ノ忠臣也</ab>
+<ab xml:id="c032R05" type="column" n="R05">醫殻　二卷</ab>
+<ab xml:id="c032R06" type="column" n="R06">此書病名ノ字義ヨリ古來アラサル疾病ノ療治ヲ精究シ臨症措劑ノ法則ヲ</ab>
+<ab xml:id="c032R07" type="column" n="R07">擧篇末ニ唐宋諸醫ヲ評隲ス青囊家肘後ニ置ヘシ</ab>
+<ab xml:id="c032R08" type="column" n="R08">脚氣鉤要　二卷</ab>
+<ab xml:id="c032R09" type="column" n="R09">此書ハ脚氣ノ原因ヲ發明シ呼吸動氣小便ノ三候ニテ生死ヲ知リ安危ヲ</ab>
+<ab xml:id="c032R10" type="column" n="R10">判ス脚氣ノ蘊ヲ開ク篇末ニ藥品ヲ明辨セリ真ニ脚氣家ノ普濟慈航ト云ヘシ</ab>
+<ab xml:id="c032L01" type="column" n="L01">癖疾新編　二卷</ab>
+<ab xml:id="c032L02" type="column" n="L02">是病ハ神情ノ病ニシテ單疾ハ勿論諸病ニ夾雜シテ種々ノ証候ヲ顯セリ世</ab>
+<ab xml:id="c032L03" type="column" n="L03">上槩シテ癇症ト云フ其實ハ素問ニ所謂氣疾後世所謂氣癖心風ノ類其</ab>
+<ab xml:id="c032L04" type="column" n="L04">源ヲ討スルニ心神虚怯ヨリ發スルアリ心氣不寧ヨリ發スルアリ肝氣鬱結</ab>
+<ab xml:id="c032L05" type="column" n="L05">ト亢崇トニ因ルアリ又膽氣ノ虚實ニ係ルアリ皆情慾世務志願不遂ヨリ發セリ</ab>
+<ab xml:id="c032L06" type="column" n="L06">昇平一種ノ驕疾ナリ故其施治ノ法モ藥力針灸ノミナラス移情轉氣ノ術モ并セ</ab>
+<ab xml:id="c032L07" type="column" n="L07">行ヘシ今先生一々證ヲ審ニシ方ヲ擧テ治療ノ方策ヲ記ス</ab>
+<ab xml:id="c032L08" type="column" n="L08">醫事啓源　一卷</ab>
+<ab xml:id="c032L09" type="column" n="L09">蕃醫ノ自ラ創闢ト夸調スル所ノ術モ實ハ漢土ノ糟粕ニテ假令ハ</ab>
+<ab xml:id="c032L10" type="column" n="L10">内景窮理ノ事モ素靈ニ詳ナリ導尿器ハ千金方ニ載リ斑蝥</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">發<hi rend="bracketed">レ</hi>泡水蛭吮<hi rend="bracketed">レ</hi>血皆晋唐ノ世既ニ其功能ヲ説キ載籍ニ歷然タリ洋</ab>
+<ab xml:id="c033R02" type="column" n="R02">人萬國ニ航海シ奇術異能ヲ采用ルヿ知ヘシ先生一々其出典ヲ攷</ab>
+<ab xml:id="c033R03" type="column" n="R03">證シテ蒙學ヲ覺悟セシム</ab>
+<ab xml:id="c033R04" type="column" n="R04">醫案類編　八卷</ab>
+<ab xml:id="c033R05" type="column" n="R05">是書ハ古今名醫ノ醫案ヲ摘粹シ中風傷寒ヨリ雜病ニ至ル迄治</ab>
+<ab xml:id="c033R06" type="column" n="R06">療ノ優劣文章ノ巧拙ヲ評論シ初學醫案ヲ學フ楷梯トセリ</ab>
+<ab xml:id="c033R07" type="column" n="R07">夫案文ノ體裁モ不<hi rend="bracketed">レ</hi>一有<hi rend="bracketed">二</hi>紀事之體<hi rend="bracketed">一</hi>有<hi rend="bracketed">二</hi>引證之體<hi rend="bracketed">一</hi>有<hi rend="bracketed">二</hi>議論之體<hi rend="bracketed">一</hi>有<hi rend="bracketed">二</hi>問答</ab>
+<ab xml:id="c033R08" type="column" n="R08">之體<hi rend="bracketed">一</hi>熟字用語モ亦然リ苟モ其法ヲ得サレハ作ルヿアタワス紀曉嵐云フ</ab>
+<ab xml:id="c033R09" type="column" n="R09">方技之書不<hi rend="bracketed">レ</hi>能<hi rend="bracketed">三</hi>責以<hi rend="bracketed">二</hi>文章之事<hi rend="bracketed">一</hi>不<hi rend="bracketed">レ</hi>論可矣トイヘ𪜈模<hi rend="bracketed">二</hi>寫事實<hi rend="bracketed">一</hi>通<hi rend="bracketed">二</hi></ab>
+<ab xml:id="c033R10" type="column" n="R10">達情意<hi rend="bracketed">一</hi>ハ實ニ莫<hi rend="bracketed">レ</hi>如<hi rend="bracketed">二</hi>文辭<hi rend="bracketed">一</hi>是先生斯文ニ繾綣スル所以ナリ</ab>
+<ab xml:id="c033L01" type="column" n="L01">藥能考　四卷</ab>
+<ab xml:id="c033L02" type="column" n="L02">此書ハ王父岨雲先生ノ著ニシテ藥種ノ功能ヲ一々攷覈シ徴ヲ長沙孫王及宋元</ab>
+<ab xml:id="c033L03" type="column" n="L03">明清ノ醫ニ取リ頗ル精核ナリ初メ國字ナリシヲ今先生漢文ニ譯シ增補詮次セリ</ab>
+<ab xml:id="c033L04" type="column" n="L04">藥籠中ノ祕笈ト爲スヘシ</ab>
+<ab xml:id="c033L05" type="column" n="L05">暴瀉方論　一卷</ab>
+<ab xml:id="c033L06" type="column" n="L06">醫事問答　一卷</ab>
+<ab xml:id="c033L07" type="column" n="L07">種痘問答　一卷</ab>
+<ab xml:id="c033L08" type="column" n="L08">以上數部既脱稿者將<hi rend="bracketed">三</hi>逐次上<hi rend="bracketed">二</hi>諸梓<hi rend="bracketed">一</hi>仍録<hi rend="bracketed">二</hi>其目<hi rend="bracketed">一</hi></ab>
+<ab xml:id="c033L09" type="column" n="L09">了菴文抄　三卷</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">了菴詩抄　二卷</ab>
+<ab xml:id="c034R02" type="column" n="R02">杏林餘興　<hi rend="bracketed">本朝名医部</hi>　一冊</ab>
+<ab xml:id="c034R03" type="column" n="R03">續杏林餘興　<hi rend="bracketed">漢土名医部</hi>　一冊</ab>
+<ab xml:id="c034R04" type="column" n="R04">鍼灸指掌　一冊</ab>
+<ab xml:id="c034R05" type="column" n="R05">宋仁宗銅人ヲ鑄テ三百六十五穴ト定メ針灸表準トス後世漫漶ス元ノ</ab>
+<ab xml:id="c034R06" type="column" n="R06">滑氏脩補ス然レ𪜈精覈ヲ欠ク因テ素靈千金外臺甲乙医心等ノ書ニ徴</ab>
+<ab xml:id="c034R07" type="column" n="R07">シテ分寸ヲ定メ俞穴ヲ正ス濟救志アル人國字ナルヲ以忽諸スルナカレ</ab>
+<ab xml:id="c034R08" type="column" n="R08">受業　<hi rend="bracketed">重田祐｜諸橋仁</hi>　謹誌</ab>
+<ab xml:id="c034R09" type="column" n="R09">元治元年歳次甲子蒲月發兌</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">了菴詩抄　二卷</ab>
+<ab xml:id="c035R02" type="column" n="R02">杏林餘興　<hi rend="bracketed">本朝名医部</hi>　一冊</ab>
+<ab xml:id="c035R03" type="column" n="R03">續杏林餘興　<hi rend="bracketed">漢土名医部</hi>　一冊</ab>
+<ab xml:id="c035R04" type="column" n="R04">鍼灸指掌　一冊</ab>
+<ab xml:id="c035R05" type="column" n="R05">宋仁宗銅人ヲ鑄テ三百六十五穴ト定メ針灸表準トス後世漫漶ス元ノ</ab>
+<ab xml:id="c035R06" type="column" n="R06">滑氏脩補ス然レ𪜈精覈ヲ欠ク因テ素靈千金外臺甲乙医心等ノ書ニ徴</ab>
+<ab xml:id="c035R07" type="column" n="R07">シテ分寸ヲ定メ俞穴ヲ正ス濟救志アル人國字ナルヲ以忽諸スルナカレ</ab>
+<ab xml:id="c035R08" type="column" n="R08">受業　<hi rend="bracketed">重田祐｜諸橋仁</hi>　謹誌</ab>
+<ab xml:id="c035R09" type="column" n="R09">元治元年歳次甲子蒲月發兌</ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300054929/canvas/35"/></div></body></text></TEI>
